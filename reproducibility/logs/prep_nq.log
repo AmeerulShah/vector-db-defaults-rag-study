@@ -1,0 +1,67 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating corpus split:   0%|          | 0/2681468 [00:00<?, ? examples/s]Generating corpus split:  39%|███▉      | 1048576/2681468 [00:00<00:01, 1168584.62 examples/s]Generating corpus split:  78%|███████▊  | 2097152/2681468 [00:01<00:00, 1894170.98 examples/s]Generating corpus split: 100%|██████████| 2681468/2681468 [00:01<00:00, 2398693.14 examples/s]Generating corpus split: 100%|██████████| 2681468/2681468 [00:01<00:00, 2036100.90 examples/s]
+Generating queries split:   0%|          | 0/3452 [00:00<?, ? examples/s]Generating queries split: 100%|██████████| 3452/3452 [00:00<00:00, 84006.30 examples/s]
+Generating test split:   0%|          | 0/4201 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4201/4201 [00:00<00:00, 500476.36 examples/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12915.54it/s]
+$VDB/code/embed.py:17: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 50000 of 2681468 108 s
+embedded 100000 of 2681468 200 s
+embedded 150000 of 2681468 295 s
+embedded 200000 of 2681468 387 s
+embedded 250000 of 2681468 477 s
+embedded 300000 of 2681468 568 s
+embedded 350000 of 2681468 661 s
+embedded 400000 of 2681468 750 s
+embedded 450000 of 2681468 841 s
+embedded 500000 of 2681468 933 s
+embedded 550000 of 2681468 1022 s
+embedded 600000 of 2681468 1112 s
+embedded 650000 of 2681468 1201 s
+embedded 700000 of 2681468 1288 s
+embedded 750000 of 2681468 1377 s
+embedded 800000 of 2681468 1471 s
+embedded 850000 of 2681468 1561 s
+embedded 900000 of 2681468 1649 s
+embedded 950000 of 2681468 1736 s
+embedded 1000000 of 2681468 1825 s
+embedded 1050000 of 2681468 1912 s
+embedded 1100000 of 2681468 2002 s
+embedded 1150000 of 2681468 2090 s
+embedded 1200000 of 2681468 2176 s
+embedded 1250000 of 2681468 2264 s
+embedded 1300000 of 2681468 2351 s
+embedded 1350000 of 2681468 2440 s
+embedded 1400000 of 2681468 2528 s
+embedded 1450000 of 2681468 2616 s
+embedded 1500000 of 2681468 2704 s
+embedded 1550000 of 2681468 2792 s
+embedded 1600000 of 2681468 2879 s
+embedded 1650000 of 2681468 2970 s
+embedded 1700000 of 2681468 3058 s
+embedded 1750000 of 2681468 3144 s
+embedded 1800000 of 2681468 3233 s
+embedded 1850000 of 2681468 3320 s
+embedded 1900000 of 2681468 3408 s
+embedded 1950000 of 2681468 3495 s
+embedded 2000000 of 2681468 3582 s
+embedded 2050000 of 2681468 3673 s
+embedded 2100000 of 2681468 3759 s
+embedded 2150000 of 2681468 3845 s
+embedded 2200000 of 2681468 3931 s
+embedded 2250000 of 2681468 4019 s
+embedded 2300000 of 2681468 4107 s
+embedded 2350000 of 2681468 4198 s
+embedded 2400000 of 2681468 4286 s
+embedded 2450000 of 2681468 4374 s
+embedded 2500000 of 2681468 4460 s
+embedded 2550000 of 2681468 4547 s
+embedded 2600000 of 2681468 4636 s
+embedded 2650000 of 2681468 4723 s
+embedded 2681468 of 2681468 4778 s
+EMBED_DONE (2681468, 384) (3452, 384)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/87925 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 87925/87925 [00:00<00:00, 3495054.58 examples/s]
+Generating validation split:   0%|          | 0/3610 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3610/3610 [00:00<00:00, 2840262.13 examples/s]
+matched 2255 of 3452
+PREP_NQ_DONE Thu Dec 10 12:12:58 PST 2026

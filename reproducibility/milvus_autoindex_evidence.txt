@@ -1,0 +1,5 @@
+NSW : 1605679,HNSWLIB_DEPRECATED : 1572879,HNSW_PQ : 1605678,HNSW_PRQ : 1605678,HNSW_SQ : 1605678,IVFBIN : 524289,IVFFLAT : 524334,IVFFLATCC : 46,IVFPQ : 524334,IVFRABITQ : 524302,IVFSQ : 524334,IVF_FLAT : 5
+fe14a1edb2c9de21942291ee1e51fe2] [index_type=HNSW] [metric_type=COSINE] [M=18] [efConstruction=240]
+ [TypeParams="[{\"key\":\"dim\",\"value\":\"384\"}]"] [IndexParams="[{\"key\":\"efConstruction\",\"value\":\"240\"},{\"key\":\"metric_type\",\"value\":\"COSINE\"},{\"key\":\"index_type\",\"value\":\"HNSW\"},{\"key\
+[]index meta info: maxRowCount : {62185} FieldId : {101 IndexParams : { M : 18, efConstruction : 240, index_type : HNSW, metric_type : COSINE,  }TypeParams : {dim : 384, }}
+=IVF_FLAT_CC, metric_type=COSINE, config={"metric_type":"COSINE","nlist":"128","refine_type":0,"ssize":"48","sub_dim":4}

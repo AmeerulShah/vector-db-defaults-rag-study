@@ -1,0 +1,9 @@
+fiqa 88 configs
+scifact 75 configs
+nfcorpus 75 configs
+trec-covid 75 configs
+fiqa__bge-base-en-v1.5 75 configs
+scifact__bge-base-en-v1.5 75 configs
+nfcorpus__bge-base-en-v1.5 75 configs
+trec-covid__bge-base-en-v1.5 75 configs
+PHASEC_DONE

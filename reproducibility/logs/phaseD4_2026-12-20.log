@@ -1,0 +1,53 @@
+c9cb8f126aa2e53319c7d52b055a07e482fa27104ea26d5e8410fb6fb4b71ae0
+milvus dflt ef=def: load 18s search 0.1s
+milvus dflt ef=40: load 18s search 0.0s
+milvus dflt ef=64: load 18s search 0.0s
+milvus dflt ef=128: load 18s search 0.0s
+milvus dflt ef=256: load 18s search 0.0s
+milvus dflt ef=512: load 18s search 0.0s
+DONE scifact milvus-ef Sun Dec 20 01:26:10 PST 2026
+milvus dflt ef=def: load 18s search 0.1s
+milvus dflt ef=40: load 18s search 0.0s
+milvus dflt ef=64: load 18s search 0.0s
+milvus dflt ef=128: load 18s search 0.0s
+milvus dflt ef=256: load 18s search 0.0s
+milvus dflt ef=512: load 18s search 0.0s
+DONE nfcorpus milvus-ef Sun Dec 20 01:26:28 PST 2026
+milvus dflt ef=def: load 40s search 0.1s
+milvus dflt ef=40: load 40s search 0.0s
+milvus dflt ef=64: load 40s search 0.0s
+milvus dflt ef=128: load 40s search 0.0s
+milvus dflt ef=256: load 40s search 0.0s
+milvus dflt ef=512: load 40s search 0.0s
+DONE trec-covid milvus-ef Sun Dec 20 01:27:09 PST 2026
+milvus dflt ef=def: load 27s search 0.2s
+milvus dflt ef=40: load 27s search 0.1s
+milvus dflt ef=64: load 27s search 0.1s
+milvus dflt ef=128: load 27s search 0.1s
+milvus dflt ef=256: load 27s search 0.2s
+milvus dflt ef=512: load 27s search 0.3s
+DONE fiqa__bge-base-en-v1.5 milvus-ef Sun Dec 20 01:27:37 PST 2026
+milvus dflt ef=def: load 18s search 0.1s
+milvus dflt ef=40: load 18s search 0.0s
+milvus dflt ef=64: load 18s search 0.0s
+milvus dflt ef=128: load 18s search 0.0s
+milvus dflt ef=256: load 18s search 0.0s
+milvus dflt ef=512: load 18s search 0.0s
+DONE scifact__bge-base-en-v1.5 milvus-ef Sun Dec 20 01:27:55 PST 2026
+milvus dflt ef=def: load 18s search 0.1s
+milvus dflt ef=40: load 18s search 0.0s
+milvus dflt ef=64: load 18s search 0.0s
+milvus dflt ef=128: load 18s search 0.0s
+milvus dflt ef=256: load 18s search 0.0s
+milvus dflt ef=512: load 18s search 0.0s
+DONE nfcorpus__bge-base-en-v1.5 milvus-ef Sun Dec 20 01:28:13 PST 2026
+milvus dflt ef=def: load 74s search 0.2s
+milvus dflt ef=40: load 74s search 0.0s
+milvus dflt ef=64: load 74s search 0.0s
+milvus dflt ef=128: load 74s search 0.0s
+milvus dflt ef=256: load 74s search 0.0s
+milvus dflt ef=512: load 74s search 0.0s
+DONE trec-covid__bge-base-en-v1.5 milvus-ef Sun Dec 20 01:29:28 PST 2026
+milvus dflt ef=128: load 1283s search 4.5s
+milvus dflt ef=512: load 1283s search 9.5s
+PHASED4_DONE Sun Dec 20 01:51:14 PST 2026

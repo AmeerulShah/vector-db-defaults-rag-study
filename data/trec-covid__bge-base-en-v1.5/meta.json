@@ -1,0 +1,10 @@
+{
+ "dataset": "trec-covid",
+ "model": "BAAI/bge-base-en-v1.5",
+ "n_docs": 171332,
+ "n_queries": 50,
+ "dim": 768,
+ "embed_sec": 2199.6,
+ "corpus_sha256": "6e9cc9d0918e576142c5ac0de3ce563c6b4a8da29fe29835551ac23c9842ffc0",
+ "queries_sha256": "2ead8f6f60bfb9a0bb31e19a037911f514e43383430cf4c5188de58c7c76f0ee"
+}

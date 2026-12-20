@@ -1,0 +1,149 @@
+qdrant dflt ef=def: load 8s search 1.3s
+qdrant dflt ef=40: load 8s search 1.1s
+qdrant dflt ef=64: load 8s search 1.1s
+qdrant dflt ef=128: load 8s search 1.5s
+qdrant dflt ef=256: load 8s search 1.9s
+qdrant dflt ef=512: load 8s search 2.4s
+pgvector dflt ef=def: load 21s search 0.8s
+pgvector dflt ef=40: load 21s search 0.7s
+pgvector dflt ef=64: load 21s search 0.9s
+pgvector dflt ef=128: load 21s search 1.3s
+pgvector dflt ef=256: load 21s search 2.2s
+pgvector dflt ef=512: load 21s search 3.2s
+chroma dflt ef=def: load 9s search 0.3s
+chroma dflt ef=40: load 9s search 12.0s
+chroma dflt ef=64: load 9s search 12.0s
+chroma dflt ef=128: load 9s search 12.4s
+chroma dflt ef=256: load 9s search 12.7s
+chroma dflt ef=512: load 9s search 14.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__dflt-efdef__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=def: load 8s search 1.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__dflt-ef40__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=40: load 8s search 0.8s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__dflt-ef64__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=64: load 8s search 0.9s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__dflt-ef128__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=128: load 8s search 1.4s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__dflt-ef256__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=256: load 8s search 1.9s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__dflt-ef512__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=512: load 8s search 2.9s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/code/run_sweep.py:12: ResourceWarning: unclosed <socket.socket fd=12, family=2, type=1, proto=6, laddr=('127.0.0.1', 50381), raddr=('127.0.0.1', 8080)>
+  e = ENGINES[n](); t0 = time.time(); e.load(ids, X, build=build); t1 = time.time()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__dflt-efdef__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus dflt ef=def: load 13s search 0.2s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__dflt-ef40__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus dflt ef=40: load 13s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__dflt-ef64__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus dflt ef=64: load 13s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__dflt-ef128__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus dflt ef=128: load 13s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__dflt-ef256__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus dflt ef=256: load 13s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__dflt-ef512__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus dflt ef=512: load 13s search 0.1s
+sys:1: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 50243), raddr=('127.0.0.1', 8000)>
+sys:1: ResourceWarning: unclosed <socket.socket fd=6, family=2, type=1, proto=6, laddr=('127.0.0.1', 50242), raddr=('127.0.0.1', 8000)>
+qdrant matched ef=16: load 8s search 1.0s
+qdrant matched ef=32: load 8s search 1.0s
+qdrant matched ef=64: load 8s search 1.2s
+qdrant matched ef=128: load 8s search 1.7s
+qdrant matched ef=256: load 8s search 1.9s
+qdrant matched ef=512: load 8s search 2.3s
+pgvector matched ef=16: load 28s search 0.6s
+pgvector matched ef=32: load 28s search 0.8s
+pgvector matched ef=64: load 28s search 1.0s
+pgvector matched ef=128: load 28s search 1.4s
+pgvector matched ef=256: load 28s search 2.1s
+pgvector matched ef=512: load 28s search 4.1s
+chroma matched ef=16: load 14s search 13.7s
+chroma matched ef=32: load 14s search 13.5s
+chroma matched ef=64: load 14s search 13.5s
+chroma matched ef=128: load 14s search 13.6s
+chroma matched ef=256: load 14s search 14.2s
+chroma matched ef=512: load 14s search 15.4s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__matched-ef16__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate matched ef=16: load 8s search 0.6s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__matched-ef32__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate matched ef=32: load 8s search 0.7s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__matched-ef64__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate matched ef=64: load 8s search 0.8s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__matched-ef128__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate matched ef=128: load 8s search 1.2s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__matched-ef256__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate matched ef=256: load 8s search 1.6s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__matched-ef512__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate matched ef=512: load 8s search 2.5s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/code/run_sweep.py:12: ResourceWarning: unclosed <socket.socket fd=12, family=2, type=1, proto=6, laddr=('127.0.0.1', 54597), raddr=('127.0.0.1', 8080)>
+  e = ENGINES[n](); t0 = time.time(); e.load(ids, X, build=build); t1 = time.time()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__matched-ef16__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus matched ef=16: load 11s search 0.2s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__matched-ef32__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus matched ef=32: load 11s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__matched-ef64__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus matched ef=64: load 11s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__matched-ef128__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus matched ef=128: load 11s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__matched-ef256__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus matched ef=256: load 11s search 0.1s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__matched-ef512__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus matched ef=512: load 11s search 0.1s
+sys:1: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 54498), raddr=('127.0.0.1', 8000)>
+sys:1: ResourceWarning: unclosed <socket.socket fd=6, family=2, type=1, proto=6, laddr=('127.0.0.1', 54497), raddr=('127.0.0.1', 8000)>
+PHASEB_DONE Thu Dec 10 11:05:49 PST 2026

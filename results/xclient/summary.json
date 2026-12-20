@@ -1,0 +1,14 @@
+{
+ "qdrant": {
+  "queries": 648,
+  "identical_lists": 1.0
+ },
+ "pgvector": {
+  "queries": 648,
+  "identical_lists": 1.0
+ },
+ "exact": {
+  "queries": 648,
+  "identical_lists": 1.0
+ }
+}

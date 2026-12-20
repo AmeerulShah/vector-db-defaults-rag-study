@@ -1,0 +1,29 @@
+== Sat Dec 19 23:02:15 PST 2026 qdrant
+8bab70214884f3519cc0ed2ac373a40b6d6f36780b0d8af1b8e5c13f06c37719
+qdrant dfltrep2 ef=def: load 364s search 8.2s
+DONE nq qdrant Sat Dec 19 23:08:33 PST 2026
+== Sat Dec 19 23:08:33 PST 2026 weaviate
+5386616686eeadc35e177bedeed77328bb62e1a8a5ad24f7f753318a235c4b5f
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dfltrep2-efdef__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dfltrep2 ef=def: load 968s search 34.5s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+sys:1: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 62823), raddr=('127.0.0.1', 8080)>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE nq weaviate Sat Dec 19 23:25:28 PST 2026
+== Sat Dec 19 23:25:28 PST 2026 milvus
+80fcbab1dbc40806e73f0b8d117758d2fb5b2ecdb25b11d2cfa5e0c002cef137
+milvus dfltrep2 ef=def: load 1244s search 3.3s
+DONE nq milvus Sat Dec 19 23:46:22 PST 2026
+== Sat Dec 19 23:46:22 PST 2026 pgvector
+831fa67d831ace108ddf741c8a39b4d9ad2d655b11ee7c7180f7e087f6bc02bd
+pgvector dfltrep2 ef=def: load 1116s search 13.6s
+DONE nq pgvector Sun Dec 20 00:05:35 PST 2026
+== Sun Dec 20 00:05:35 PST 2026 chroma
+fd9138fbd0dd226a1e275283b689a157bd0f3fc70524860a89ccbfc77d4da5e7
+chroma dfltrep2 ef=def: load 2096s search 9.6s
+DONE nq chroma Sun Dec 20 00:40:47 PST 2026
+PHASED2_DONE Sun Dec 20 00:40:47 PST 2026

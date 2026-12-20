@@ -1,0 +1,12 @@
+{
+ "qdrant__rep": 0.8621399176954733,
+ "qdrant__core1rep": 0.9794238683127573,
+ "weaviate__rep": 0.9835390946502057,
+ "weaviate__core1rep": 0.9886831275720164,
+ "chroma__rep": 0.9367283950617283,
+ "chroma__core1rep": 0.9423868312757202,
+ "pgvector__rep": 0.933127572016461,
+ "pgvector__core1rep": 0.9346707818930041,
+ "milvus__rep": 0.8786008230452675,
+ "milvus__core1rep": 1.0
+}

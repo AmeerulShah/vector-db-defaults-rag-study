@@ -1,0 +1,83 @@
+time="2026-12-20T12:43:23-08:00" level=info msg="starting colima"
+time="2026-12-20T12:43:23-08:00" level=info msg="runtime: docker"
+time="2026-12-20T12:43:23-08:00" level=info msg="starting ..." context=vm
+time="2026-12-20T12:43:23-08:00" level=info msg="Using the existing instance `colima`"
+time="2026-12-20T12:43:24-08:00" level=info msg="Starting the instance `colima` with internal VM driver `vz`"
+time="2026-12-20T12:43:24-08:00" level=info msg="[hostagent] hostagent socket created at $HOME"
+time="2026-12-20T12:43:24-08:00" level=info msg="[hostagent] Starting VZ (hint: to watch the boot progress, see `$HOME"
+time="2026-12-20T12:43:24-08:00" level=info msg="[hostagent] Mounting disk `colima` on `/mnt/lima-colima`"
+time="2026-12-20T12:43:24-08:00" level=info msg="[hostagent] Converting `$HOME (raw) to a raw disk `$HOME"
+time="2026-12-20T12:43:24-08:00" level=info msg="[hostagent] Setting up Rosetta share"
+time="2026-12-20T12:43:24-08:00" level=info msg="[hostagent] [VZ] - vm state change: running"
+time="2026-12-20T12:43:28-08:00" level=info msg="[hostagent] SSH server does not seem to be running on vsock port, using usernet forwarder"
+time="2026-12-20T12:43:29-08:00" level=info msg="SSH Local Port: 59575"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 1/5) 🕐 SSH connection (essential)"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 1/5) ✅ SSH connection"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 2/5) 🕐 User session to be ready for SSH (essential)"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 2/5) ✅ User session to be ready for SSH"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 3/5) 🕐 Persistent SSH ControlMaster (essential)"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 3/5) ✅ Persistent SSH ControlMaster"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 4/5) 🕐 Guest agent to be running"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Forwarding `/var/run/containerd/containerd.sock` (guest) to `$HOME (host)"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 4/5) ✅ Guest agent to be running"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 5/5) 🕐 Boot scripts to be finished"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Guest agent is running"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Time sync: guest agent is alive, starting time synchronization"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Not forwarding TCP 0.0.0.0:22"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Forwarding TCP from 127.0.0.1:53 to 127.0.0.1:53"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Forwarding `127.0.0.1:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-2972988679/sock` (host)"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Not forwarding TCP 192.168.5.1:53"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Not forwarding TCP [::]:22"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Forwarding TCP from [::1]:53 to 127.0.0.1:53"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Forwarding `[::1]:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-2313348002/sock` (host)"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Stopping forwarding `[::1]:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-2313348002/sock` (host)"
+time="2026-12-20T12:43:29-08:00" level=warning msg="[hostagent] failed to set up forwarding tcp port 53 (negligible if already forwarded)" error="listen tcp 0.0.0.0:53: bind: address already in use"
+time="2026-12-20T12:43:29-08:00" level=info msg="[hostagent] Not forwarding TCP [fe80::5055:55ff:fedb:a877]:53"
+time="2026-12-20T12:43:29-08:00" level=info msg="( 5/5) ✅ Boot scripts to be finished"
+time="2026-12-20T12:43:29-08:00" level=info msg="READY. Run `limactl shell colima` to open the shell."
+installing: 386 OK
+installing: amd64 OK
+{
+  "supported": [
+    "linux/arm64",
+    "linux/amd64",
+    "linux/386"
+  ],
+  "emulators": [
+    "python3.12",
+    "qemu-i386",
+    "qemu-x86_64",
+    "rosetta"
+  ]
+}
+  File: /proc/sys/fs/binfmt_misc/rosetta
+  Size: 0         	Blocks: 0          IO Block: 4096   regular empty file
+Device: 0,40	Inode: 3424        Links: 1
+Access: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+Access: 2026-12-20 12:43:27.726000000 -0800
+Modify: 2026-12-20 12:43:27.726000000 -0800
+Change: 2026-12-20 12:43:27.726000000 -0800
+ Birth: -
+time="2026-12-20T12:43:30-08:00" level=info msg="provisioning ..." context=docker
+colima
+Successfully created context "colima"
+colima
+Current context is now "colima"
+time="2026-12-20T12:43:32-08:00" level=info msg="starting ..." context=docker
+time="2026-12-20T12:43:33-08:00" level=info msg=done
+be7bb24fc4d720557c5bd53de560844680eab534ab2fe62333985924780dac45
+21d9e5a509cfb87d832426660af318b4d0c5cd950796a51de8d6fec0ec7549f4
+built qdrant
+saved qdrant macos
+built pgvector
+saved pgvector macos
+saved exact macos
+debconf: delaying package configuration, since apt-utils is not installed
+Linux-6.8.0-117-generic-aarch64-with-glibc2.39
+saved qdrant ubuntu
+saved pgvector ubuntu
+saved exact ubuntu
+{'qdrant': {'queries': 648, 'identical_lists': 1.0}, 'pgvector': {'queries': 648, 'identical_lists': 1.0}, 'exact': {'queries': 648, 'identical_lists': 1.0}}
+PHASEX_DONE Sun Dec 20 12:44:39 PST 2026

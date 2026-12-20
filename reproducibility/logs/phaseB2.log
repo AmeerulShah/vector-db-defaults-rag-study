@@ -1,0 +1,15 @@
+milvus settled ef=def: load 25s search 0.2s
+milvus settled ef=1: load 25s search 0.1s
+milvus settled ef=2: load 25s search 0.1s
+milvus settled ef=3: load 25s search 0.1s
+milvus settled ef=5: load 25s search 0.1s
+milvus settled ef=10: load 25s search 0.1s
+milvus matched ef=16: load 22s search 0.1s
+milvus matched ef=32: load 22s search 0.1s
+milvus matched ef=64: load 22s search 0.1s
+milvus matched ef=128: load 22s search 0.1s
+milvus matched ef=256: load 22s search 0.1s
+milvus matched ef=512: load 22s search 0.1s
+milvus settledrep1 ef=def: load 25s search 0.1s
+milvus settledrep2 ef=def: load 26s search 0.1s
+PHASEB2_DONE Thu Dec 10 11:10:25 PST 2026

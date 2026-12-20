@@ -1,0 +1,10 @@
+rag rows 72
+fiqa
+scifact
+nfcorpus
+trec-covid
+fiqa__bge-base-en-v1.5
+scifact__bge-base-en-v1.5
+nfcorpus__bge-base-en-v1.5
+trec-covid__bge-base-en-v1.5
+PHASEG_DONE 80

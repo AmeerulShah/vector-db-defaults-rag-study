@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating corpus split:   0%|          | 0/57638 [00:00<?, ? examples/s]Generating corpus split: 100%|██████████| 57638/57638 [00:00<00:00, 260114.32 examples/s]Generating corpus split: 100%|██████████| 57638/57638 [00:00<00:00, 258790.03 examples/s]
+Generating queries split:   0%|          | 0/6648 [00:00<?, ? examples/s]Generating queries split: 100%|██████████| 6648/6648 [00:00<00:00, 1881747.40 examples/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 19031.98it/s]
+st_fp32_cpu {'sec': 450.0, 'shape': [57638, 384]}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 18669.70it/s]
+st_fp32_mps {'sec': 155.1, 'shape': [57638, 384]}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 22852.55it/s]
+st_fp16_mps {'sec': 129.8, 'shape': [57638, 384]}
+gguf_f16 {'error': "KeyError: 'data'"}
+gguf_q8 {'error': "KeyError: 'data'"}
+2026-12-10 14:43:21.697 python[52850:3169031] 2026-12-10 14:43:21.697702 [W:onnxruntime:, coreml_execution_provider.cc:141 GetCapability] CoreMLExecutionProvider::GetCapability, number of partitions supported by CoreML: 74 number of nodes in the graph: 623 number of nodes supported by CoreML: 401
+2026-12-10 14:43:22.471 python[52850:3169031] 2026-12-10 14:43:22.471065 [W:onnxruntime:, session_state.cc:1618 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.
+2026-12-10 14:43:22.471 python[52850:3169031] 2026-12-10 14:43:22.471137 [W:onnxruntime:, session_state.cc:1620 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.

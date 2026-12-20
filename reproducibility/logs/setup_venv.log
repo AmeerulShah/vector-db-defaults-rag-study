@@ -1,0 +1,7 @@
+Using CPython 3.12.16
+Creating virtual environment at: venv
+Activate with: source venv/bin/activate
+ + validators==0.36.0
+ + weaviate-client==4.25.1
+ + xxhash==4.1.0
+VENV_OK 1.16.1 

@@ -1,0 +1,14 @@
+108f6d351dc5d4afb4943647af7a81a0baf67ecbf6b0633e8c8cb214fd22739b
+chroma dfltrep1 ef=def: load 2548s search 7.7s
+DONE nq chroma rep1 Sun Dec 20 01:23:40 PST 2026
+1b728d60d0b8100d240b3ecf0f8a411f4343cee8e21bad43b50b17412b8747c0
+milvus dflt ef=def: load 26s search 0.2s
+milvus dflt ef=40: load 26s search 0.1s
+milvus dflt ef=64: load 26s search 0.1s
+milvus dflt ef=128: load 26s search 0.1s
+milvus dflt ef=256: load 26s search 0.1s
+milvus dflt ef=512: load 26s search 0.2s
+milvus: load 25s search 0.1s
+milvus: load 25s search 0.1s
+milvus: load 25s search 0.1s
+PHASED3_DONE Sun Dec 20 01:25:34 PST 2026

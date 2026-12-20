@@ -1,0 +1,10 @@
+{
+ "dataset": "nfcorpus",
+ "model": "BAAI/bge-base-en-v1.5",
+ "n_docs": 3633,
+ "n_queries": 323,
+ "dim": 768,
+ "embed_sec": 65.5,
+ "corpus_sha256": "3722510ea44917283b72b0ea3b26f988d652f91d3aa983aa433fd4599dd201c7",
+ "queries_sha256": "7fe1a09c3b3191acdf4bba9e71408e6e2cf540943f974c2fe6f4d30265bed278"
+}

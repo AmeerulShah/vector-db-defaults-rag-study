@@ -1,0 +1,324 @@
+time="2026-12-20T08:19:13-08:00" level=info msg="starting colima"
+time="2026-12-20T08:19:13-08:00" level=info msg="runtime: docker"
+time="2026-12-20T08:19:13-08:00" level=info msg="starting ..." context=vm
+time="2026-12-20T08:19:13-08:00" level=info msg="Using the existing instance `colima`"
+time="2026-12-20T08:19:13-08:00" level=info msg="Starting the instance `colima` with internal VM driver `vz`"
+time="2026-12-20T08:19:14-08:00" level=info msg="[hostagent] hostagent socket created at $HOME"
+time="2026-12-20T08:19:14-08:00" level=info msg="[hostagent] Starting VZ (hint: to watch the boot progress, see `$HOME"
+time="2026-12-20T08:19:14-08:00" level=info msg="[hostagent] Mounting disk `colima` on `/mnt/lima-colima`"
+time="2026-12-20T08:19:14-08:00" level=info msg="[hostagent] Converting `$HOME (raw) to a raw disk `$HOME"
+time="2026-12-20T08:19:14-08:00" level=info msg="[hostagent] Setting up Rosetta share"
+time="2026-12-20T08:19:14-08:00" level=info msg="[hostagent] [VZ] - vm state change: running"
+time="2026-12-20T08:19:17-08:00" level=info msg="[hostagent] SSH server does not seem to be running on vsock port, using usernet forwarder"
+time="2026-12-20T08:19:17-08:00" level=info msg="SSH Local Port: 49984"
+time="2026-12-20T08:19:17-08:00" level=info msg="( 1/5) 🕐 SSH connection (essential)"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 1/5) ✅ SSH connection"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 2/5) 🕐 User session to be ready for SSH (essential)"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 2/5) ✅ User session to be ready for SSH"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 3/5) 🕐 Persistent SSH ControlMaster (essential)"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 3/5) ✅ Persistent SSH ControlMaster"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 4/5) 🕐 Guest agent to be running"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Forwarding `/var/run/containerd/containerd.sock` (guest) to `$HOME (host)"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Guest agent is running"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Time sync: guest agent is alive, starting time synchronization"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 4/5) ✅ Guest agent to be running"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 5/5) 🕐 Boot scripts to be finished"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Forwarding TCP from 127.0.0.1:53 to 127.0.0.1:53"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Forwarding `127.0.0.1:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-3599667035/sock` (host)"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Not forwarding TCP 192.168.5.1:53"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Not forwarding TCP 0.0.0.0:22"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Not forwarding TCP [fe80::5055:55ff:fedb:a877]:53"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Forwarding TCP from [::1]:53 to 127.0.0.1:53"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Forwarding `[::1]:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-2783886158/sock` (host)"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Stopping forwarding `[::1]:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-2783886158/sock` (host)"
+time="2026-12-20T08:19:18-08:00" level=warning msg="[hostagent] failed to set up forwarding tcp port 53 (negligible if already forwarded)" error="listen tcp 0.0.0.0:53: bind: address already in use"
+time="2026-12-20T08:19:18-08:00" level=info msg="[hostagent] Not forwarding TCP [::]:22"
+time="2026-12-20T08:19:18-08:00" level=info msg="( 5/5) ✅ Boot scripts to be finished"
+time="2026-12-20T08:19:18-08:00" level=info msg="READY. Run `limactl shell colima` to open the shell."
+installing: 386 OK
+installing: amd64 OK
+{
+  "supported": [
+    "linux/arm64",
+    "linux/amd64",
+    "linux/386"
+  ],
+  "emulators": [
+    "python3.12",
+    "qemu-i386",
+    "qemu-x86_64",
+    "rosetta"
+  ]
+}
+  File: /proc/sys/fs/binfmt_misc/rosetta
+  Size: 0         	Blocks: 0          IO Block: 4096   regular empty file
+Device: 0,40	Inode: 6412        Links: 1
+Access: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+Access: 2026-12-20 08:19:16.714000000 -0800
+Modify: 2026-12-20 08:19:16.714000000 -0800
+Change: 2026-12-20 08:19:16.714000000 -0800
+ Birth: -
+time="2026-12-20T08:19:19-08:00" level=info msg="provisioning ..." context=docker
+colima
+Successfully created context "colima"
+colima
+Current context is now "colima"
+time="2026-12-20T08:19:21-08:00" level=info msg="starting ..." context=docker
+time="2026-12-20T08:19:22-08:00" level=info msg=done
+86e98acedd3f49a24a8db877c04db8a958420a53be5b0a333de042c9710084cc
+qdrant: load 19s search 0.9s
+qdrant: load 19s search 0.9s
+qdrant: load 17s search 0.9s
+DONE qdrant Sun Dec 20 08:20:25 PST 2026
+08b3bcd59c90c8b40f67fb806d55f34a754c39afc5e376c86723e587d3cf72d0
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 333, in _ping_grpc
+    res = self._grpc_channel.unary_unary(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/code/run_pilot.py", line 9, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+                                        ^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 79, in load
+    self.R = Reconfigure; self.c = weaviate.connect_to_local(port=8080, grpc_port=50051); self.ids = ids
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 225, in connect_to_local
+    return __connect(
+           ^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 404, in __connect
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 400, in __connect
+    client.connect()
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/client_executor.py", line 153, in connect
+    return executor.execute(
+           ^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 99, in execute
+    return cast(T, exception_callback(e))
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 38, in raise_exception
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 80, in execute
+    call = method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 1003, in connect
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 999, in connect
+    executor.result(self._ping_grpc("sync"))
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 355, in _ping_grpc
+    self.__handle_ping_exception(e)
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 369, in __handle_ping_exception
+    raise WeaviateGRPCUnavailableError(
+weaviate.exceptions.WeaviateGRPCUnavailableError: 
+Weaviate v1.36.0 makes use of a high-speed gRPC API as well as a REST API.
+Unfortunately, the gRPC health check against Weaviate could not be completed.
+
+This error could be due to one of several reasons:
+- The gRPC traffic at the specified port is blocked by a firewall.
+- gRPC is not enabled or incorrectly configured on the server or the client.
+    - Please check that the server address and port (localhost:50051) are correct.
+- your connection is unstable or has a high latency. In this case you can:
+    - increase init-timeout in `weaviate.connect_to_local(additional_config=wvc.init.AdditionalConfig(timeout=wvc.init.Timeout(init=X)))`
+    - disable startup checks by connecting using `skip_init_checks=True`
+
+The gRPC call failed with: UNAVAILABLE - failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 333, in _ping_grpc
+    res = self._grpc_channel.unary_unary(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/code/run_pilot.py", line 9, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+                                        ^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 79, in load
+    self.R = Reconfigure; self.c = weaviate.connect_to_local(port=8080, grpc_port=50051); self.ids = ids
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 225, in connect_to_local
+    return __connect(
+           ^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 404, in __connect
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 400, in __connect
+    client.connect()
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/client_executor.py", line 153, in connect
+    return executor.execute(
+           ^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 99, in execute
+    return cast(T, exception_callback(e))
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 38, in raise_exception
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 80, in execute
+    call = method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 1003, in connect
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 999, in connect
+    executor.result(self._ping_grpc("sync"))
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 355, in _ping_grpc
+    self.__handle_ping_exception(e)
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 369, in __handle_ping_exception
+    raise WeaviateGRPCUnavailableError(
+weaviate.exceptions.WeaviateGRPCUnavailableError: 
+Weaviate v1.36.0 makes use of a high-speed gRPC API as well as a REST API.
+Unfortunately, the gRPC health check against Weaviate could not be completed.
+
+This error could be due to one of several reasons:
+- The gRPC traffic at the specified port is blocked by a firewall.
+- gRPC is not enabled or incorrectly configured on the server or the client.
+    - Please check that the server address and port (localhost:50051) are correct.
+- your connection is unstable or has a high latency. In this case you can:
+    - increase init-timeout in `weaviate.connect_to_local(additional_config=wvc.init.AdditionalConfig(timeout=wvc.init.Timeout(init=X)))`
+    - disable startup checks by connecting using `skip_init_checks=True`
+
+The gRPC call failed with: UNAVAILABLE - failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 333, in _ping_grpc
+    res = self._grpc_channel.unary_unary(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/code/run_pilot.py", line 9, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+                                        ^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 79, in load
+    self.R = Reconfigure; self.c = weaviate.connect_to_local(port=8080, grpc_port=50051); self.ids = ids
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 225, in connect_to_local
+    return __connect(
+           ^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 404, in __connect
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 400, in __connect
+    client.connect()
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/client_executor.py", line 153, in connect
+    return executor.execute(
+           ^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 99, in execute
+    return cast(T, exception_callback(e))
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 38, in raise_exception
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 80, in execute
+    call = method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 1003, in connect
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 999, in connect
+    executor.result(self._ping_grpc("sync"))
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 355, in _ping_grpc
+    self.__handle_ping_exception(e)
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 369, in __handle_ping_exception
+    raise WeaviateGRPCUnavailableError(
+weaviate.exceptions.WeaviateGRPCUnavailableError: 
+Weaviate v1.36.0 makes use of a high-speed gRPC API as well as a REST API.
+Unfortunately, the gRPC health check against Weaviate could not be completed.
+
+This error could be due to one of several reasons:
+- The gRPC traffic at the specified port is blocked by a firewall.
+- gRPC is not enabled or incorrectly configured on the server or the client.
+    - Please check that the server address and port (localhost:50051) are correct.
+- your connection is unstable or has a high latency. In this case you can:
+    - increase init-timeout in `weaviate.connect_to_local(additional_config=wvc.init.AdditionalConfig(timeout=wvc.init.Timeout(init=X)))`
+    - disable startup checks by connecting using `skip_init_checks=True`
+
+The gRPC call failed with: UNAVAILABLE - failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused
+
+DONE weaviate Sun Dec 20 08:20:36 PST 2026
+849dc33ebbcf8b687f5b351dad4f6bf90b7504858466d541623b8168990836fa
+chroma: load 17s search 0.2s
+chroma: load 16s search 0.2s
+chroma: load 16s search 0.2s
+DONE chroma Sun Dec 20 08:21:32 PST 2026
+Unable to find image 'pgvector:pg17' locally
+docker: Error response from daemon: pull access denied for pgvector, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+Traceback (most recent call last):
+  File "$VDB/code/run_pilot.py", line 9, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+                                        ^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 35, in load
+    self.conn = psycopg.connect("postgresql://postgres:bench@127.0.0.1:5432/postgres", autocommit=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/psycopg/connection.py", line 126, in connect
+    raise last_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+Traceback (most recent call last):
+  File "$VDB/code/run_pilot.py", line 9, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+                                        ^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 35, in load
+    self.conn = psycopg.connect("postgresql://postgres:bench@127.0.0.1:5432/postgres", autocommit=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/psycopg/connection.py", line 126, in connect
+    raise last_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+Traceback (most recent call last):
+  File "$VDB/code/run_pilot.py", line 9, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+                                        ^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 35, in load
+    self.conn = psycopg.connect("postgresql://postgres:bench@127.0.0.1:5432/postgres", autocommit=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/psycopg/connection.py", line 126, in connect
+    raise last_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+DONE pgvector Sun Dec 20 08:21:53 PST 2026
+7a4de25238441573adebd7eb96363664029628f018a63fff2c4b5adb64de7879
+milvus: load 40s search 0.2s
+milvus: load 40s search 0.2s
+milvus: load 41s search 0.2s
+DONE milvus Sun Dec 20 08:24:01 PST 2026
+{'qdrant__rep': 0.8621399176954733, 'qdrant__core1rep': 0.9794238683127573, 'weaviate__rep': 0.9835390946502057, 'chroma__rep': 0.9367283950617283, 'chroma__core1rep': 0.9423868312757202, 'pgvector__rep': 0.933127572016461, 'milvus__rep': 0.8786008230452675, 'milvus__core1rep': 1.0}
+PHASEH_DONE Sun Dec 20 08:24:01 PST 2026

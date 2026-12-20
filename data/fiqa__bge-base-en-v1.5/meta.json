@@ -1,0 +1,10 @@
+{
+ "dataset": "fiqa",
+ "model": "BAAI/bge-base-en-v1.5",
+ "n_docs": 57638,
+ "n_queries": 648,
+ "dim": 768,
+ "embed_sec": 589.7,
+ "corpus_sha256": "44fb7b6c8082b422110a3bdc97be3cfc121334bc3be06d28644d5ed640fa5b2e",
+ "queries_sha256": "be78aca25481d0530d3f6f05777b464276127bdce9025d151a200e32ebdce46c"
+}

@@ -1,0 +1,148 @@
+== Thu Dec 10 10:51:30 PST 2026 resize colima to 12 GB
+time="2026-12-10T10:51:31-08:00" level=info msg="stopping colima"
+time="2026-12-10T10:51:31-08:00" level=info msg="stopping ..." context=docker
+Stopping 'docker.service', but its triggering units are still active:
+docker.socket
+colima
+time="2026-12-10T10:51:31-08:00" level=info msg="stopping ..." context=vm
+time="2026-12-10T10:51:31-08:00" level=info msg="Sending SIGINT to hostagent process 35414"
+time="2026-12-10T10:51:31-08:00" level=info msg="Waiting for the host agent and the driver processes to shut down"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding TCP from 0.0.0.0:6333 to 0.0.0.0:6333"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding TCP from [::]:6333 to 0.0.0.0:6333"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding TCP from 0.0.0.0:8000 to 0.0.0.0:8000"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding TCP from [::]:8000 to 0.0.0.0:8000"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding TCP from 0.0.0.0:5432 to 0.0.0.0:5432"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding TCP from [::]:5432 to 0.0.0.0:5432"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Received SIGINT, shutting down the host agent"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Shutting down the host agent"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding `/var/run/containerd/containerd.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:51:31-08:00" level=info msg="[hostagent] Stopping forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:51:32-08:00" level=info msg="[hostagent] Unmounting disk `colima`"
+time="2026-12-10T10:51:32-08:00" level=info msg="[hostagent] Shutting down VZ"
+time="2026-12-10T10:51:32-08:00" level=info msg="[hostagent] [VZ] - vm state change: stopped"
+time="2026-12-10T10:51:32-08:00" level=info msg="Waiting for the instance to shut down"
+time="2026-12-10T10:51:33-08:00" level=info msg="The instance colima has shut down"
+time="2026-12-10T10:51:33-08:00" level=info msg=done
+time="2026-12-10T10:51:34-08:00" level=info msg="starting colima"
+time="2026-12-10T10:51:34-08:00" level=info msg="runtime: docker"
+time="2026-12-10T10:51:34-08:00" level=info msg="starting ..." context=vm
+time="2026-12-10T10:51:34-08:00" level=info msg="Using the existing instance `colima`"
+time="2026-12-10T10:51:35-08:00" level=info msg="Starting the instance `colima` with internal VM driver `vz`"
+time="2026-12-10T10:51:35-08:00" level=info msg="[hostagent] hostagent socket created at $HOME"
+time="2026-12-10T10:51:35-08:00" level=info msg="[hostagent] Starting VZ (hint: to watch the boot progress, see `$HOME"
+time="2026-12-10T10:51:35-08:00" level=info msg="[hostagent] Mounting disk `colima` on `/mnt/lima-colima`"
+time="2026-12-10T10:51:35-08:00" level=info msg="[hostagent] Converting `$HOME (raw) to a raw disk `$HOME"
+time="2026-12-10T10:51:35-08:00" level=info msg="[hostagent] [VZ] - vm state change: running"
+time="2026-12-10T10:51:39-08:00" level=info msg="[hostagent] SSH server does not seem to be running on vsock port, using usernet forwarder"
+time="2026-12-10T10:51:39-08:00" level=info msg="SSH Local Port: 60342"
+time="2026-12-10T10:51:39-08:00" level=info msg="( 1/5) 🕐 SSH connection (essential)"
+time="2026-12-10T10:51:39-08:00" level=info msg="( 1/5) ✅ SSH connection"
+time="2026-12-10T10:51:39-08:00" level=info msg="( 2/5) 🕐 User session to be ready for SSH (essential)"
+time="2026-12-10T10:51:39-08:00" level=info msg="( 2/5) ✅ User session to be ready for SSH"
+time="2026-12-10T10:51:39-08:00" level=info msg="( 3/5) 🕐 Persistent SSH ControlMaster (essential)"
+time="2026-12-10T10:51:39-08:00" level=info msg="( 3/5) ✅ Persistent SSH ControlMaster"
+time="2026-12-10T10:51:39-08:00" level=info msg="( 4/5) 🕐 Guest agent to be running"
+time="2026-12-10T10:51:39-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:51:39-08:00" level=info msg="[hostagent] Forwarding `/var/run/containerd/containerd.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:51:39-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Guest agent is running"
+time="2026-12-10T10:51:40-08:00" level=info msg="( 4/5) ✅ Guest agent to be running"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Time sync: guest agent is alive, starting time synchronization"
+time="2026-12-10T10:51:40-08:00" level=info msg="( 5/5) 🕐 Boot scripts to be finished"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Not forwarding TCP 192.168.5.1:53"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Not forwarding TCP 0.0.0.0:22"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Forwarding TCP from 127.0.0.1:53 to 127.0.0.1:53"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Forwarding `127.0.0.1:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-3617823923/sock` (host)"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Forwarding TCP from [::1]:53 to 127.0.0.1:53"
+time="2026-12-10T10:51:40-08:00" level=info msg="[hostagent] Forwarding `[::1]:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-2391144266/sock` (host)"
+time="2026-12-10T10:51:40-08:00" level=info msg="( 5/5) ✅ Boot scripts to be finished"
+time="2026-12-10T10:51:40-08:00" level=info msg="READY. Run `limactl shell colima` to open the shell."
+installing: 386 OK
+installing: amd64 OK
+{
+  "supported": [
+    "linux/arm64",
+    "linux/amd64",
+    "linux/386"
+  ],
+  "emulators": [
+    "python3.12",
+    "qemu-i386",
+    "qemu-x86_64"
+  ]
+}
+time="2026-12-10T10:51:40-08:00" level=info msg="provisioning ..." context=docker
+colima
+Successfully created context "colima"
+colima
+Current context is now "colima"
+time="2026-12-10T10:51:42-08:00" level=info msg="starting ..." context=docker
+time="2026-12-10T10:51:42-08:00" level=info msg=done
+164e1ebeefda81d581c4067744f7aef0440778a1a28e5265594793ba24b0d3fa
+6e3f866c53e73a3c7d7653a7a192282a843fd1da53ca47064b89436df8329db3
+e6e0bcc0f566e119a597f380a45ab0d21effbfef5190e4b518ca2b33e3827fc2
+638e14f25d48898595dd9913339690d8bc89fe43e6f8069c85747df6bd4180f5
+5f60745e005a0a37a65960d33f076079e3a3ecdf2965ddf9bd1d2a25490e9b2f
+vm milvusdb/milvus:v2.6.6 Up 2 seconds
+vw semitechnologies/weaviate:1.36.0 Up 4 minutes
+vc chromadb/chroma:1.3.5 Up 4 minutes
+vp pgvector/pgvector:pg17 Up 4 minutes
+vq qdrant/qdrant:v1.16.2 Up 4 minutes
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__default__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate: load 8s search 1.2s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/code/run_pilot.py:9: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 60760), raddr=('127.0.0.1', 8080)>
+  e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__default__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus: load 4s search 0.2s
+$VDB/venv/lib/python3.12/site-packages/qdrant_client/qdrant_remote.py:287: UserWarning: Qdrant client version 1.20.0 is incompatible with server version 1.16.2. Major versions should match and minor version difference must not exceed 1. Set check_compatibility=False to skip version check.
+  show_warning(
+qdrant: load 12s search 1.4s
+pgvector: load 20s search 0.7s
+chroma: load 9s search 0.3s
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__rep1__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate: load 8s search 1.1s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/code/run_pilot.py:9: ResourceWarning: unclosed <socket.socket fd=11, family=2, type=1, proto=6, laddr=('127.0.0.1', 61576), raddr=('127.0.0.1', 8080)>
+  e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__rep1__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus: load 4s search 0.2s
+sys:1: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 61554), raddr=('127.0.0.1', 8000)>
+sys:1: ResourceWarning: unclosed <socket.socket fd=6, family=2, type=1, proto=6, laddr=('127.0.0.1', 61553), raddr=('127.0.0.1', 8000)>
+$VDB/venv/lib/python3.12/site-packages/qdrant_client/qdrant_remote.py:287: UserWarning: Qdrant client version 1.20.0 is incompatible with server version 1.16.2. Major versions should match and minor version difference must not exceed 1. Set check_compatibility=False to skip version check.
+  show_warning(
+qdrant: load 11s search 1.3s
+pgvector: load 21s search 0.7s
+chroma: load 9s search 0.3s
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__rep2__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate: load 9s search 1.1s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/code/run_pilot.py:9: ResourceWarning: unclosed <socket.socket fd=11, family=2, type=1, proto=6, laddr=('127.0.0.1', 62393), raddr=('127.0.0.1', 8080)>
+  e = ENGINES[n](); t0 = time.time(); e.load(ids, X); t1 = time.time(); res = e.search(Q, k); t2 = time.time()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/milvus__rep2__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+milvus: load 4s search 0.3s
+sys:1: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 62384), raddr=('127.0.0.1', 8000)>
+sys:1: ResourceWarning: unclosed <socket.socket fd=6, family=2, type=1, proto=6, laddr=('127.0.0.1', 62383), raddr=('127.0.0.1', 8000)>
+PHASEA_DONE Thu Dec 10 10:58:08 PST 2026

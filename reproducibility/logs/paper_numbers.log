@@ -1,0 +1,10 @@
+fiqa
+scifact
+nfcorpus
+trec-covid
+fiqa__bge-base-en-v1.5
+scifact__bge-base-en-v1.5
+nfcorpus__bge-base-en-v1.5
+trec-covid__bge-base-en-v1.5
+nq
+NUMBERS_DONE

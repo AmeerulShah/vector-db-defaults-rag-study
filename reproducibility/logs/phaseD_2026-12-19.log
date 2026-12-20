@@ -1,0 +1,217 @@
+== Sat Dec 19 18:54:08 PST 2026 qdrant
+281aca5c0b310cdf933c29f3a34c03a49a533c2a949be926d3462164b43cbf24
+qdrant dflt ef=def: load 329s search 8.1s
+qdrant dflt ef=128: load 329s search 8.1s
+qdrant dflt ef=512: load 329s search 17.1s
+DONE nq qdrant Sat Dec 19 19:00:17 PST 2026
+== Sat Dec 19 19:00:17 PST 2026 weaviate
+5e4c87158909eac514c4d09164c306b515a8b9dfc4fed55d2991f88bc220fb84
+KILLED weaviate OOM (exit 137, 10 GB VM); restarting colima at 14 GB Sat Dec 19 19:18:27 PST 2026
+== Sat Dec 19 19:21:52 PST 2026 weaviate
+84b31152c0628af9907ff8acdb6f82c9a4d6c3333a6389af14a149335f5618ac
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dflt-efdef__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=def: load 871s search 36.6s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dflt-ef128__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=128: load 871s search 31.6s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dflt-ef512__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=512: load 871s search 44.1s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+sys:1: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 56166), raddr=('127.0.0.1', 8080)>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dfltrep1-efdef__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dfltrep1 ef=def: load 918s search 33.2s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+sys:1: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 57319), raddr=('127.0.0.1', 8080)>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE nq weaviate Sat Dec 19 19:54:20 PST 2026
+== Sat Dec 19 19:54:20 PST 2026 milvus
+c29feb11d807995d4eadc574cce01897a4d91c0818489ecfdd488dd692486c8e
+milvus dflt ef=def: load 1209s search 2.1s
+milvus dflt ef=128: load 1209s search 1.0s
+milvus dflt ef=512: load 1209s search 0.9s
+milvus dfltrep1 ef=def: load 1328s search 2.4s
+DONE nq milvus Sat Dec 19 20:36:51 PST 2026
+== Sat Dec 19 20:36:51 PST 2026 pgvector
+c59dfcbad283863cf91171d8aeea82b7d9675d46d729105df2bf576d68277d91
+pgvector dflt ef=def: load 1097s search 13.6s
+pgvector dflt ef=128: load 1097s search 26.1s
+pgvector dflt ef=512: load 1097s search 78.7s
+pgvector dfltrep1 ef=def: load 1077s search 12.3s
+DONE nq pgvector Sat Dec 19 21:15:38 PST 2026
+== Sat Dec 19 21:15:38 PST 2026 chroma
+21e59d9cc5bf901b4b90d51d9adac2af695dbd9751bae78c55c1fb76206e77bf
+chroma dflt ef=def: load 2013s search 3.3s
+chroma dflt ef=128: load 2013s search 2674.0s
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 231, in _receive_event
+    raise RemoteProtocolError(msg)
+httpcore.RemoteProtocolError: Server disconnected without sending a response.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/code/run_sweep.py", line 15, in <module>
+    efv = None if ef == "def" else int(ef); t2 = time.time(); res = e.search(Q, k, ef=efv); t3 = time.time()
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 68, in search
+    self._create(self.build, ef)
+  File "$VDB/code/engines.py", line 64, in _create
+    self.col.add(ids=[str(i) for i in range(s, min(s + 1000, len(self.ids)))], embeddings=self.X[s:s + 1000].tolist())
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/models/Collection.py", line 118, in add
+    self._client._add(
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/telemetry/opentelemetry/__init__.py", line 150, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/fastapi.py", line 661, in _add
+    self._submit_batch(
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/telemetry/opentelemetry/__init__.py", line 150, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/fastapi.py", line 634, in _submit_batch
+    self._make_request("post", url, json=data)
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/fastapi.py", line 131, in _make_request
+    response = self._session.request(method, url, **cast(Any, kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME", line 158, in __exit__
+    self.gen.throw(value)
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.RemoteProtocolError: Server disconnected without sending a response.
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME", line 158, in __exit__
+    self.gen.throw(value)
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/client.py", line 134, in get_user_identity
+    return self._server.get_user_identity()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/telemetry/opentelemetry/__init__.py", line 150, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/fastapi.py", line 226, in get_user_identity
+    return UserIdentity(**self._make_request("get", "/auth/identity"))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/fastapi.py", line 131, in _make_request
+    response = self._session.request(method, url, **cast(Any, kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME", line 158, in __exit__
+    self.gen.throw(value)
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/code/run_sweep.py", line 12, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X, build=build); t1 = time.time()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 51, in load
+    self.c = chromadb.HttpClient(host="127.0.0.1", port=8000); self.ids = ids; self.build = build; self.X = X
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/__init__.py", line 311, in HttpClient
+    return ClientCreator(tenant=tenant, database=database, settings=settings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/client.py", line 79, in __init__
+    user_identity = self.get_user_identity()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/chromadb/api/client.py", line 136, in get_user_identity
+    raise ValueError(
+ValueError: Could not connect to a Chroma server. Are you sure it is running?
+DONE nq chroma Sat Dec 19 23:02:04 PST 2026
+PHASED_DONE Sat Dec 19 23:02:04 PST 2026

@@ -1,0 +1,265 @@
+exact: load 3s search 3.4s
+== Thu Dec 10 12:13:44 PST 2026 qdrant
+343644c31206604727a6021205377fdc2df6d24b065eb78e3c5a2fa4fdbf3653
+$VDB/code/phaseC.sh: line 11: 46406 Terminated: 15          caffeinate -i $PY run_sweep.py nq $E dflt default def,128,512 10
+qdrant dfltrep1 ef=def: load 375s search 10.7s
+== Thu Dec 10 13:10:35 PST 2026 weaviate
+375144a45b578ac63b04eaa98dd05df9a471e3c73c45ffbf3c8bbecbf10108d0
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 50, in with_exponential_backoff
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Stream removed (Socket closed)"
+	debug_error_string = "UNAVAILABLE:Stream removed (Socket closed)"
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 50, in with_exponential_backoff
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 50, in with_exponential_backoff
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B::1%5D:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B::1%5D:50051: Failed to connect to remote host: Connection refused"
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 50, in with_exponential_backoff
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 50, in with_exponential_backoff
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 50, in with_exponential_backoff
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 1030, in grpc_search
+    res = _Retry(4).with_exponential_backoff(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 61, in with_exponential_backoff
+    return self.with_exponential_backoff(count + 1, error, f, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 61, in with_exponential_backoff
+    return self.with_exponential_backoff(count + 1, error, f, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 61, in with_exponential_backoff
+    return self.with_exponential_backoff(count + 1, error, f, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 2 more times]
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/retry.py", line 60, in with_exponential_backoff
+    raise WeaviateRetryError(str(e), count) from e
+weaviate.exceptions.WeaviateRetryError: The request to Weaviate failed after 5 retries. Details: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/code/run_sweep.py", line 15, in <module>
+    efv = None if ef == "def" else int(ef); t2 = time.time(); res = e.search(Q, k, ef=efv); t3 = time.time()
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 89, in search
+    return [[self.ids[int(o.properties["i"])] for o in self.col.query.near_vector(near_vector=q.tolist(), limit=k, return_properties=["i"]).objects] for q in Q]
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/collections/queries/near_vector/query/executor.py", line 442, in near_vector
+    return executor.execute(
+           ^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 99, in execute
+    return cast(T, exception_callback(e))
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 38, in raise_exception
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 80, in execute
+    call = method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 1045, in grpc_search
+    raise _search_error(request, str(e)) from e  # pyright: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+weaviate.exceptions.WeaviateQueryError: Query call with protocol GRPC search failed with message The request to Weaviate failed after 5 retries. Details: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNKNOWN: ipv4:127.0.0.1:50051: Failed to connect to remote host: Connection refused"
+>.
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+sys:1: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 61879), raddr=('127.0.0.1', 8080)>
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME", line 158, in __exit__
+    self.gen.throw(value)
+  File "$VDB/venv/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 454, in _open_connections_rest
+    response = client.get(oidc_url, timeout=self.timeout_config.init)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 1053, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$HOME", line 158, in __exit__
+    self.gen.throw(value)
+  File "$VDB/venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/code/run_sweep.py", line 12, in <module>
+    e = ENGINES[n](); t0 = time.time(); e.load(ids, X, build=build); t1 = time.time()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 79, in load
+    self.R = Reconfigure; self.c = weaviate.connect_to_local(port=8080, grpc_port=50051); self.ids = ids
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 225, in connect_to_local
+    return __connect(
+           ^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 404, in __connect
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/helpers.py", line 400, in __connect
+    client.connect()
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/client_executor.py", line 153, in connect
+    return executor.execute(
+           ^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 99, in execute
+    return cast(T, exception_callback(e))
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 38, in raise_exception
+    raise e
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/executor.py", line 80, in execute
+    call = method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 958, in connect
+    self._open_connections_rest(self._auth, "sync")
+  File "$VDB/venv/lib/python3.12/site-packages/weaviate/connect/v4.py", line 456, in _open_connections_rest
+    raise WeaviateConnectionError(
+weaviate.exceptions.WeaviateConnectionError: Connection to Weaviate failed. Details: Error: [Errno 61] Connection refused. 
+Is Weaviate running and reachable at http://localhost:8080?
+== Thu Dec 10 13:28:16 PST 2026 chroma
+b072968c40fd8adc8c1575d23a413027fd568e7918f4a7c6eeb663fc72871f94
+chroma dflt ef=def: load 1939s search 4.1s

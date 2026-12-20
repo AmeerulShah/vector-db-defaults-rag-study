@@ -1,0 +1,10 @@
+{
+ "dataset": "nq",
+ "model": "BAAI/bge-small-en-v1.5",
+ "n_docs": 2681468,
+ "n_queries": 3452,
+ "dim": 384,
+ "embed_sec": 4797.3,
+ "corpus_sha256": "0d31ad8219a9e47bd6fadb251c279121d9832ba08706c7c6eb705b17098a84a7",
+ "queries_sha256": "b19beca395cf174e53d92ac34540a1eaa19f6a3a2b95fcb90e02ac1292c912bf"
+}

@@ -1,0 +1,10 @@
+{
+ "dataset": "scifact",
+ "model": "BAAI/bge-small-en-v1.5",
+ "n_docs": 5183,
+ "n_queries": 300,
+ "dim": 384,
+ "embed_sec": 30.8,
+ "corpus_sha256": "7e179e99bef29c49460c3651a7c70cc558ac4343913df1efc2766c95ab33b31a",
+ "queries_sha256": "19fca304989fe784dfc262e9501a48424f7a8ccb64c68f96e03350c6cde2fdd8"
+}

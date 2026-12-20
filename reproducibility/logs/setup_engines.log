@@ -1,0 +1,78 @@
+time="2026-12-10T10:42:01-08:00" level=info msg="starting colima"
+time="2026-12-10T10:42:01-08:00" level=info msg="runtime: docker"
+time="2026-12-10T10:42:01-08:00" level=info msg="resizing disk to 30GiB..." context=vm
+time="2026-12-10T10:42:01-08:00" level=info msg="starting ..." context=vm
+time="2026-12-10T10:42:01-08:00" level=info msg="Using the existing instance `colima`"
+time="2026-12-10T10:42:01-08:00" level=info msg="Starting the instance `colima` with internal VM driver `vz`"
+time="2026-12-10T10:42:02-08:00" level=info msg="[hostagent] hostagent socket created at $HOME"
+time="2026-12-10T10:42:02-08:00" level=info msg="[hostagent] Starting VZ (hint: to watch the boot progress, see `$HOME"
+time="2026-12-10T10:42:02-08:00" level=info msg="[hostagent] Mounting disk `colima` on `/mnt/lima-colima`"
+time="2026-12-10T10:42:02-08:00" level=info msg="[hostagent] Converting `$HOME (raw) to a raw disk `$HOME"
+time="2026-12-10T10:42:02-08:00" level=info msg="[hostagent] [VZ] - vm state change: running"
+time="2026-12-10T10:42:07-08:00" level=info msg="[hostagent] SSH server does not seem to be running on vsock port, using usernet forwarder"
+time="2026-12-10T10:42:07-08:00" level=info msg="SSH Local Port: 58647"
+time="2026-12-10T10:42:07-08:00" level=info msg="( 1/5) 🕐 SSH connection (essential)"
+time="2026-12-10T10:42:07-08:00" level=info msg="( 1/5) ✅ SSH connection"
+time="2026-12-10T10:42:07-08:00" level=info msg="( 2/5) 🕐 User session to be ready for SSH (essential)"
+time="2026-12-10T10:42:07-08:00" level=info msg="( 2/5) ✅ User session to be ready for SSH"
+time="2026-12-10T10:42:07-08:00" level=info msg="( 3/5) 🕐 Persistent SSH ControlMaster (essential)"
+time="2026-12-10T10:42:07-08:00" level=info msg="( 3/5) ✅ Persistent SSH ControlMaster"
+time="2026-12-10T10:42:07-08:00" level=info msg="( 4/5) 🕐 Guest agent to be running"
+time="2026-12-10T10:42:07-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Forwarding `/var/run/containerd/containerd.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Forwarding `/var/run/docker.sock` (guest) to `$HOME (host)"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Guest agent is running"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Time sync: guest agent is alive, starting time synchronization"
+time="2026-12-10T10:42:08-08:00" level=info msg="( 4/5) ✅ Guest agent to be running"
+time="2026-12-10T10:42:08-08:00" level=info msg="( 5/5) 🕐 Boot scripts to be finished"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Forwarding TCP from 127.0.0.1:53 to 127.0.0.1:53"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Forwarding `127.0.0.1:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-1525513032/sock` (host)"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Not forwarding TCP 0.0.0.0:22"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Not forwarding TCP 192.168.5.1:53"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Not forwarding TCP [::]:22"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Forwarding TCP from [::1]:53 to 127.0.0.1:53"
+time="2026-12-10T10:42:08-08:00" level=info msg="[hostagent] Forwarding `[::1]:53` (guest) to `/tmp/lima-psl-127.0.0.1-53-355732333/sock` (host)"
+time="2026-12-10T10:42:08-08:00" level=info msg="( 5/5) ✅ Boot scripts to be finished"
+time="2026-12-10T10:42:08-08:00" level=info msg="READY. Run `limactl shell colima` to open the shell."
+installing: 386 OK
+installing: amd64 OK
+{
+  "supported": [
+    "linux/arm64",
+    "linux/amd64",
+    "linux/386"
+  ],
+  "emulators": [
+    "python3.12",
+    "qemu-i386",
+    "qemu-x86_64"
+  ]
+}
+time="2026-12-10T10:42:08-08:00" level=info msg="provisioning ..." context=docker
+colima
+Successfully created context "colima"
+colima
+Current context is now "colima"
+time="2026-12-10T10:42:10-08:00" level=info msg="starting ..." context=docker
+time="2026-12-10T10:42:11-08:00" level=info msg=done
+== pull qdrant/qdrant:v1.16.2 Thu Dec 10 10:42:11 PST 2026
+Status: Downloaded newer image for qdrant/qdrant:v1.16.2
+docker.io/qdrant/qdrant:v1.16.2
+qdrant/qdrant@sha256:dab6de32f7b2cc599985a7c764db3e8b062f70508fb85ca074aa856f829bf335
+== pull pgvector/pgvector:pg17 Thu Dec 10 10:42:17 PST 2026
+Status: Downloaded newer image for pgvector/pgvector:pg17
+docker.io/pgvector/pgvector:pg17
+pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+== pull chromadb/chroma:1.3.5 Thu Dec 10 10:42:26 PST 2026
+Status: Downloaded newer image for chromadb/chroma:1.3.5
+docker.io/chromadb/chroma:1.3.5
+chromadb/chroma@sha256:111a6bd768be19721f5b4e88567d0e1d1f5c2ab5161129e711c0a431e667b128
+== pull semitechnologies/weaviate:1.36.0 Thu Dec 10 10:42:36 PST 2026
+Status: Downloaded newer image for semitechnologies/weaviate:1.36.0
+docker.io/semitechnologies/weaviate:1.36.0
+semitechnologies/weaviate@sha256:8542bbc210e2f13a769083e8aecc46cc11e2aee0e6e6d431b973fce7a756ab5c
+== pull milvusdb/milvus:v2.6.6 Thu Dec 10 10:42:42 PST 2026
+Status: Downloaded newer image for milvusdb/milvus:v2.6.6
+docker.io/milvusdb/milvus:v2.6.6
+milvusdb/milvus@sha256:38a6ba6378c602bfb187f4f34077f384c160edf1cf329aa22d99fb58b81b2497
+SETUP_DONE Thu Dec 10 10:43:16 PST 2026

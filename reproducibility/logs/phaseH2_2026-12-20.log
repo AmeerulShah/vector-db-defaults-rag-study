@@ -1,0 +1,37 @@
+e71962772c173855906c5c7bd97bbf29de872998cee24e9a6f163b33675692f9
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__core1rep1__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate: load 28s search 0.8s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+sys:1: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 57949), raddr=('127.0.0.1', 8080)>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__core1rep2__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate: load 29s search 0.8s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+sys:1: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 57993), raddr=('127.0.0.1', 8080)>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/code/run_pilot.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/fiqa/weaviate__core1rep3__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": tag, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t2 - t1, 1), "results": dict(zip(qids, res))},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate: load 30s search 0.7s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+sys:1: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 58051), raddr=('127.0.0.1', 8080)>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+95dfa41616181b05cfc29e2b1132c4c4ad2dfa8838883fa409b145a7d81ac509
+pgvector: load 43s search 0.5s
+pgvector: load 42s search 0.5s
+pgvector: load 42s search 0.5s
+{'qdrant__rep': 0.8621399176954733, 'qdrant__core1rep': 0.9794238683127573, 'weaviate__rep': 0.9835390946502057, 'weaviate__core1rep': 0.9886831275720164, 'chroma__rep': 0.9367283950617283, 'chroma__core1rep': 0.9423868312757202, 'pgvector__rep': 0.933127572016461, 'pgvector__core1rep': 0.9346707818930041, 'milvus__rep': 0.8786008230452675, 'milvus__core1rep': 1.0}
+PHASEH2_DONE Sun Dec 20 09:41:24 PST 2026

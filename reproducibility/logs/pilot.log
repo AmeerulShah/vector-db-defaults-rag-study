@@ -1,0 +1,18 @@
+3c266e7d5d247770a710ac5799b1ec8747cf2a1a37ffdf8a4ab2777f482beac3
+55b5be026604ef43208a8e3571c955b830f4aac287d840f3babce7925ceb5207
+16333190a3989c2be39050587189b43b22d0122247aeb9a795c44b7d40d7a873
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating corpus split:   0%|          | 0/57638 [00:00<?, ? examples/s]Generating corpus split: 100%|██████████| 57638/57638 [00:00<00:00, 440946.81 examples/s]Generating corpus split: 100%|██████████| 57638/57638 [00:00<00:00, 434168.07 examples/s]
+Generating queries split:   0%|          | 0/6648 [00:00<?, ? examples/s]Generating queries split: 100%|██████████| 6648/6648 [00:00<00:00, 887000.03 examples/s]
+Generating train split:   0%|          | 0/14166 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 14166/14166 [00:00<00:00, 1136288.21 examples/s]
+Generating validation split:   0%|          | 0/1238 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 1238/1238 [00:00<00:00, 995885.76 examples/s]
+Generating test split:   0%|          | 0/1706 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1706/1706 [00:00<00:00, 1523091.24 examples/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 22226.95it/s]
+EMBED_DONE (57638, 384) (648, 384)
+exact: load 0s search 0.0s
+$VDB/venv/lib/python3.12/site-packages/qdrant_client/qdrant_remote.py:287: UserWarning: Qdrant client version 1.20.0 is incompatible with server version 1.16.2. Major versions should match and minor version difference must not exceed 1. Set check_compatibility=False to skip version check.
+  show_warning(
+qdrant: load 11s search 0.9s
+pgvector: load 15s search 0.5s
+chroma: load 9s search 0.2s
+PILOT_DONE Thu Dec 10 10:48:46 PST 2026

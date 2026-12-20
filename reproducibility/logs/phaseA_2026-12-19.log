@@ -1,0 +1,79 @@
+Sat Dec 19 15:19:36 PST 2026 START scifact
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating corpus split:   0%|          | 0/5183 [00:00<?, ? examples/s]Generating corpus split: 100%|██████████| 5183/5183 [00:00<00:00, 509278.87 examples/s]
+Generating queries split:   0%|          | 0/1109 [00:00<?, ? examples/s]Generating queries split: 100%|██████████| 1109/1109 [00:00<00:00, 657360.53 examples/s]
+Generating train split:   0%|          | 0/919 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 919/919 [00:00<00:00, 363398.26 examples/s]
+Generating test split:   0%|          | 0/339 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 339/339 [00:00<00:00, 289468.46 examples/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 20528.46it/s]
+$VDB/code/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 5183 of 5183 31 s
+EMBED_DONE (5183, 384) (300, 384)
+Sat Dec 19 15:20:28 PST 2026 END scifact rc=0
+Sat Dec 19 15:20:28 PST 2026 START nfcorpus
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating corpus split:   0%|          | 0/3633 [00:00<?, ? examples/s]Generating corpus split: 100%|██████████| 3633/3633 [00:00<00:00, 573867.60 examples/s]
+Generating queries split:   0%|          | 0/3237 [00:00<?, ? examples/s]Generating queries split: 100%|██████████| 3237/3237 [00:00<00:00, 962495.54 examples/s]
+Generating train split:   0%|          | 0/110575 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 110575/110575 [00:00<00:00, 6227561.19 examples/s]
+Generating validation split:   0%|          | 0/11385 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11385/11385 [00:00<00:00, 4018526.55 examples/s]
+Generating test split:   0%|          | 0/12334 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 12334/12334 [00:00<00:00, 5910264.54 examples/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8204.16it/s]
+$VDB/code/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 3633 of 3633 23 s
+EMBED_DONE (3633, 384) (323, 384)
+Sat Dec 19 15:21:01 PST 2026 END nfcorpus rc=0
+Sat Dec 19 15:21:01 PST 2026 START trec-covid
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating corpus split:   0%|          | 0/171332 [00:00<?, ? examples/s]Generating corpus split: 100%|██████████| 171332/171332 [00:00<00:00, 1066405.23 examples/s]Generating corpus split: 100%|██████████| 171332/171332 [00:00<00:00, 1064173.82 examples/s]
+Generating queries split:   0%|          | 0/50 [00:00<?, ? examples/s]Generating queries split: 100%|██████████| 50/50 [00:00<00:00, 5049.00 examples/s]
+Generating test split:   0%|          | 0/66336 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 66336/66336 [00:00<00:00, 3646666.36 examples/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11571.86it/s]
+$VDB/code/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 50000 of 171332 225 s
+embedded 100000 of 171332 449 s
+embedded 150000 of 171332 652 s
+embedded 171332 of 171332 753 s
+EMBED_DONE (171332, 384) (50, 384)
+Sat Dec 19 15:33:50 PST 2026 END trec-covid rc=0
+Sat Dec 19 15:33:50 PST 2026 START fiqa BAAI/bge-base-en-v1.5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/14166 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 14166/14166 [00:00<00:00, 901260.66 examples/s]
+Generating validation split:   0%|          | 0/1238 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 1238/1238 [00:00<00:00, 637748.51 examples/s]
+Generating test split:   0%|          | 0/1706 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1706/1706 [00:00<00:00, 1051349.20 examples/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 24549.74it/s]
+$VDB/code/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 50000 of 57638 512 s
+embedded 57638 of 57638 588 s
+EMBED_DONE (57638, 768) (648, 768)
+Sat Dec 19 15:44:01 PST 2026 END fiqa BAAI/bge-base-en-v1.5 rc=0
+Sat Dec 19 15:44:01 PST 2026 START scifact BAAI/bge-base-en-v1.5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11134.83it/s]
+$VDB/code/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 5183 of 5183 86 s
+EMBED_DONE (5183, 768) (300, 768)
+Sat Dec 19 15:45:36 PST 2026 END scifact BAAI/bge-base-en-v1.5 rc=0
+Sat Dec 19 15:45:36 PST 2026 START nfcorpus BAAI/bge-base-en-v1.5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10967.30it/s]
+$VDB/code/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 3633 of 3633 65 s
+EMBED_DONE (3633, 768) (323, 768)
+Sat Dec 19 15:46:50 PST 2026 END nfcorpus BAAI/bge-base-en-v1.5 rc=0
+Sat Dec 19 15:46:50 PST 2026 START trec-covid BAAI/bge-base-en-v1.5
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11246.75it/s]
+$VDB/code/embed.py:18: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  C = np.lib.format.open_memmap(f"{out}/corpus.npy", mode="w+", dtype=np.float32, shape=(len(docs), m.get_sentence_embedding_dimension()))
+embedded 50000 of 171332 652 s
+embedded 100000 of 171332 1306 s
+embedded 150000 of 171332 1900 s
+embedded 171332 of 171332 2198 s
+EMBED_DONE (171332, 768) (50, 768)
+Sat Dec 19 16:23:39 PST 2026 END trec-covid BAAI/bge-base-en-v1.5 rc=0
+Sat Dec 19 16:23:39 PST 2026 PHASE_A_DONE
