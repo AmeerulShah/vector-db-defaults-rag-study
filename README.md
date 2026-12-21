@@ -1,8 +1,8 @@
 # Vector-database defaults and RAG answers: code and data
 
-Code, per-query records and analysis for the paper *Same Embeddings, Different Answers: Vector-Database Defaults Change What Retrieval-Augmented Generation Retrieves and Answers, and a Simple Calibration Removes the Gap* by Ameerul Ali Shah Pattan.
+Code, per-query records and analysis for the paper *Same Embeddings, Different Answers: How Vector-Database Defaults Change Retrieval-Augmented Generation* by Ameerul Ali Shah Pattan.
 
-Archived version: https://doi.org/10.5281/zenodo.25463765 (v1.0; all versions: https://doi.org/10.5281/zenodo.25463764).
+Archived version: https://doi.org/10.5281/zenodo.25463765 (all versions: https://doi.org/10.5281/zenodo.25463764; the version cited by the paper is listed there).
 
 The study holds the corpus, embeddings, queries and generator fixed and varies only the retrieval stack: five open-source vector databases (Qdrant, Weaviate, Chroma, Milvus, pgvector) at their defaults, with matched builds, search-effort sweeps, fresh rebuilds and single-core rebuilds, against exact search, on four BEIR collections with two embedding models and on Natural Questions (2.68M passages). Retrieved contexts are turned into answers by four generators (three families, two sizes).
 
@@ -17,6 +17,8 @@ The study holds the corpus, embeddings, queries and generator fixed and varies o
 | `code/run_pilot.py` | One default build and search (used for fresh rebuilds and k=100) |
 | `code/rag_answer.py` | RAG answers from each retrieval run through llama.cpp `llama-server` (chat endpoint, greedy, prompt cache off, prompt-hash cache) |
 | `code/phase*.sh` | The run queues, in order: A embeddings; B_all engines x 8 BEIR settings; D/D2/D3/D4 NQ scale and follow-ups; F/F2/F3 answers; H/H2 single-core rebuilds; X macOS vs Ubuntu client |
+| `code/nq_calibration.py` | Held-out calibration on NQ (seeded half chooses ef for a recall target, other half evaluated) |
+| `code/phaseN.sh` | NQ search-effort sweep (ef 40/64/256, Chroma 512), answers for those runs, rebuilds with a 2-vCPU VM |
 | `code/xclient.py` | Client-environment check: same index queried from macOS and from an Ubuntu 24.04 container |
 | `code/phase_c.py` | Recall@10, Robustness-delta@10, zero-recall, 1/Ratio@10, nDCG@10, QPS, held-out calibration |
 | `code/phase_g.py` | Exact McNemar on answer correctness, 20k paired bootstrap on nDCG@10, Holm correction |

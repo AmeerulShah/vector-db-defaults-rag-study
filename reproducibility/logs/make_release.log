@@ -1,0 +1,5 @@
+./make_release.sh: line 14: $VDB/venv/bin/pip: No such file or directory
+SCAN:
+129M	$VDB/release
+     926
+MKREL_DONE

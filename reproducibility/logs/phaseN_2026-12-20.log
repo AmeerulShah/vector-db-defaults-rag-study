@@ -1,0 +1,783 @@
+94dd500dec868c41b2103faeae62ce8610d1691087b762ba0fe2dc79627c3ce8
+qdrant dflt ef=40: load 277s search 7.0s
+qdrant dflt ef=64: load 277s search 6.6s
+qdrant dflt ef=256: load 277s search 12.0s
+DONE nq-sweep qdrant Sun Dec 20 13:23:14 PST 2026
+4f4a5488727a7d8aa8943f05ffc1e3195d6d8f1f587ce4202c255f174b4f307a
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dflt-ef40__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=40: load 1182s search 33.4s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dflt-ef64__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=64: load 1182s search 21.9s
+$VDB/code/run_sweep.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/nq/weaviate__dflt-ef256__k10.json' mode='w' encoding='utf-8'>
+  json.dump({"engine": n, "tag": f"{tag}-ef{ef}", "build": build, "ef": efv, "k": k, "load_sec": round(t1 - t0, 1), "search_sec": round(t3 - t2, 2),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate dflt ef=256: load 1182s search 41.3s
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+sys:1: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 61647), raddr=('127.0.0.1', 8080)>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE nq-sweep weaviate Sun Dec 20 13:44:49 PST 2026
+c6fb31065376b35b269dab2398bcc60b818ead9167865f17b2d268d9545dc1e2
+milvus dflt ef=40: load 1248s search 3.3s
+milvus dflt ef=64: load 1248s search 2.0s
+milvus dflt ef=256: load 1248s search 5.4s
+DONE nq-sweep milvus Sun Dec 20 14:05:56 PST 2026
+dcb378091ee075b7f5d176192a0447a3ff4ddab996cb252fadef9a640aeb7dea
+pgvector dflt ef=40: load 1195s search 41.2s
+pgvector dflt ef=64: load 1195s search 21.4s
+pgvector dflt ef=256: load 1195s search 60.0s
+DONE nq-sweep pgvector Sun Dec 20 14:28:04 PST 2026
+289c2e8311fa0947a508aeb8821e56d94a080bfca6514a5fb4024399641a9f86
+chroma dflt ef=512: load 2285s search 2566.8s
+DONE nq-sweep chroma Sun Dec 20 15:49:06 PST 2026
+== Sun Dec 20 15:49:18 PST 2026 qwen25-3b
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+exact__default__k10.json 0
+exact__default__k10.json 200
+exact__default__k10.json 400
+exact__default__k10.json 600
+exact__default__k10.json 800
+exact__default__k10.json 1000
+exact__default__k10.json 1200
+exact__default__k10.json 1400
+exact__default__k10.json 1600
+exact__default__k10.json 1800
+exact__default__k10.json 2000
+exact__default__k10.json 2200
+done exact__default__k10.json EM 0.42084257206208425
+milvus__dflt-ef40__k10.json 0
+milvus__dflt-ef40__k10.json 200
+milvus__dflt-ef40__k10.json 400
+milvus__dflt-ef40__k10.json 600
+milvus__dflt-ef40__k10.json 800
+milvus__dflt-ef40__k10.json 1000
+milvus__dflt-ef40__k10.json 1200
+milvus__dflt-ef40__k10.json 1400
+milvus__dflt-ef40__k10.json 1600
+milvus__dflt-ef40__k10.json 1800
+milvus__dflt-ef40__k10.json 2000
+milvus__dflt-ef40__k10.json 2200
+done milvus__dflt-ef40__k10.json EM 0.41374722838137473
+pgvector__dflt-ef40__k10.json 0
+pgvector__dflt-ef40__k10.json 200
+pgvector__dflt-ef40__k10.json 400
+pgvector__dflt-ef40__k10.json 600
+pgvector__dflt-ef40__k10.json 800
+pgvector__dflt-ef40__k10.json 1000
+pgvector__dflt-ef40__k10.json 1200
+pgvector__dflt-ef40__k10.json 1400
+pgvector__dflt-ef40__k10.json 1600
+pgvector__dflt-ef40__k10.json 1800
+pgvector__dflt-ef40__k10.json 2000
+pgvector__dflt-ef40__k10.json 2200
+done pgvector__dflt-ef40__k10.json EM 0.3858093126385809
+qdrant__dflt-ef40__k10.json 0
+qdrant__dflt-ef40__k10.json 200
+qdrant__dflt-ef40__k10.json 400
+qdrant__dflt-ef40__k10.json 600
+qdrant__dflt-ef40__k10.json 800
+qdrant__dflt-ef40__k10.json 1000
+qdrant__dflt-ef40__k10.json 1200
+qdrant__dflt-ef40__k10.json 1400
+qdrant__dflt-ef40__k10.json 1600
+qdrant__dflt-ef40__k10.json 1800
+qdrant__dflt-ef40__k10.json 2000
+qdrant__dflt-ef40__k10.json 2200
+done qdrant__dflt-ef40__k10.json EM 0.411529933481153
+weaviate__dflt-ef40__k10.json 0
+weaviate__dflt-ef40__k10.json 200
+weaviate__dflt-ef40__k10.json 400
+weaviate__dflt-ef40__k10.json 600
+weaviate__dflt-ef40__k10.json 800
+weaviate__dflt-ef40__k10.json 1000
+weaviate__dflt-ef40__k10.json 1200
+weaviate__dflt-ef40__k10.json 1400
+weaviate__dflt-ef40__k10.json 1600
+weaviate__dflt-ef40__k10.json 1800
+weaviate__dflt-ef40__k10.json 2000
+weaviate__dflt-ef40__k10.json 2200
+done weaviate__dflt-ef40__k10.json EM 0.4057649667405765
+milvus__dflt-ef64__k10.json 0
+milvus__dflt-ef64__k10.json 200
+milvus__dflt-ef64__k10.json 400
+milvus__dflt-ef64__k10.json 600
+milvus__dflt-ef64__k10.json 800
+milvus__dflt-ef64__k10.json 1000
+milvus__dflt-ef64__k10.json 1200
+milvus__dflt-ef64__k10.json 1400
+milvus__dflt-ef64__k10.json 1600
+milvus__dflt-ef64__k10.json 1800
+milvus__dflt-ef64__k10.json 2000
+milvus__dflt-ef64__k10.json 2200
+done milvus__dflt-ef64__k10.json EM 0.4146341463414634
+pgvector__dflt-ef64__k10.json 0
+pgvector__dflt-ef64__k10.json 200
+pgvector__dflt-ef64__k10.json 400
+pgvector__dflt-ef64__k10.json 600
+pgvector__dflt-ef64__k10.json 800
+pgvector__dflt-ef64__k10.json 1000
+pgvector__dflt-ef64__k10.json 1200
+pgvector__dflt-ef64__k10.json 1400
+pgvector__dflt-ef64__k10.json 1600
+pgvector__dflt-ef64__k10.json 1800
+pgvector__dflt-ef64__k10.json 2000
+pgvector__dflt-ef64__k10.json 2200
+done pgvector__dflt-ef64__k10.json EM 0.39556541019955654
+qdrant__dflt-ef64__k10.json 0
+qdrant__dflt-ef64__k10.json 200
+qdrant__dflt-ef64__k10.json 400
+qdrant__dflt-ef64__k10.json 600
+qdrant__dflt-ef64__k10.json 800
+qdrant__dflt-ef64__k10.json 1000
+qdrant__dflt-ef64__k10.json 1200
+qdrant__dflt-ef64__k10.json 1400
+qdrant__dflt-ef64__k10.json 1600
+qdrant__dflt-ef64__k10.json 1800
+qdrant__dflt-ef64__k10.json 2000
+qdrant__dflt-ef64__k10.json 2200
+done qdrant__dflt-ef64__k10.json EM 0.411529933481153
+weaviate__dflt-ef64__k10.json 0
+weaviate__dflt-ef64__k10.json 200
+weaviate__dflt-ef64__k10.json 400
+weaviate__dflt-ef64__k10.json 600
+weaviate__dflt-ef64__k10.json 800
+weaviate__dflt-ef64__k10.json 1000
+weaviate__dflt-ef64__k10.json 1200
+weaviate__dflt-ef64__k10.json 1400
+weaviate__dflt-ef64__k10.json 1600
+weaviate__dflt-ef64__k10.json 1800
+weaviate__dflt-ef64__k10.json 2000
+weaviate__dflt-ef64__k10.json 2200
+done weaviate__dflt-ef64__k10.json EM 0.4097560975609756
+milvus__dflt-ef256__k10.json 0
+milvus__dflt-ef256__k10.json 200
+milvus__dflt-ef256__k10.json 400
+milvus__dflt-ef256__k10.json 600
+milvus__dflt-ef256__k10.json 800
+milvus__dflt-ef256__k10.json 1000
+milvus__dflt-ef256__k10.json 1200
+milvus__dflt-ef256__k10.json 1400
+milvus__dflt-ef256__k10.json 1600
+milvus__dflt-ef256__k10.json 1800
+milvus__dflt-ef256__k10.json 2000
+milvus__dflt-ef256__k10.json 2200
+done milvus__dflt-ef256__k10.json EM 0.4195121951219512
+pgvector__dflt-ef256__k10.json 0
+pgvector__dflt-ef256__k10.json 200
+pgvector__dflt-ef256__k10.json 400
+pgvector__dflt-ef256__k10.json 600
+pgvector__dflt-ef256__k10.json 800
+pgvector__dflt-ef256__k10.json 1000
+pgvector__dflt-ef256__k10.json 1200
+pgvector__dflt-ef256__k10.json 1400
+pgvector__dflt-ef256__k10.json 1600
+pgvector__dflt-ef256__k10.json 1800
+pgvector__dflt-ef256__k10.json 2000
+pgvector__dflt-ef256__k10.json 2200
+done pgvector__dflt-ef256__k10.json EM 0.41419068736141906
+qdrant__dflt-ef256__k10.json 0
+qdrant__dflt-ef256__k10.json 200
+qdrant__dflt-ef256__k10.json 400
+qdrant__dflt-ef256__k10.json 600
+qdrant__dflt-ef256__k10.json 800
+qdrant__dflt-ef256__k10.json 1000
+qdrant__dflt-ef256__k10.json 1200
+qdrant__dflt-ef256__k10.json 1400
+qdrant__dflt-ef256__k10.json 1600
+qdrant__dflt-ef256__k10.json 1800
+qdrant__dflt-ef256__k10.json 2000
+qdrant__dflt-ef256__k10.json 2200
+done qdrant__dflt-ef256__k10.json EM 0.4212860310421286
+weaviate__dflt-ef256__k10.json 0
+weaviate__dflt-ef256__k10.json 200
+weaviate__dflt-ef256__k10.json 400
+weaviate__dflt-ef256__k10.json 600
+weaviate__dflt-ef256__k10.json 800
+weaviate__dflt-ef256__k10.json 1000
+weaviate__dflt-ef256__k10.json 1200
+weaviate__dflt-ef256__k10.json 1400
+weaviate__dflt-ef256__k10.json 1600
+weaviate__dflt-ef256__k10.json 1800
+weaviate__dflt-ef256__k10.json 2000
+weaviate__dflt-ef256__k10.json 2200
+done weaviate__dflt-ef256__k10.json EM 0.41818181818181815
+chroma__dflt-ef512__k10.json 0
+chroma__dflt-ef512__k10.json 200
+chroma__dflt-ef512__k10.json 400
+chroma__dflt-ef512__k10.json 600
+chroma__dflt-ef512__k10.json 800
+chroma__dflt-ef512__k10.json 1000
+chroma__dflt-ef512__k10.json 1200
+chroma__dflt-ef512__k10.json 1400
+chroma__dflt-ef512__k10.json 1600
+chroma__dflt-ef512__k10.json 1800
+chroma__dflt-ef512__k10.json 2000
+chroma__dflt-ef512__k10.json 2200
+done chroma__dflt-ef512__k10.json EM 0.4190687361419069
+== Sun Dec 20 15:55:49 PST 2026 qwen25-7b
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+exact__default__k10.json 0
+exact__default__k10.json 200
+exact__default__k10.json 400
+exact__default__k10.json 600
+exact__default__k10.json 800
+exact__default__k10.json 1000
+exact__default__k10.json 1200
+exact__default__k10.json 1400
+exact__default__k10.json 1600
+exact__default__k10.json 1800
+exact__default__k10.json 2000
+exact__default__k10.json 2200
+done exact__default__k10.json EM 0.4483370288248337
+milvus__dflt-ef40__k10.json 0
+milvus__dflt-ef40__k10.json 200
+milvus__dflt-ef40__k10.json 400
+milvus__dflt-ef40__k10.json 600
+milvus__dflt-ef40__k10.json 800
+milvus__dflt-ef40__k10.json 1000
+milvus__dflt-ef40__k10.json 1200
+milvus__dflt-ef40__k10.json 1400
+milvus__dflt-ef40__k10.json 1600
+milvus__dflt-ef40__k10.json 1800
+milvus__dflt-ef40__k10.json 2000
+milvus__dflt-ef40__k10.json 2200
+done milvus__dflt-ef40__k10.json EM 0.4447893569844789
+pgvector__dflt-ef40__k10.json 0
+pgvector__dflt-ef40__k10.json 200
+pgvector__dflt-ef40__k10.json 400
+pgvector__dflt-ef40__k10.json 600
+pgvector__dflt-ef40__k10.json 800
+pgvector__dflt-ef40__k10.json 1000
+pgvector__dflt-ef40__k10.json 1200
+pgvector__dflt-ef40__k10.json 1400
+pgvector__dflt-ef40__k10.json 1600
+pgvector__dflt-ef40__k10.json 1800
+pgvector__dflt-ef40__k10.json 2000
+pgvector__dflt-ef40__k10.json 2200
+done pgvector__dflt-ef40__k10.json EM 0.4177383592017738
+qdrant__dflt-ef40__k10.json 0
+qdrant__dflt-ef40__k10.json 200
+qdrant__dflt-ef40__k10.json 400
+qdrant__dflt-ef40__k10.json 600
+qdrant__dflt-ef40__k10.json 800
+qdrant__dflt-ef40__k10.json 1000
+qdrant__dflt-ef40__k10.json 1200
+qdrant__dflt-ef40__k10.json 1400
+qdrant__dflt-ef40__k10.json 1600
+qdrant__dflt-ef40__k10.json 1800
+qdrant__dflt-ef40__k10.json 2000
+qdrant__dflt-ef40__k10.json 2200
+done qdrant__dflt-ef40__k10.json EM 0.43946784922394677
+weaviate__dflt-ef40__k10.json 0
+weaviate__dflt-ef40__k10.json 200
+weaviate__dflt-ef40__k10.json 400
+weaviate__dflt-ef40__k10.json 600
+weaviate__dflt-ef40__k10.json 800
+weaviate__dflt-ef40__k10.json 1000
+weaviate__dflt-ef40__k10.json 1200
+weaviate__dflt-ef40__k10.json 1400
+weaviate__dflt-ef40__k10.json 1600
+weaviate__dflt-ef40__k10.json 1800
+weaviate__dflt-ef40__k10.json 2000
+weaviate__dflt-ef40__k10.json 2200
+done weaviate__dflt-ef40__k10.json EM 0.4381374722838137
+milvus__dflt-ef64__k10.json 0
+milvus__dflt-ef64__k10.json 200
+milvus__dflt-ef64__k10.json 400
+milvus__dflt-ef64__k10.json 600
+milvus__dflt-ef64__k10.json 800
+milvus__dflt-ef64__k10.json 1000
+milvus__dflt-ef64__k10.json 1200
+milvus__dflt-ef64__k10.json 1400
+milvus__dflt-ef64__k10.json 1600
+milvus__dflt-ef64__k10.json 1800
+milvus__dflt-ef64__k10.json 2000
+milvus__dflt-ef64__k10.json 2200
+done milvus__dflt-ef64__k10.json EM 0.44567627494456763
+pgvector__dflt-ef64__k10.json 0
+pgvector__dflt-ef64__k10.json 200
+pgvector__dflt-ef64__k10.json 400
+pgvector__dflt-ef64__k10.json 600
+pgvector__dflt-ef64__k10.json 800
+pgvector__dflt-ef64__k10.json 1000
+pgvector__dflt-ef64__k10.json 1200
+pgvector__dflt-ef64__k10.json 1400
+pgvector__dflt-ef64__k10.json 1600
+pgvector__dflt-ef64__k10.json 1800
+pgvector__dflt-ef64__k10.json 2000
+pgvector__dflt-ef64__k10.json 2200
+done pgvector__dflt-ef64__k10.json EM 0.4270509977827051
+qdrant__dflt-ef64__k10.json 0
+qdrant__dflt-ef64__k10.json 200
+qdrant__dflt-ef64__k10.json 400
+qdrant__dflt-ef64__k10.json 600
+qdrant__dflt-ef64__k10.json 800
+qdrant__dflt-ef64__k10.json 1000
+qdrant__dflt-ef64__k10.json 1200
+qdrant__dflt-ef64__k10.json 1400
+qdrant__dflt-ef64__k10.json 1600
+qdrant__dflt-ef64__k10.json 1800
+qdrant__dflt-ef64__k10.json 2000
+qdrant__dflt-ef64__k10.json 2200
+done qdrant__dflt-ef64__k10.json EM 0.4425720620842572
+weaviate__dflt-ef64__k10.json 0
+weaviate__dflt-ef64__k10.json 200
+weaviate__dflt-ef64__k10.json 400
+weaviate__dflt-ef64__k10.json 600
+weaviate__dflt-ef64__k10.json 800
+weaviate__dflt-ef64__k10.json 1000
+weaviate__dflt-ef64__k10.json 1200
+weaviate__dflt-ef64__k10.json 1400
+weaviate__dflt-ef64__k10.json 1600
+weaviate__dflt-ef64__k10.json 1800
+weaviate__dflt-ef64__k10.json 2000
+weaviate__dflt-ef64__k10.json 2200
+done weaviate__dflt-ef64__k10.json EM 0.44168514412416854
+milvus__dflt-ef256__k10.json 0
+milvus__dflt-ef256__k10.json 200
+milvus__dflt-ef256__k10.json 400
+milvus__dflt-ef256__k10.json 600
+milvus__dflt-ef256__k10.json 800
+milvus__dflt-ef256__k10.json 1000
+milvus__dflt-ef256__k10.json 1200
+milvus__dflt-ef256__k10.json 1400
+milvus__dflt-ef256__k10.json 1600
+milvus__dflt-ef256__k10.json 1800
+milvus__dflt-ef256__k10.json 2000
+milvus__dflt-ef256__k10.json 2200
+done milvus__dflt-ef256__k10.json EM 0.44878048780487806
+pgvector__dflt-ef256__k10.json 0
+pgvector__dflt-ef256__k10.json 200
+pgvector__dflt-ef256__k10.json 400
+pgvector__dflt-ef256__k10.json 600
+pgvector__dflt-ef256__k10.json 800
+pgvector__dflt-ef256__k10.json 1000
+pgvector__dflt-ef256__k10.json 1200
+pgvector__dflt-ef256__k10.json 1400
+pgvector__dflt-ef256__k10.json 1600
+pgvector__dflt-ef256__k10.json 1800
+pgvector__dflt-ef256__k10.json 2000
+pgvector__dflt-ef256__k10.json 2200
+done pgvector__dflt-ef256__k10.json EM 0.44390243902439025
+qdrant__dflt-ef256__k10.json 0
+qdrant__dflt-ef256__k10.json 200
+qdrant__dflt-ef256__k10.json 400
+qdrant__dflt-ef256__k10.json 600
+qdrant__dflt-ef256__k10.json 800
+qdrant__dflt-ef256__k10.json 1000
+qdrant__dflt-ef256__k10.json 1200
+qdrant__dflt-ef256__k10.json 1400
+qdrant__dflt-ef256__k10.json 1600
+qdrant__dflt-ef256__k10.json 1800
+qdrant__dflt-ef256__k10.json 2000
+qdrant__dflt-ef256__k10.json 2200
+done qdrant__dflt-ef256__k10.json EM 0.4492239467849224
+weaviate__dflt-ef256__k10.json 0
+weaviate__dflt-ef256__k10.json 200
+weaviate__dflt-ef256__k10.json 400
+weaviate__dflt-ef256__k10.json 600
+weaviate__dflt-ef256__k10.json 800
+weaviate__dflt-ef256__k10.json 1000
+weaviate__dflt-ef256__k10.json 1200
+weaviate__dflt-ef256__k10.json 1400
+weaviate__dflt-ef256__k10.json 1600
+weaviate__dflt-ef256__k10.json 1800
+weaviate__dflt-ef256__k10.json 2000
+weaviate__dflt-ef256__k10.json 2200
+done weaviate__dflt-ef256__k10.json EM 0.44567627494456763
+chroma__dflt-ef512__k10.json 0
+chroma__dflt-ef512__k10.json 200
+chroma__dflt-ef512__k10.json 400
+chroma__dflt-ef512__k10.json 600
+chroma__dflt-ef512__k10.json 800
+chroma__dflt-ef512__k10.json 1000
+chroma__dflt-ef512__k10.json 1200
+chroma__dflt-ef512__k10.json 1400
+chroma__dflt-ef512__k10.json 1600
+chroma__dflt-ef512__k10.json 1800
+chroma__dflt-ef512__k10.json 2000
+chroma__dflt-ef512__k10.json 2200
+done chroma__dflt-ef512__k10.json EM 0.44789356984478934
+== Sun Dec 20 16:09:28 PST 2026 llama32-3b
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+exact__default__k10.json 0
+exact__default__k10.json 200
+exact__default__k10.json 400
+exact__default__k10.json 600
+exact__default__k10.json 800
+exact__default__k10.json 1000
+exact__default__k10.json 1200
+exact__default__k10.json 1400
+exact__default__k10.json 1600
+exact__default__k10.json 1800
+exact__default__k10.json 2000
+exact__default__k10.json 2200
+done exact__default__k10.json EM 0.43148558758314853
+milvus__dflt-ef40__k10.json 0
+milvus__dflt-ef40__k10.json 200
+milvus__dflt-ef40__k10.json 400
+milvus__dflt-ef40__k10.json 600
+milvus__dflt-ef40__k10.json 800
+milvus__dflt-ef40__k10.json 1000
+milvus__dflt-ef40__k10.json 1200
+milvus__dflt-ef40__k10.json 1400
+milvus__dflt-ef40__k10.json 1600
+milvus__dflt-ef40__k10.json 1800
+milvus__dflt-ef40__k10.json 2000
+milvus__dflt-ef40__k10.json 2200
+done milvus__dflt-ef40__k10.json EM 0.424390243902439
+pgvector__dflt-ef40__k10.json 0
+pgvector__dflt-ef40__k10.json 200
+pgvector__dflt-ef40__k10.json 400
+pgvector__dflt-ef40__k10.json 600
+pgvector__dflt-ef40__k10.json 800
+pgvector__dflt-ef40__k10.json 1000
+pgvector__dflt-ef40__k10.json 1200
+pgvector__dflt-ef40__k10.json 1400
+pgvector__dflt-ef40__k10.json 1600
+pgvector__dflt-ef40__k10.json 1800
+pgvector__dflt-ef40__k10.json 2000
+pgvector__dflt-ef40__k10.json 2200
+done pgvector__dflt-ef40__k10.json EM 0.39955654101995564
+qdrant__dflt-ef40__k10.json 0
+qdrant__dflt-ef40__k10.json 200
+qdrant__dflt-ef40__k10.json 400
+qdrant__dflt-ef40__k10.json 600
+qdrant__dflt-ef40__k10.json 800
+qdrant__dflt-ef40__k10.json 1000
+qdrant__dflt-ef40__k10.json 1200
+qdrant__dflt-ef40__k10.json 1400
+qdrant__dflt-ef40__k10.json 1600
+qdrant__dflt-ef40__k10.json 1800
+qdrant__dflt-ef40__k10.json 2000
+qdrant__dflt-ef40__k10.json 2200
+done qdrant__dflt-ef40__k10.json EM 0.4221729490022173
+weaviate__dflt-ef40__k10.json 0
+weaviate__dflt-ef40__k10.json 200
+weaviate__dflt-ef40__k10.json 400
+weaviate__dflt-ef40__k10.json 600
+weaviate__dflt-ef40__k10.json 800
+weaviate__dflt-ef40__k10.json 1000
+weaviate__dflt-ef40__k10.json 1200
+weaviate__dflt-ef40__k10.json 1400
+weaviate__dflt-ef40__k10.json 1600
+weaviate__dflt-ef40__k10.json 1800
+weaviate__dflt-ef40__k10.json 2000
+weaviate__dflt-ef40__k10.json 2200
+done weaviate__dflt-ef40__k10.json EM 0.4221729490022173
+milvus__dflt-ef64__k10.json 0
+milvus__dflt-ef64__k10.json 200
+milvus__dflt-ef64__k10.json 400
+milvus__dflt-ef64__k10.json 600
+milvus__dflt-ef64__k10.json 800
+milvus__dflt-ef64__k10.json 1000
+milvus__dflt-ef64__k10.json 1200
+milvus__dflt-ef64__k10.json 1400
+milvus__dflt-ef64__k10.json 1600
+milvus__dflt-ef64__k10.json 1800
+milvus__dflt-ef64__k10.json 2000
+milvus__dflt-ef64__k10.json 2200
+done milvus__dflt-ef64__k10.json EM 0.4270509977827051
+pgvector__dflt-ef64__k10.json 0
+pgvector__dflt-ef64__k10.json 200
+pgvector__dflt-ef64__k10.json 400
+pgvector__dflt-ef64__k10.json 600
+pgvector__dflt-ef64__k10.json 800
+pgvector__dflt-ef64__k10.json 1000
+pgvector__dflt-ef64__k10.json 1200
+pgvector__dflt-ef64__k10.json 1400
+pgvector__dflt-ef64__k10.json 1600
+pgvector__dflt-ef64__k10.json 1800
+pgvector__dflt-ef64__k10.json 2000
+pgvector__dflt-ef64__k10.json 2200
+done pgvector__dflt-ef64__k10.json EM 0.4084257206208426
+qdrant__dflt-ef64__k10.json 0
+qdrant__dflt-ef64__k10.json 200
+qdrant__dflt-ef64__k10.json 400
+qdrant__dflt-ef64__k10.json 600
+qdrant__dflt-ef64__k10.json 800
+qdrant__dflt-ef64__k10.json 1000
+qdrant__dflt-ef64__k10.json 1200
+qdrant__dflt-ef64__k10.json 1400
+qdrant__dflt-ef64__k10.json 1600
+qdrant__dflt-ef64__k10.json 1800
+qdrant__dflt-ef64__k10.json 2000
+qdrant__dflt-ef64__k10.json 2200
+done qdrant__dflt-ef64__k10.json EM 0.42172949002217297
+weaviate__dflt-ef64__k10.json 0
+weaviate__dflt-ef64__k10.json 200
+weaviate__dflt-ef64__k10.json 400
+weaviate__dflt-ef64__k10.json 600
+weaviate__dflt-ef64__k10.json 800
+weaviate__dflt-ef64__k10.json 1000
+weaviate__dflt-ef64__k10.json 1200
+weaviate__dflt-ef64__k10.json 1400
+weaviate__dflt-ef64__k10.json 1600
+weaviate__dflt-ef64__k10.json 1800
+weaviate__dflt-ef64__k10.json 2000
+weaviate__dflt-ef64__k10.json 2200
+done weaviate__dflt-ef64__k10.json EM 0.4261640798226164
+milvus__dflt-ef256__k10.json 0
+milvus__dflt-ef256__k10.json 200
+milvus__dflt-ef256__k10.json 400
+milvus__dflt-ef256__k10.json 600
+milvus__dflt-ef256__k10.json 800
+milvus__dflt-ef256__k10.json 1000
+milvus__dflt-ef256__k10.json 1200
+milvus__dflt-ef256__k10.json 1400
+milvus__dflt-ef256__k10.json 1600
+milvus__dflt-ef256__k10.json 1800
+milvus__dflt-ef256__k10.json 2000
+milvus__dflt-ef256__k10.json 2200
+done milvus__dflt-ef256__k10.json EM 0.4319290465631929
+pgvector__dflt-ef256__k10.json 0
+pgvector__dflt-ef256__k10.json 200
+pgvector__dflt-ef256__k10.json 400
+pgvector__dflt-ef256__k10.json 600
+pgvector__dflt-ef256__k10.json 800
+pgvector__dflt-ef256__k10.json 1000
+pgvector__dflt-ef256__k10.json 1200
+pgvector__dflt-ef256__k10.json 1400
+pgvector__dflt-ef256__k10.json 1600
+pgvector__dflt-ef256__k10.json 1800
+pgvector__dflt-ef256__k10.json 2000
+pgvector__dflt-ef256__k10.json 2200
+done pgvector__dflt-ef256__k10.json EM 0.424390243902439
+qdrant__dflt-ef256__k10.json 0
+qdrant__dflt-ef256__k10.json 200
+qdrant__dflt-ef256__k10.json 400
+qdrant__dflt-ef256__k10.json 600
+qdrant__dflt-ef256__k10.json 800
+qdrant__dflt-ef256__k10.json 1000
+qdrant__dflt-ef256__k10.json 1200
+qdrant__dflt-ef256__k10.json 1400
+qdrant__dflt-ef256__k10.json 1600
+qdrant__dflt-ef256__k10.json 1800
+qdrant__dflt-ef256__k10.json 2000
+qdrant__dflt-ef256__k10.json 2200
+done qdrant__dflt-ef256__k10.json EM 0.42971175166297115
+weaviate__dflt-ef256__k10.json 0
+weaviate__dflt-ef256__k10.json 200
+weaviate__dflt-ef256__k10.json 400
+weaviate__dflt-ef256__k10.json 600
+weaviate__dflt-ef256__k10.json 800
+weaviate__dflt-ef256__k10.json 1000
+weaviate__dflt-ef256__k10.json 1200
+weaviate__dflt-ef256__k10.json 1400
+weaviate__dflt-ef256__k10.json 1600
+weaviate__dflt-ef256__k10.json 1800
+weaviate__dflt-ef256__k10.json 2000
+weaviate__dflt-ef256__k10.json 2200
+done weaviate__dflt-ef256__k10.json EM 0.43059866962305987
+chroma__dflt-ef512__k10.json 0
+chroma__dflt-ef512__k10.json 200
+chroma__dflt-ef512__k10.json 400
+chroma__dflt-ef512__k10.json 600
+chroma__dflt-ef512__k10.json 800
+chroma__dflt-ef512__k10.json 1000
+chroma__dflt-ef512__k10.json 1200
+chroma__dflt-ef512__k10.json 1400
+chroma__dflt-ef512__k10.json 1600
+chroma__dflt-ef512__k10.json 1800
+chroma__dflt-ef512__k10.json 2000
+chroma__dflt-ef512__k10.json 2200
+done chroma__dflt-ef512__k10.json EM 0.42971175166297115
+== Sun Dec 20 16:16:11 PST 2026 phi4-mini
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+exact__default__k10.json 0
+exact__default__k10.json 200
+exact__default__k10.json 400
+exact__default__k10.json 600
+exact__default__k10.json 800
+exact__default__k10.json 1000
+exact__default__k10.json 1200
+exact__default__k10.json 1400
+exact__default__k10.json 1600
+exact__default__k10.json 1800
+exact__default__k10.json 2000
+exact__default__k10.json 2200
+done exact__default__k10.json EM 0.39822616407982264
+milvus__dflt-ef40__k10.json 0
+milvus__dflt-ef40__k10.json 200
+milvus__dflt-ef40__k10.json 400
+milvus__dflt-ef40__k10.json 600
+milvus__dflt-ef40__k10.json 800
+milvus__dflt-ef40__k10.json 1000
+milvus__dflt-ef40__k10.json 1200
+milvus__dflt-ef40__k10.json 1400
+milvus__dflt-ef40__k10.json 1600
+milvus__dflt-ef40__k10.json 1800
+milvus__dflt-ef40__k10.json 2000
+milvus__dflt-ef40__k10.json 2200
+done milvus__dflt-ef40__k10.json EM 0.3920177383592018
+pgvector__dflt-ef40__k10.json 0
+pgvector__dflt-ef40__k10.json 200
+pgvector__dflt-ef40__k10.json 400
+pgvector__dflt-ef40__k10.json 600
+pgvector__dflt-ef40__k10.json 800
+pgvector__dflt-ef40__k10.json 1000
+pgvector__dflt-ef40__k10.json 1200
+pgvector__dflt-ef40__k10.json 1400
+pgvector__dflt-ef40__k10.json 1600
+pgvector__dflt-ef40__k10.json 1800
+pgvector__dflt-ef40__k10.json 2000
+pgvector__dflt-ef40__k10.json 2200
+done pgvector__dflt-ef40__k10.json EM 0.37073170731707317
+qdrant__dflt-ef40__k10.json 0
+qdrant__dflt-ef40__k10.json 200
+qdrant__dflt-ef40__k10.json 400
+qdrant__dflt-ef40__k10.json 600
+qdrant__dflt-ef40__k10.json 800
+qdrant__dflt-ef40__k10.json 1000
+qdrant__dflt-ef40__k10.json 1200
+qdrant__dflt-ef40__k10.json 1400
+qdrant__dflt-ef40__k10.json 1600
+qdrant__dflt-ef40__k10.json 1800
+qdrant__dflt-ef40__k10.json 2000
+qdrant__dflt-ef40__k10.json 2200
+done qdrant__dflt-ef40__k10.json EM 0.3853658536585366
+weaviate__dflt-ef40__k10.json 0
+weaviate__dflt-ef40__k10.json 200
+weaviate__dflt-ef40__k10.json 400
+weaviate__dflt-ef40__k10.json 600
+weaviate__dflt-ef40__k10.json 800
+weaviate__dflt-ef40__k10.json 1000
+weaviate__dflt-ef40__k10.json 1200
+weaviate__dflt-ef40__k10.json 1400
+weaviate__dflt-ef40__k10.json 1600
+weaviate__dflt-ef40__k10.json 1800
+weaviate__dflt-ef40__k10.json 2000
+weaviate__dflt-ef40__k10.json 2200
+done weaviate__dflt-ef40__k10.json EM 0.3902439024390244
+milvus__dflt-ef64__k10.json 0
+milvus__dflt-ef64__k10.json 200
+milvus__dflt-ef64__k10.json 400
+milvus__dflt-ef64__k10.json 600
+milvus__dflt-ef64__k10.json 800
+milvus__dflt-ef64__k10.json 1000
+milvus__dflt-ef64__k10.json 1200
+milvus__dflt-ef64__k10.json 1400
+milvus__dflt-ef64__k10.json 1600
+milvus__dflt-ef64__k10.json 1800
+milvus__dflt-ef64__k10.json 2000
+milvus__dflt-ef64__k10.json 2200
+done milvus__dflt-ef64__k10.json EM 0.3946784922394678
+pgvector__dflt-ef64__k10.json 0
+pgvector__dflt-ef64__k10.json 200
+pgvector__dflt-ef64__k10.json 400
+pgvector__dflt-ef64__k10.json 600
+pgvector__dflt-ef64__k10.json 800
+pgvector__dflt-ef64__k10.json 1000
+pgvector__dflt-ef64__k10.json 1200
+pgvector__dflt-ef64__k10.json 1400
+pgvector__dflt-ef64__k10.json 1600
+pgvector__dflt-ef64__k10.json 1800
+pgvector__dflt-ef64__k10.json 2000
+pgvector__dflt-ef64__k10.json 2200
+done pgvector__dflt-ef64__k10.json EM 0.37915742793791574
+qdrant__dflt-ef64__k10.json 0
+qdrant__dflt-ef64__k10.json 200
+qdrant__dflt-ef64__k10.json 400
+qdrant__dflt-ef64__k10.json 600
+qdrant__dflt-ef64__k10.json 800
+qdrant__dflt-ef64__k10.json 1000
+qdrant__dflt-ef64__k10.json 1200
+qdrant__dflt-ef64__k10.json 1400
+qdrant__dflt-ef64__k10.json 1600
+qdrant__dflt-ef64__k10.json 1800
+qdrant__dflt-ef64__k10.json 2000
+qdrant__dflt-ef64__k10.json 2200
+done qdrant__dflt-ef64__k10.json EM 0.3893569844789357
+weaviate__dflt-ef64__k10.json 0
+weaviate__dflt-ef64__k10.json 200
+weaviate__dflt-ef64__k10.json 400
+weaviate__dflt-ef64__k10.json 600
+weaviate__dflt-ef64__k10.json 800
+weaviate__dflt-ef64__k10.json 1000
+weaviate__dflt-ef64__k10.json 1200
+weaviate__dflt-ef64__k10.json 1400
+weaviate__dflt-ef64__k10.json 1600
+weaviate__dflt-ef64__k10.json 1800
+weaviate__dflt-ef64__k10.json 2000
+weaviate__dflt-ef64__k10.json 2200
+done weaviate__dflt-ef64__k10.json EM 0.3946784922394678
+milvus__dflt-ef256__k10.json 0
+milvus__dflt-ef256__k10.json 200
+milvus__dflt-ef256__k10.json 400
+milvus__dflt-ef256__k10.json 600
+milvus__dflt-ef256__k10.json 800
+milvus__dflt-ef256__k10.json 1000
+milvus__dflt-ef256__k10.json 1200
+milvus__dflt-ef256__k10.json 1400
+milvus__dflt-ef256__k10.json 1600
+milvus__dflt-ef256__k10.json 1800
+milvus__dflt-ef256__k10.json 2000
+milvus__dflt-ef256__k10.json 2200
+done milvus__dflt-ef256__k10.json EM 0.3991130820399113
+pgvector__dflt-ef256__k10.json 0
+pgvector__dflt-ef256__k10.json 200
+pgvector__dflt-ef256__k10.json 400
+pgvector__dflt-ef256__k10.json 600
+pgvector__dflt-ef256__k10.json 800
+pgvector__dflt-ef256__k10.json 1000
+pgvector__dflt-ef256__k10.json 1200
+pgvector__dflt-ef256__k10.json 1400
+pgvector__dflt-ef256__k10.json 1600
+pgvector__dflt-ef256__k10.json 1800
+pgvector__dflt-ef256__k10.json 2000
+pgvector__dflt-ef256__k10.json 2200
+done pgvector__dflt-ef256__k10.json EM 0.3946784922394678
+qdrant__dflt-ef256__k10.json 0
+qdrant__dflt-ef256__k10.json 200
+qdrant__dflt-ef256__k10.json 400
+qdrant__dflt-ef256__k10.json 600
+qdrant__dflt-ef256__k10.json 800
+qdrant__dflt-ef256__k10.json 1000
+qdrant__dflt-ef256__k10.json 1200
+qdrant__dflt-ef256__k10.json 1400
+qdrant__dflt-ef256__k10.json 1600
+qdrant__dflt-ef256__k10.json 1800
+qdrant__dflt-ef256__k10.json 2000
+qdrant__dflt-ef256__k10.json 2200
+done qdrant__dflt-ef256__k10.json EM 0.3991130820399113
+weaviate__dflt-ef256__k10.json 0
+weaviate__dflt-ef256__k10.json 200
+weaviate__dflt-ef256__k10.json 400
+weaviate__dflt-ef256__k10.json 600
+weaviate__dflt-ef256__k10.json 800
+weaviate__dflt-ef256__k10.json 1000
+weaviate__dflt-ef256__k10.json 1200
+weaviate__dflt-ef256__k10.json 1400
+weaviate__dflt-ef256__k10.json 1600
+weaviate__dflt-ef256__k10.json 1800
+weaviate__dflt-ef256__k10.json 2000
+weaviate__dflt-ef256__k10.json 2200
+done weaviate__dflt-ef256__k10.json EM 0.3973392461197339
+chroma__dflt-ef512__k10.json 0
+chroma__dflt-ef512__k10.json 200
+chroma__dflt-ef512__k10.json 400
+chroma__dflt-ef512__k10.json 600
+chroma__dflt-ef512__k10.json 800
+chroma__dflt-ef512__k10.json 1000
+chroma__dflt-ef512__k10.json 1200
+chroma__dflt-ef512__k10.json 1400
+chroma__dflt-ef512__k10.json 1600
+chroma__dflt-ef512__k10.json 1800
+chroma__dflt-ef512__k10.json 2000
+chroma__dflt-ef512__k10.json 2200
+done chroma__dflt-ef512__k10.json EM 0.3973392461197339
+88f659f5c84cca5fe6572c1c5978642b259055f6f7ae88fe642a6ee0c13cef79
+qdrant: load 11s search 0.9s
+qdrant: load 13s search 0.9s
+qdrant: load 13s search 0.9s
+ef8a822df54d9e5f61e2fee18347d1220b37176e74d543010504a66cb83a4054
+milvus: load 40s search 0.2s
+milvus: load 40s search 0.1s
+milvus: load 40s search 0.1s
+PHASEN_DONE Sun Dec 20 16:26:41 PST 2026

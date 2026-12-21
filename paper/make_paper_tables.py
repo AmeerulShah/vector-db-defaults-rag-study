@@ -26,14 +26,30 @@ for e, l in ENG:
         rows.append(f"{l} & {lab} & {100*st.mean(x['context_changed'] for x in xs):.0f} & " + " & ".join(cells) + r" \\")
 w("rag_rows.tex", rows)
 INK, INK2 = "#0b0b0b", "#52514e"
+CAL = json.load(open(R + "nq_calibration.json"))
 plt.rcParams.update({"font.size": 8, "axes.edgecolor": INK2, "xtick.color": INK2, "ytick.color": INK2, "axes.labelcolor": INK, "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": "#e5e4df", "grid.linewidth": 0.6, "axes.axisbelow": True})
-fig, ax = plt.subplots(figsize=(4.4, 2.6))
-for (e, l), c, mk in zip([("pgvector", "pgvector"), ("milvus", "Milvus"), ("chroma", "Chroma"), ("weaviate", "Weaviate"), ("qdrant", "Qdrant")], ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"], "osDDv".replace("DD", "^D")):
-    xs, ys = [], []
-    for i, cd in enumerate(["dflt-efdef", "dflt-ef128", "dflt-ef512"]):
-        v = [100 * (x["contains_run"] - x["contains_exact"]) for x in G if x["run"] == f"{e}__{cd}" and x["model"] in M]
-        if len(v) == len(M): xs.append(i); ys.append(sum(v) / len(M))
-    ax.plot(xs, ys, color=c, marker=mk, lw=2, ms=6, markeredgecolor="white", markeredgewidth=1, label=l)
-ax.axhline(0, color=INK2, lw=0.8); ax.set_xticks(range(3)); ax.set_xticklabels(["default", "ef = 128", "ef = 512"]); ax.set_xlim(-0.15, 2.15)
-ax.set_ylabel("Answer accuracy vs exact search\n(percentage points)"); ax.legend(frameon=False, ncol=5, fontsize=6.5, loc="lower center", bbox_to_anchor=(0.5, 1.0), handlelength=1.5)
-fig.tight_layout(); fig.savefig("figs/answer_gap.pdf"); print("tables and figure regenerated")
+fig, ax = plt.subplots(figsize=(4.6, 2.8))
+for (e, l), c, mk in zip([("pgvector", "pgvector"), ("milvus", "Milvus"), ("chroma", "Chroma"), ("weaviate", "Weaviate"), ("qdrant", "Qdrant")], ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"], ["o", "s", "^", "D", "v"]):
+    pts = []
+    for ef, v in sorted(CAL[e]["sweep"].items(), key=lambda kv: int(kv[0])):
+        d = [100 * (x["contains_run"] - x["contains_exact"]) for x in G if x["run"] == f"{e}__dflt-ef{ef}" and x["model"] in M]
+        if len(d) == len(M): pts.append((v["test"], sum(d) / len(d)))
+    pts.sort(); ax.plot([p[0] for p in pts], [p[1] for p in pts], color=c, marker=mk, lw=1.6, ms=5.5, markeredgecolor="white", markeredgewidth=1, label=l)
+ax.axhline(0, color=INK2, lw=0.8); ax.axvline(0.988, color=INK2, lw=0.8, ls=":")
+ax.set_xlabel("Held-out Recall@10 against exact search (NQ, calibrated search effort)"); ax.set_ylabel("Answer accuracy vs exact\n(percentage points)")
+ax.legend(frameon=False, ncol=5, fontsize=6.5, loc="lower center", bbox_to_anchor=(0.5, 1.0), handlelength=1.5)
+fig.tight_layout(); fig.savefig("figs/answer_gap.pdf"); fig.savefig("/tmp/claude-0/answer_gap.png", dpi=150)
+# calibration/cost table: default and the smallest ef meeting 0.95 / 0.988 held-out recall
+rows = []
+for e, l in ENG:
+    sw = {int(k): v for k, v in CAL[e]["sweep"].items()}
+    d = [100 * (x["contains_run"] - x["contains_exact"]) for x in G if x["run"] == f"{e}__dflt-efdef" and x["model"] in M]
+    cells = [f"{N['nq']['eng'][e]['recall']:.3f} & {N['nq']['eng'][e]['qps']:.0f} & {sum(d)/len(d):+.1f}"]
+    for thr in (0.95, 0.988):
+        pick = next((ef for ef in sorted(sw) if sw[ef]["cal"] >= thr), None)
+        dd = [100 * (x["contains_run"] - x["contains_exact"]) for x in G if x["run"] == f"{e}__dflt-ef{pick}" and x["model"] in M]
+        q = "--" if e == "chroma" else f"{sw[pick]['qps']:.0f}"
+        cells.append(f"{pick} & {sw[pick]['test']:.3f} & {q} & {sum(dd)/len(dd):+.1f}")
+    rows.append(f"{l} & " + " & ".join(cells) + r" \\")
+w("cost_rows.tex", rows)
+print("tables and figure regenerated")
