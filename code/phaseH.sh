@@ -11,11 +11,11 @@ S=fiqa; C="--cpuset-cpus 0"
 for E in qdrant weaviate chroma pgvector milvus; do
   docker rm -fv vq vp vc vw vm >/dev/null 2>&1
   case $E in
-    qdrant) docker run -d $C --name vq -p 6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz;;
-    weaviate) docker run -d $C --name vw -p 8080:8080 -p 50051:50051 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e DEFAULT_VECTORIZER_MODULE=none -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -e CLUSTER_HOSTNAME=node1 semitechnologies/weaviate:1.36.0; up http://127.0.0.1:8080/v1/.well-known/ready;;
-    chroma) docker run -d $C --name vc -p 8000:8000 chromadb/chroma:1.3.5; up http://127.0.0.1:8000/api/v2/heartbeat;;
-    milvus) docker run -d $C --name vm -p 19530:19530 -p 9091:9091 -e DEPLOY_MODE=STANDALONE -e ETCD_USE_EMBED=true -e ETCD_DATA_DIR=/var/lib/milvus/etcd -e ETCD_CONFIG_PATH=/milvus/configs/embedEtcd.yaml -e COMMON_STORAGETYPE=local -v $D/code/milvus/embedEtcd.yaml:/milvus/configs/embedEtcd.yaml milvusdb/milvus:v2.6.6 milvus run standalone; up http://127.0.0.1:9091/healthz;;
-    pgvector) docker run -d $C --name vp -p 5432:5432 -e POSTGRES_PASSWORD=bench pgvector:pg17; sleep 20;;
+    qdrant) docker run -d $C --name vq -p 127.0.0.1:6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz;;
+    weaviate) docker run -d $C --name vw -p 127.0.0.1:8080:8080 -p 127.0.0.1:50051:50051 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e DEFAULT_VECTORIZER_MODULE=none -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -e CLUSTER_HOSTNAME=node1 semitechnologies/weaviate:1.36.0; up http://127.0.0.1:8080/v1/.well-known/ready;;
+    chroma) docker run -d $C --name vc -p 127.0.0.1:8000:8000 chromadb/chroma:1.3.5; up http://127.0.0.1:8000/api/v2/heartbeat;;
+    milvus) docker run -d $C --name vm -p 127.0.0.1:19530:19530 -p 127.0.0.1:9091:9091 -e DEPLOY_MODE=STANDALONE -e ETCD_USE_EMBED=true -e ETCD_DATA_DIR=/var/lib/milvus/etcd -e ETCD_CONFIG_PATH=/milvus/configs/embedEtcd.yaml -e COMMON_STORAGETYPE=local -v $D/code/milvus/embedEtcd.yaml:/milvus/configs/embedEtcd.yaml milvusdb/milvus:v2.6.6 milvus run standalone; up http://127.0.0.1:9091/healthz;;
+    pgvector) docker run -d $C --name vp -p 127.0.0.1:5432:5432 -e POSTGRES_PASSWORD=bench pgvector:pg17; sleep 20;;
   esac
   for r in 1 2 3; do [ -s $D/results/$S/${E}__core1rep${r}__k10.json ] || caffeinate -i $PY run_pilot.py $S $E 10 core1rep$r; done
   docker rm -fv vq vp vc vw vm >/dev/null 2>&1; echo "DONE $E $(date)"

@@ -7,8 +7,8 @@ up() { for i in $(seq 1 120); do curl -sf "$1" >/dev/null 2>&1 && return 0; slee
 colima status >/dev/null 2>&1 || colima start --cpu 6 --memory 14
 pgrep -f stats_sampler.sh >/dev/null || (nohup ./stats_sampler.sh >> ../logs/docker_stats_2026-12-19.csv 2>/dev/null < /dev/null &)
 docker rm -fv vq vp >/dev/null 2>&1
-docker run -d --name vq -p 6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz
-docker run -d --name vp -p 5432:5432 -e POSTGRES_PASSWORD=bench pgvector/pgvector:pg17
+docker run -d --name vq -p 127.0.0.1:6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz
+docker run -d --name vp -p 127.0.0.1:5432:5432 -e POSTGRES_PASSWORD=bench pgvector/pgvector:pg17
 for i in $(seq 1 60); do docker exec vp pg_isready -U postgres >/dev/null 2>&1 && break; sleep 3; done; sleep 5
 for E in qdrant pgvector; do $PY xclient.py build $E $S; $PY xclient.py query $E $S macos; done
 $PY xclient.py exact exact $S macos

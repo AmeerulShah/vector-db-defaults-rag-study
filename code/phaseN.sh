@@ -14,11 +14,11 @@ colima stop >/dev/null 2>&1; colima start --cpu 6 --memory 18 >/dev/null 2>&1
 for E in qdrant weaviate milvus pgvector chroma; do
   docker rm -fv vq vp vc vw vm >/dev/null 2>&1; docker volume prune -af >/dev/null 2>&1
   case $E in
-    qdrant) docker run -d --name vq -p 6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz;;
-    weaviate) docker run -d --name vw -p 8080:8080 -p 50051:50051 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e DEFAULT_VECTORIZER_MODULE=none -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -e CLUSTER_HOSTNAME=node1 semitechnologies/weaviate:1.36.0; up http://127.0.0.1:8080/v1/.well-known/ready; for i in $(seq 1 60); do nc -z 127.0.0.1 50051 && break; sleep 3; done;;
-    chroma) docker run -d --name vc -p 8000:8000 chromadb/chroma:1.3.5; up http://127.0.0.1:8000/api/v2/heartbeat;;
-    milvus) docker run -d --name vm -p 19530:19530 -p 9091:9091 -e DEPLOY_MODE=STANDALONE -e ETCD_USE_EMBED=true -e ETCD_DATA_DIR=/var/lib/milvus/etcd -e ETCD_CONFIG_PATH=/milvus/configs/embedEtcd.yaml -e COMMON_STORAGETYPE=local -v $D/code/milvus/embedEtcd.yaml:/milvus/configs/embedEtcd.yaml milvusdb/milvus:v2.6.6 milvus run standalone; up http://127.0.0.1:9091/healthz;;
-    pgvector) docker run -d --name vp -p 5432:5432 --shm-size=6g -e POSTGRES_PASSWORD=bench pgvector/pgvector:pg17 -c maintenance_work_mem=4GB; for i in $(seq 1 60); do docker exec vp pg_isready -U postgres >/dev/null 2>&1 && break; sleep 3; done; sleep 5;;
+    qdrant) docker run -d --name vq -p 127.0.0.1:6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz;;
+    weaviate) docker run -d --name vw -p 127.0.0.1:8080:8080 -p 127.0.0.1:50051:50051 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e DEFAULT_VECTORIZER_MODULE=none -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -e CLUSTER_HOSTNAME=node1 semitechnologies/weaviate:1.36.0; up http://127.0.0.1:8080/v1/.well-known/ready; for i in $(seq 1 60); do nc -z 127.0.0.1 50051 && break; sleep 3; done;;
+    chroma) docker run -d --name vc -p 127.0.0.1:8000:8000 chromadb/chroma:1.3.5; up http://127.0.0.1:8000/api/v2/heartbeat;;
+    milvus) docker run -d --name vm -p 127.0.0.1:19530:19530 -p 127.0.0.1:9091:9091 -e DEPLOY_MODE=STANDALONE -e ETCD_USE_EMBED=true -e ETCD_DATA_DIR=/var/lib/milvus/etcd -e ETCD_CONFIG_PATH=/milvus/configs/embedEtcd.yaml -e COMMON_STORAGETYPE=local -v $D/code/milvus/embedEtcd.yaml:/milvus/configs/embedEtcd.yaml milvusdb/milvus:v2.6.6 milvus run standalone; up http://127.0.0.1:9091/healthz;;
+    pgvector) docker run -d --name vp -p 127.0.0.1:5432:5432 --shm-size=6g -e POSTGRES_PASSWORD=bench pgvector/pgvector:pg17 -c maintenance_work_mem=4GB; for i in $(seq 1 60); do docker exec vp pg_isready -U postgres >/dev/null 2>&1 && break; sleep 3; done; sleep 5;;
   esac
   if [ $E = chroma ]; then [ -s $R/chroma__dflt-ef512__k10.json ] || { guard; caffeinate -i $PY run_sweep.py nq chroma dflt default 512 10; }
   else [ -s $R/${E}__dflt-ef256__k10.json ] || { guard; caffeinate -i $PY run_sweep.py nq $E dflt default 40,64,256 10; }; fi
@@ -40,8 +40,8 @@ $PY phase_g.py > ../logs/phaseG_rerunN.log 2>&1
 colima start --cpu 2 --memory 8 >/dev/null 2>&1
 for E in qdrant milvus; do
   docker rm -fv vq vm >/dev/null 2>&1
-  [ $E = qdrant ] && { docker run -d --name vq -p 6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz; }
-  [ $E = milvus ] && { docker run -d --name vm -p 19530:19530 -p 9091:9091 -e DEPLOY_MODE=STANDALONE -e ETCD_USE_EMBED=true -e ETCD_DATA_DIR=/var/lib/milvus/etcd -e ETCD_CONFIG_PATH=/milvus/configs/embedEtcd.yaml -e COMMON_STORAGETYPE=local -v $D/code/milvus/embedEtcd.yaml:/milvus/configs/embedEtcd.yaml milvusdb/milvus:v2.6.6 milvus run standalone; up http://127.0.0.1:9091/healthz; }
+  [ $E = qdrant ] && { docker run -d --name vq -p 127.0.0.1:6333:6333 qdrant/qdrant:v1.16.2; up http://127.0.0.1:6333/readyz; }
+  [ $E = milvus ] && { docker run -d --name vm -p 127.0.0.1:19530:19530 -p 127.0.0.1:9091:9091 -e DEPLOY_MODE=STANDALONE -e ETCD_USE_EMBED=true -e ETCD_DATA_DIR=/var/lib/milvus/etcd -e ETCD_CONFIG_PATH=/milvus/configs/embedEtcd.yaml -e COMMON_STORAGETYPE=local -v $D/code/milvus/embedEtcd.yaml:/milvus/configs/embedEtcd.yaml milvusdb/milvus:v2.6.6 milvus run standalone; up http://127.0.0.1:9091/healthz; }
   for r in 1 2 3; do [ -s $D/results/fiqa/${E}__vcpu2rep${r}__k10.json ] || caffeinate -i $PY run_pilot.py fiqa $E 10 vcpu2rep$r; done
 done
 docker rm -fv vq vm >/dev/null 2>&1; docker volume prune -af >/dev/null 2>&1; colima stop >/dev/null 2>&1; colima start --cpu 6 --memory 14 >/dev/null 2>&1; colima stop >/dev/null 2>&1

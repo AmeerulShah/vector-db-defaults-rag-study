@@ -4,11 +4,11 @@ export PATH=/opt/homebrew/bin:$PATH
 D=$VDB; cd $D/code; PY=$D/venv/bin/python; S=fiqa; C="--cpuset-cpus 0"
 colima status >/dev/null 2>&1 || colima start --cpu 6 --memory 14
 docker rm -fv vw vp >/dev/null 2>&1
-docker run -d $C --name vw -p 8080:8080 -p 50051:50051 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e DEFAULT_VECTORIZER_MODULE=none -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -e CLUSTER_HOSTNAME=node1 semitechnologies/weaviate:1.36.0
+docker run -d $C --name vw -p 127.0.0.1:8080:8080 -p 127.0.0.1:50051:50051 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e DEFAULT_VECTORIZER_MODULE=none -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -e CLUSTER_HOSTNAME=node1 semitechnologies/weaviate:1.36.0
 for i in $(seq 1 120); do nc -z 127.0.0.1 50051 && curl -sf http://127.0.0.1:8080/v1/.well-known/ready >/dev/null && break; sleep 5; done; sleep 15
 for r in 1 2 3; do [ -s $D/results/$S/weaviate__core1rep${r}__k10.json ] || caffeinate -i $PY run_pilot.py $S weaviate 10 core1rep$r; done
 docker rm -fv vw >/dev/null 2>&1
-docker run -d $C --name vp -p 5432:5432 -e POSTGRES_PASSWORD=bench pgvector/pgvector:pg17
+docker run -d $C --name vp -p 127.0.0.1:5432:5432 -e POSTGRES_PASSWORD=bench pgvector/pgvector:pg17
 for i in $(seq 1 120); do docker exec vp pg_isready -U postgres >/dev/null 2>&1 && break; sleep 5; done; sleep 10
 for r in 1 2 3; do [ -s $D/results/$S/pgvector__core1rep${r}__k10.json ] || caffeinate -i $PY run_pilot.py $S pgvector 10 core1rep$r; done
 docker rm -fv vp >/dev/null 2>&1; docker volume prune -af >/dev/null 2>&1
