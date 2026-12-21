@@ -22,6 +22,7 @@ The study holds the corpus, embeddings, queries and generator fixed and varies o
 | `code/xclient.py` | Client-environment check: same index queried from macOS and from an Ubuntu 24.04 container |
 | `code/phase_c.py` | Recall@10, Robustness-delta@10, zero-recall, 1/Ratio@10, nDCG@10, QPS, held-out calibration |
 | `code/phase_g.py` | Exact McNemar on answer correctness, 20k paired bootstrap on nDCG@10, Holm correction |
+| `code/phase_g2.py` | nDCG@10 differences: paired t-test (primary) and 100k sign-flip permutation test, 95% CIs, Holm correction (the tests reported in the paper) |
 | `code/paper_numbers.py` | Per-engine numbers used in the paper (set changes, cross-engine and rebuild disagreement) |
 | `code/stats_sampler.sh` | Container memory/CPU sampler and watchdog used during runs |
 | `paper/make_paper_tables.py` | Regenerates every table and Figure 1 of the paper from `results/` |
@@ -50,7 +51,7 @@ bash code/phaseD.sh                   # NQ (2.68M) defaults, ef 128/512, rebuild
 export LLAMA_BIN=/path/to/llama.cpp/bin MODELS=/path/to/gguf
 bash code/phaseF.sh && bash code/phaseF2.sh && bash code/phaseF3.sh   # RAG answers
 bash code/phaseH.sh && bash code/phaseX.sh                            # rebuild cause, client environment
-python code/phase_c.py && python code/phase_g.py && python code/paper_numbers.py
+python code/phase_c.py && python code/phase_g.py && python code/phase_g2.py && python code/paper_numbers.py
 cd paper && python make_paper_tables.py
 ```
 
