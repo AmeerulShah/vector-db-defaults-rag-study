@@ -2,7 +2,7 @@
 
 Code, per-query records and analysis for the paper *Same Embeddings, Different Answers: How Vector-Database Defaults Change Retrieval-Augmented Generation* by Ameerul Ali Shah Pattan.
 
-Archived version: https://doi.org/10.5281/zenodo.25463765 (all versions: https://doi.org/10.5281/zenodo.25463764; the version cited by the paper is listed there).
+Archived version: https://doi.org/10.5281/zenodo.25467594 (all versions: https://doi.org/10.5281/zenodo.25463764; the version cited by the paper is listed there).
 
 The study holds the corpus, embeddings, queries and generator fixed and varies only the retrieval stack: five open-source vector databases (Qdrant, Weaviate, Chroma, Milvus, pgvector) at their defaults, with matched builds, search-effort sweeps, fresh rebuilds and single-core rebuilds, against exact search, on four BEIR collections with two embedding models and on Natural Questions (2.68M passages). Retrieved contexts are turned into answers by four generators (three families, two sizes).
 
