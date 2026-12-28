@@ -1,0 +1,16 @@
+{
+ "engine": "qdrant",
+ "default": {
+  "queries": 3452,
+  "average recall": 0.9743916570104288,
+  "failures": 0.01100811123986095,
+  "complete misses": 0.002317497103128621
+ },
+ "with guard.py": {
+  "average recall": 0.9847045191193511,
+  "failures": 0.002607184241019699,
+  "complete misses": 0.0
+ },
+ "repeated": 0.09733487833140209,
+ "yield": 0.07738095238095238
+}

@@ -1,0 +1,1531 @@
+{
+ "qdrant": {
+  "cost": {
+   "D": 1.0,
+   "U128": 1.2287667341496025,
+   "U256": 2.012633900746457,
+   "U512": 3.307340791316329
+  },
+  "repeat": 3.8417490545400423,
+  "bge-small|nq": {
+   "D": {
+    "blind, uniform %": 1.33,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 11.2,
+      "blind %": 0.7,
+      "cost": 1.43,
+      "uniform at the same cost, blind % (interpolated)": 0.75
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.2,
+      "blind %": 0.7,
+      "cost": 1.43,
+      "uniform at the same cost, blind % (interpolated)": 0.75
+     }
+    },
+    "yields": [
+     27.9,
+     0.0
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 0.93,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 11.0,
+      "blind %": 0.58,
+      "cost": 1.65,
+      "uniform at the same cost, blind % (interpolated)": 0.61
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.0,
+      "blind %": 0.58,
+      "cost": 1.65,
+      "uniform at the same cost, blind % (interpolated)": 0.61
+     }
+    },
+    "yields": [
+     23.3,
+     0.0
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 0.46,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.4,
+      "blind %": 0.35,
+      "cost": 2.22,
+      "uniform at the same cost, blind % (interpolated)": 0.44
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.0,
+      "blind %": 0.35,
+      "cost": 2.43,
+      "uniform at the same cost, blind % (interpolated)": 0.42
+     }
+    },
+    "yields": [
+     8.1
+    ]
+   },
+   "U512": 0.35
+  },
+  "bge-small|triviaqa": {
+   "D": {
+    "blind, uniform %": 4.73,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 9.2,
+      "blind %": 3.13,
+      "cost": 1.35,
+      "uniform at the same cost, blind % (interpolated)": 3.56
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.2,
+      "blind %": 3.13,
+      "cost": 1.35,
+      "uniform at the same cost, blind % (interpolated)": 3.56
+     }
+    },
+    "yields": [
+     29.3,
+     5.3
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 3.8,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 9.3,
+      "blind %": 2.6,
+      "cost": 1.58,
+      "uniform at the same cost, blind % (interpolated)": 3.21
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.3,
+      "blind %": 2.6,
+      "cost": 1.58,
+      "uniform at the same cost, blind % (interpolated)": 3.21
+     }
+    },
+    "yields": [
+     24.0,
+     6.7
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 2.73,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 4.5,
+      "blind %": 2.33,
+      "cost": 2.18,
+      "uniform at the same cost, blind % (interpolated)": 2.52
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.1,
+      "blind %": 2.13,
+      "cost": 2.36,
+      "uniform at the same cost, blind % (interpolated)": 2.33
+     }
+    },
+    "yields": [
+     9.3
+    ]
+   },
+   "U512": 1.67
+  },
+  "bge-small|popqa": {
+   "D": {
+    "blind, uniform %": 14.93,
+    "guard": {
+     "own": {
+      "share %": 50,
+      "repeated %": 50.8,
+      "blind %": 5.53,
+      "cost": 2.95,
+      "uniform at the same cost, blind % (interpolated)": 4.49
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.8,
+      "blind %": 12.53,
+      "cost": 1.41,
+      "uniform at the same cost, blind % (interpolated)": 10.33
+     }
+    },
+    "yields": [
+     24.0,
+     24.0,
+     22.7,
+     16.0,
+     14.7,
+     22.7,
+     14.7,
+     24.0,
+     12.0,
+     8.0
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 12.07,
+    "guard": {
+     "own": {
+      "share %": 45,
+      "repeated %": 44.6,
+      "blind %": 5.67,
+      "cost": 2.94,
+      "uniform at the same cost, blind % (interpolated)": 4.51
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.7,
+      "blind %": 10.2,
+      "cost": 1.64,
+      "uniform at the same cost, blind % (interpolated)": 8.78
+     }
+    },
+    "yields": [
+     18.7,
+     18.7,
+     17.3,
+     13.3,
+     13.3,
+     14.7,
+     13.3,
+     17.3,
+     8.0
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 7.0,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.4,
+      "blind %": 6.33,
+      "cost": 2.22,
+      "uniform at the same cost, blind % (interpolated)": 6.25
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.5,
+      "blind %": 6.0,
+      "cost": 2.42,
+      "uniform at the same cost, blind % (interpolated)": 5.66
+     }
+    },
+    "yields": [
+     4.0
+    ]
+   },
+   "U512": 3.93
+  },
+  "marco|marco": {
+   "D": {
+    "blind, uniform %": 3.27,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 12.8,
+      "blind %": 1.4,
+      "cost": 1.49,
+      "uniform at the same cost, blind % (interpolated)": 2.42
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 1.53,
+      "cost": 1.34,
+      "uniform at the same cost, blind % (interpolated)": 2.62
+     }
+    },
+    "yields": [
+     41.3,
+     14.7,
+     6.7
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 2.8,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 12.7,
+      "blind %": 1.27,
+      "cost": 1.72,
+      "uniform at the same cost, blind % (interpolated)": 2.18
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.1,
+      "blind %": 1.27,
+      "cost": 1.58,
+      "uniform at the same cost, blind % (interpolated)": 2.32
+     }
+    },
+    "yields": [
+     33.3,
+     12.0,
+     5.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 1.93,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.2,
+      "blind %": 1.4,
+      "cost": 2.21,
+      "uniform at the same cost, blind % (interpolated)": 1.73
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 1.33,
+      "cost": 2.35,
+      "uniform at the same cost, blind % (interpolated)": 1.6
+     }
+    },
+    "yields": [
+     9.3
+    ]
+   },
+   "U512": 1.07
+  }
+ },
+ "weaviate": {
+  "cost": {
+   "D": 1.0,
+   "U128": 1.041663450454224,
+   "U256": 2.2597612238260063,
+   "U512": 2.71873373605067
+  },
+  "repeat": 9.843625977106223,
+  "bge-small|nq": {
+   "D": {
+    "blind, uniform %": 1.85,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 11.5,
+      "blind %": 0.75,
+      "cost": 2.13,
+      "uniform at the same cost, blind % (interpolated)": 0.61
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.5,
+      "blind %": 0.75,
+      "cost": 2.13,
+      "uniform at the same cost, blind % (interpolated)": 0.61
+     }
+    },
+    "yields": [
+     30.2,
+     4.6
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 1.16,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 11.1,
+      "blind %": 0.64,
+      "cost": 2.13,
+      "uniform at the same cost, blind % (interpolated)": 0.61
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.1,
+      "blind %": 0.64,
+      "cost": 2.13,
+      "uniform at the same cost, blind % (interpolated)": 0.61
+     }
+    },
+    "yields": [
+     24.4,
+     3.4
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 0.58,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 11.0,
+      "blind %": 0.52,
+      "cost": 3.34,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (0.46)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.0,
+      "blind %": 0.52,
+      "cost": 3.34,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (0.46)"
+     }
+    },
+    "yields": [
+     12.8,
+     0.0
+    ]
+   },
+   "U512": 0.46
+  },
+  "bge-small|triviaqa": {
+   "D": {
+    "blind, uniform %": 4.93,
+    "guard": {
+     "own": {
+      "share %": 20,
+      "repeated %": 19.3,
+      "blind %": 2.27,
+      "cost": 2.9,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (1.27)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 3.33,
+      "cost": 1.88,
+      "uniform at the same cost, blind % (interpolated)": 2.44
+     }
+    },
+    "yields": [
+     29.3,
+     13.3,
+     16.0,
+     4.0
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 4.13,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 2.87,
+      "cost": 1.91,
+      "uniform at the same cost, blind % (interpolated)": 2.4
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 2.87,
+      "cost": 1.91,
+      "uniform at the same cost, blind % (interpolated)": 2.4
+     }
+    },
+    "yields": [
+     22.7,
+     9.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 2.07,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 8.5,
+      "blind %": 1.73,
+      "cost": 3.1,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (1.27)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.5,
+      "blind %": 1.73,
+      "cost": 3.1,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (1.27)"
+     }
+    },
+    "yields": [
+     13.3,
+     4.0
+    ]
+   },
+   "U512": 1.27
+  },
+  "bge-small|popqa": {
+   "D": {
+    "blind, uniform %": 15.67,
+    "guard": {
+     "own": {
+      "share %": 50,
+      "repeated %": 49.9,
+      "blind %": 6.0,
+      "cost": 5.92,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (5.13)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.6,
+      "blind %": 12.67,
+      "cost": 2.04,
+      "uniform at the same cost, blind % (interpolated)": 8.9
+     }
+    },
+    "yields": [
+     34.7,
+     33.3,
+     29.3,
+     29.3,
+     16.0,
+     20.0,
+     21.3,
+     13.3,
+     13.3,
+     4.0
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 13.07,
+    "guard": {
+     "own": {
+      "share %": 45,
+      "repeated %": 43.5,
+      "blind %": 6.27,
+      "cost": 5.33,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (5.13)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.7,
+      "blind %": 10.8,
+      "cost": 2.09,
+      "uniform at the same cost, blind % (interpolated)": 8.78
+     }
+    },
+    "yields": [
+     28.0,
+     24.0,
+     28.0,
+     22.7,
+     10.7,
+     17.3,
+     12.0,
+     16.0,
+     5.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 8.4,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 17.1,
+      "blind %": 7.33,
+      "cost": 3.95,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (5.13)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.7,
+      "blind %": 7.6,
+      "cost": 3.32,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (5.13)"
+     }
+    },
+    "yields": [
+     14.7,
+     16.0,
+     9.3
+    ]
+   },
+   "U512": 5.13
+  },
+  "marco|marco": {
+   "D": {
+    "blind, uniform %": 3.6,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 13.3,
+      "blind %": 1.67,
+      "cost": 2.31,
+      "uniform at the same cost, blind % (interpolated)": 1.74
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.1,
+      "blind %": 1.8,
+      "cost": 1.9,
+      "uniform at the same cost, blind % (interpolated)": 2.01
+     }
+    },
+    "yields": [
+     42.7,
+     12.0,
+     2.7
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 2.93,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 13.1,
+      "blind %": 1.53,
+      "cost": 2.33,
+      "uniform at the same cost, blind % (interpolated)": 1.72
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 1.73,
+      "cost": 1.92,
+      "uniform at the same cost, blind % (interpolated)": 1.99
+     }
+    },
+    "yields": [
+     33.3,
+     10.7,
+     1.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 1.8,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 8.6,
+      "blind %": 1.47,
+      "cost": 3.11,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (1.33)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.6,
+      "blind %": 1.47,
+      "cost": 3.11,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (1.33)"
+     }
+    },
+    "yields": [
+     18.7,
+     5.3
+    ]
+   },
+   "U512": 1.33
+  }
+ },
+ "chroma": {
+  "cost": {
+   "D": 1.0,
+   "U128": 1.1537619234715888,
+   "U256": 1.644341510174299,
+   "U512": 2.1639177196569714
+  },
+  "repeat": 1.693634936785883,
+  "bge-small|nq": {
+   "D": {
+    "blind, uniform %": 3.59,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 12.3,
+      "blind %": 0.87,
+      "cost": 1.21,
+      "uniform at the same cost, blind % (interpolated)": 2.44
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 12.3,
+      "blind %": 0.87,
+      "cost": 1.21,
+      "uniform at the same cost, blind % (interpolated)": 2.44
+     }
+    },
+    "yields": [
+     38.4,
+     1.1
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 2.78,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 12.1,
+      "blind %": 0.64,
+      "cost": 1.36,
+      "uniform at the same cost, blind % (interpolated)": 1.77
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 12.1,
+      "blind %": 0.64,
+      "cost": 1.36,
+      "uniform at the same cost, blind % (interpolated)": 1.77
+     }
+    },
+    "yields": [
+     32.6,
+     1.1
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 1.04,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 11.4,
+      "blind %": 0.46,
+      "cost": 1.84,
+      "uniform at the same cost, blind % (interpolated)": 0.67
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.4,
+      "blind %": 0.46,
+      "cost": 1.84,
+      "uniform at the same cost, blind % (interpolated)": 0.67
+     }
+    },
+    "yields": [
+     15.1,
+     1.1
+    ]
+   },
+   "U512": 0.35
+  },
+  "bge-small|triviaqa": {
+   "D": {
+    "blind, uniform %": 7.53,
+    "guard": {
+     "own": {
+      "share %": 20,
+      "repeated %": 19.1,
+      "blind %": 3.67,
+      "cost": 1.32,
+      "uniform at the same cost, blind % (interpolated)": 5.05
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.0,
+      "blind %": 5.0,
+      "cost": 1.15,
+      "uniform at the same cost, blind % (interpolated)": 6.47
+     }
+    },
+    "yields": [
+     48.0,
+     21.3,
+     17.3,
+     6.7
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 6.47,
+    "guard": {
+     "own": {
+      "share %": 20,
+      "repeated %": 19.4,
+      "blind %": 3.4,
+      "cost": 1.48,
+      "uniform at the same cost, blind % (interpolated)": 4.1
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.3,
+      "blind %": 4.27,
+      "cost": 1.31,
+      "uniform at the same cost, blind % (interpolated)": 5.13
+     }
+    },
+    "yields": [
+     37.3,
+     10.7,
+     10.7,
+     5.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 3.4,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 8.8,
+      "blind %": 2.67,
+      "cost": 1.79,
+      "uniform at the same cost, blind % (interpolated)": 2.91
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.8,
+      "blind %": 2.67,
+      "cost": 1.79,
+      "uniform at the same cost, blind % (interpolated)": 2.91
+     }
+    },
+    "yields": [
+     20.0,
+     8.0
+    ]
+   },
+   "U512": 2.07
+  },
+  "bge-small|popqa": {
+   "D": {
+    "blind, uniform %": 23.53,
+    "guard": {
+     "own": {
+      "share %": 55,
+      "repeated %": 54.1,
+      "blind %": 10.27,
+      "cost": 1.92,
+      "uniform at the same cost, blind % (interpolated)": 11.19
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.4,
+      "blind %": 19.73,
+      "cost": 1.18,
+      "uniform at the same cost, blind % (interpolated)": 20.44
+     }
+    },
+    "yields": [
+     44.0,
+     48.0,
+     37.3,
+     30.7,
+     24.0,
+     18.7,
+     29.3,
+     25.3,
+     22.7,
+     25.3,
+     9.3
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 20.87,
+    "guard": {
+     "own": {
+      "share %": 55,
+      "repeated %": 53.9,
+      "blind %": 10.07,
+      "cost": 2.07,
+      "uniform at the same cost, blind % (interpolated)": 9.96
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.1,
+      "blind %": 17.47,
+      "cost": 1.34,
+      "uniform at the same cost, blind % (interpolated)": 17.72
+     }
+    },
+    "yields": [
+     40.0,
+     38.7,
+     29.3,
+     25.3,
+     21.3,
+     18.7,
+     26.7,
+     20.0,
+     21.3,
+     13.3,
+     8.0
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 14.2,
+    "guard": {
+     "own": {
+      "share %": 30,
+      "repeated %": 31.8,
+      "blind %": 10.73,
+      "cost": 2.18,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (9.27)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.1,
+      "blind %": 12.73,
+      "cost": 1.83,
+      "uniform at the same cost, blind % (interpolated)": 12.0
+     }
+    },
+    "yields": [
+     17.3,
+     22.7,
+     13.3,
+     14.7,
+     13.3,
+     9.3
+    ]
+   },
+   "U512": 9.27
+  }
+ },
+ "milvus": {
+  "cost": {
+   "D": 1.0,
+   "U128": 2.379082974401556,
+   "U256": 3.8117518778557224,
+   "U512": 5.840620414239607
+  },
+  "repeat": 6.5681123107695605,
+  "bge-small|nq": {
+   "D": {
+    "blind, uniform %": 5.45,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 16.7,
+      "blind %": 1.39,
+      "cost": 2.1,
+      "uniform at the same cost, blind % (interpolated)": 0.73
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.6,
+      "blind %": 1.97,
+      "cost": 1.76,
+      "uniform at the same cost, blind % (interpolated)": 1.17
+     }
+    },
+    "yields": [
+     66.3,
+     10.3,
+     9.3
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 0.52,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.5,
+      "blind %": 0.41,
+      "cost": 2.74,
+      "uniform at the same cost, blind % (interpolated)": 0.5
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.1,
+      "blind %": 0.35,
+      "cost": 3.11,
+      "uniform at the same cost, blind % (interpolated)": 0.49
+     }
+    },
+    "yields": [
+     5.8
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 0.46,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.6,
+      "blind %": 0.41,
+      "cost": 4.18,
+      "uniform at the same cost, blind % (interpolated)": 0.4
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.1,
+      "blind %": 0.35,
+      "cost": 4.54,
+      "uniform at the same cost, blind % (interpolated)": 0.35
+     }
+    },
+    "yields": [
+     2.3
+    ]
+   },
+   "U512": 0.23
+  },
+  "bge-small|triviaqa": {
+   "D": {
+    "blind, uniform %": 10.6,
+    "guard": {
+     "own": {
+      "share %": 40,
+      "repeated %": 40.5,
+      "blind %": 1.6,
+      "cost": 3.66,
+      "uniform at the same cost, blind % (interpolated)": 0.65
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 7.7,
+      "blind %": 7.8,
+      "cost": 1.51,
+      "uniform at the same cost, blind % (interpolated)": 4.24
+     }
+    },
+    "yields": [
+     64.0,
+     42.7,
+     25.3,
+     21.3,
+     20.0,
+     10.7,
+     17.3,
+     9.3
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 1.53,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 4.0,
+      "blind %": 1.13,
+      "cost": 2.64,
+      "uniform at the same cost, blind % (interpolated)": 1.24
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.5,
+      "blind %": 1.0,
+      "cost": 2.94,
+      "uniform at the same cost, blind % (interpolated)": 1.01
+     }
+    },
+    "yields": [
+     6.7
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 0.6,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 3.9,
+      "blind %": 0.47,
+      "cost": 4.07,
+      "uniform at the same cost, blind % (interpolated)": 0.55
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.3,
+      "blind %": 0.47,
+      "cost": 4.36,
+      "uniform at the same cost, blind % (interpolated)": 0.5
+     }
+    },
+    "yields": [
+     4.0
+    ]
+   },
+   "U512": 0.33
+  },
+  "bge-small|popqa": {
+   "D": {
+    "blind, uniform %": 25.0,
+    "guard": {
+     "own": {
+      "share %": 55,
+      "repeated %": 54.7,
+      "blind %": 3.6,
+      "cost": 4.59,
+      "uniform at the same cost, blind % (interpolated)": 1.24
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.3,
+      "blind %": 19.13,
+      "cost": 1.74,
+      "uniform at the same cost, blind % (interpolated)": 7.03
+     }
+    },
+    "yields": [
+     64.0,
+     53.3,
+     42.7,
+     45.3,
+     30.7,
+     32.0,
+     37.3,
+     30.7,
+     30.7,
+     28.0,
+     9.3
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 3.47,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 16.6,
+      "blind %": 2.53,
+      "cost": 3.47,
+      "uniform at the same cost, blind % (interpolated)": 2.11
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.9,
+      "blind %": 2.8,
+      "cost": 3.09,
+      "uniform at the same cost, blind % (interpolated)": 2.46
+     }
+    },
+    "yields": [
+     10.7,
+     10.7,
+     8.0
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 1.87,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.1,
+      "blind %": 1.73,
+      "cost": 4.14,
+      "uniform at the same cost, blind % (interpolated)": 1.55
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.0,
+      "blind %": 1.67,
+      "cost": 4.53,
+      "uniform at the same cost, blind % (interpolated)": 1.28
+     }
+    },
+    "yields": [
+     4.0
+    ]
+   },
+   "U512": 0.73
+  },
+  "marco|marco": {
+   "D": {
+    "blind, uniform %": 5.47,
+    "guard": {
+     "own": {
+      "share %": 25,
+      "repeated %": 23.5,
+      "blind %": 0.53,
+      "cost": 2.55,
+      "uniform at the same cost, blind % (interpolated)": 0.51
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.0,
+      "blind %": 1.4,
+      "cost": 1.66,
+      "uniform at the same cost, blind % (interpolated)": 1.41
+     }
+    },
+    "yields": [
+     61.3,
+     18.7,
+     18.7,
+     12.0,
+     4.0
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 0.53,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.1,
+      "blind %": 0.27,
+      "cost": 2.71,
+      "uniform at the same cost, blind % (interpolated)": 0.49
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.7,
+      "blind %": 0.27,
+      "cost": 2.95,
+      "uniform at the same cost, blind % (interpolated)": 0.47
+     }
+    },
+    "yields": [
+     5.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 0.4,
+    "guard": {
+     "own": {
+      "share %": 5,
+      "repeated %": 5.0,
+      "blind %": 0.2,
+      "cost": 4.14,
+      "uniform at the same cost, blind % (interpolated)": 0.35
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.6,
+      "blind %": 0.2,
+      "cost": 4.38,
+      "uniform at the same cost, blind % (interpolated)": 0.32
+     }
+    },
+    "yields": [
+     0.0
+    ]
+   },
+   "U512": 0.2
+  }
+ },
+ "pgvector": {
+  "cost": {
+   "D": 1.0,
+   "U128": 2.5419447470553127,
+   "U256": 4.381715935921852,
+   "U512": 8.172407743245182
+  },
+  "repeat": 11.152704453229603,
+  "bge-small|nq": {
+   "D": {
+    "blind, uniform %": 9.04,
+    "guard": {
+     "own": {
+      "share %": 15,
+      "repeated %": 16.9,
+      "blind %": 1.04,
+      "cost": 2.89,
+      "uniform at the same cost, blind % (interpolated)": 2.22
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.7,
+      "blind %": 1.97,
+      "cost": 2.19,
+      "uniform at the same cost, blind % (interpolated)": 3.24
+     }
+    },
+    "yields": [
+     83.7,
+     44.8,
+     8.1
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 2.67,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 10.1,
+      "blind %": 0.7,
+      "cost": 3.67,
+      "uniform at the same cost, blind % (interpolated)": 1.57
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.1,
+      "blind %": 0.7,
+      "cost": 3.67,
+      "uniform at the same cost, blind % (interpolated)": 1.57
+     }
+    },
+    "yields": [
+     46.5,
+     3.4
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 1.22,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 11.2,
+      "blind %": 0.41,
+      "cost": 5.63,
+      "uniform at the same cost, blind % (interpolated)": 0.74
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.2,
+      "blind %": 0.41,
+      "cost": 5.63,
+      "uniform at the same cost, blind % (interpolated)": 0.74
+     }
+    },
+    "yields": [
+     18.6,
+     0.0
+    ]
+   },
+   "U512": 0.35
+  },
+  "bge-small|triviaqa": {
+   "D": {
+    "blind, uniform %": 15.07,
+    "guard": {
+     "own": {
+      "share %": 45,
+      "repeated %": 45.3,
+      "blind %": 3.27,
+      "cost": 6.06,
+      "uniform at the same cost, blind % (interpolated)": 3.16
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.8,
+      "blind %": 10.73,
+      "cost": 1.98,
+      "uniform at the same cost, blind % (interpolated)": 8.04
+     }
+    },
+    "yields": [
+     68.0,
+     37.3,
+     42.7,
+     28.0,
+     14.7,
+     18.7,
+     10.7,
+     13.3,
+     2.7
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 6.4,
+    "guard": {
+     "own": {
+      "share %": 20,
+      "repeated %": 19.0,
+      "blind %": 4.07,
+      "cost": 4.66,
+      "uniform at the same cost, blind % (interpolated)": 3.93
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 9.1,
+      "blind %": 5.13,
+      "cost": 3.56,
+      "uniform at the same cost, blind % (interpolated)": 4.88
+     }
+    },
+    "yields": [
+     26.7,
+     10.7,
+     20.0,
+     5.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 4.13,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 8.7,
+      "blind %": 3.47,
+      "cost": 5.35,
+      "uniform at the same cost, blind % (interpolated)": 3.5
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.7,
+      "blind %": 3.47,
+      "cost": 5.35,
+      "uniform at the same cost, blind % (interpolated)": 3.5
+     }
+    },
+    "yields": [
+     13.3,
+     5.3
+    ]
+   },
+   "U512": 2.47
+  },
+  "bge-small|popqa": {
+   "D": {
+    "blind, uniform %": 37.2,
+    "guard": {
+     "own": {
+      "share %": 75,
+      "repeated %": 72.6,
+      "blind %": 9.67,
+      "cost": 9.1,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (9.27)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.0,
+      "blind %": 30.8,
+      "cost": 2.23,
+      "uniform at the same cost, blind % (interpolated)": 21.84
+     }
+    },
+    "yields": [
+     77.3,
+     70.7,
+     58.7,
+     57.3,
+     56.0,
+     54.7,
+     49.3,
+     49.3,
+     30.7,
+     40.0,
+     41.3,
+     25.3,
+     24.0,
+     14.7,
+     5.3
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 20.0,
+    "guard": {
+     "own": {
+      "share %": 60,
+      "repeated %": 58.2,
+      "blind %": 9.93,
+      "cost": 9.03,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (9.27)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 11.3,
+      "blind %": 16.87,
+      "cost": 3.81,
+      "uniform at the same cost, blind % (interpolated)": 15.3
+     }
+    },
+    "yields": [
+     41.3,
+     33.3,
+     26.7,
+     24.0,
+     25.3,
+     26.7,
+     20.0,
+     21.3,
+     22.7,
+     12.0,
+     10.7,
+     9.3
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 13.93,
+    "guard": {
+     "own": {
+      "share %": 35,
+      "repeated %": 34.9,
+      "blind %": 10.53,
+      "cost": 8.28,
+      "uniform at the same cost, blind % (interpolated)": "dearer than 512 for all (9.27)"
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 10.6,
+      "blind %": 12.6,
+      "cost": 5.56,
+      "uniform at the same cost, blind % (interpolated)": 11.92
+     }
+    },
+    "yields": [
+     17.3,
+     16.0,
+     13.3,
+     16.0,
+     10.7,
+     10.7,
+     8.0
+    ]
+   },
+   "U512": 9.27
+  },
+  "marco|marco": {
+   "D": {
+    "blind, uniform %": 10.4,
+    "guard": {
+     "own": {
+      "share %": 30,
+      "repeated %": 28.4,
+      "blind %": 2.87,
+      "cost": 4.17,
+      "uniform at the same cost, blind % (interpolated)": 3.74
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 5.93,
+      "cost": 2.0,
+      "uniform at the same cost, blind % (interpolated)": 6.4
+     }
+    },
+    "yields": [
+     82.7,
+     73.3,
+     36.0,
+     24.0,
+     12.0,
+     4.0
+    ]
+   },
+   "U128": {
+    "blind, uniform %": 5.4,
+    "guard": {
+     "own": {
+      "share %": 20,
+      "repeated %": 18.8,
+      "blind %": 2.93,
+      "cost": 4.64,
+      "uniform at the same cost, blind % (interpolated)": 3.5
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.5,
+      "blind %": 3.67,
+      "cost": 3.49,
+      "uniform at the same cost, blind % (interpolated)": 4.26
+     }
+    },
+    "yields": [
+     48.0,
+     12.0,
+     14.7,
+     4.0
+    ]
+   },
+   "U256": {
+    "blind, uniform %": 3.6,
+    "guard": {
+     "own": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 2.93,
+      "cost": 5.38,
+      "uniform at the same cost, blind % (interpolated)": 3.26
+     },
+     "10%": {
+      "share %": 10,
+      "repeated %": 8.9,
+      "blind %": 2.93,
+      "cost": 5.38,
+      "uniform at the same cost, blind % (interpolated)": 3.26
+     }
+    },
+    "yields": [
+     24.0,
+     5.3
+    ]
+   },
+   "U512": 2.67
+  }
+ }
+}

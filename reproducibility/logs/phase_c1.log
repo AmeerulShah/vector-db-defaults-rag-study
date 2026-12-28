@@ -1,0 +1,13 @@
+19:07:48 qwen25-3b mem 40%
+qwen25-3b closed book 170 questions, correct 6.5% 149 s
+CLOSED_DONE qwen25-3b
+19:10:23 llama32-3b mem 39%
+llama32-3b closed book 170 questions, correct 23.5% 84 s
+CLOSED_DONE llama32-3b
+19:11:59 phi4-mini mem 22%
+phi4-mini closed book 170 questions, correct 5.9% 69 s
+CLOSED_DONE phi4-mini
+19:13:27 qwen25-7b mem 8%
+qwen25-7b closed book 170 questions, correct 14.7% 79 s
+CLOSED_DONE qwen25-7b
+PHASEC1_DONE 19:14:50

@@ -1,0 +1,16 @@
+{
+ "engine": "chroma",
+ "default": {
+  "queries": 3452,
+  "average recall": 0.9617612977983777,
+  "failures": 0.022305909617612977,
+  "complete misses": 0.008111239860950173
+ },
+ "with guard.py": {
+  "average recall": 0.9802723059096176,
+  "failures": 0.005504055619930475,
+  "complete misses": 0.00028968713789107763
+ },
+ "repeated": 0.09791425260718424,
+ "yield": 0.16272189349112426
+}

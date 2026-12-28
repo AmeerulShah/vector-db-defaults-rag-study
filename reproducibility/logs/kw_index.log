@@ -1,0 +1,10 @@
+Using the latest cached version of the dataset since BeIR/nq couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'corpus' at $HOME (last modified on Thu Dec 10 10:52:27 2026).
+0 0 s
+400000 7 s
+800000 17 s
+1200000 27 s
+1600000 37 s
+2000000 47 s
+2400000 68 s
+FTS_DONE 110 s 630 MB

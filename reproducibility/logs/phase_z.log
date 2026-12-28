@@ -1,0 +1,53 @@
+== 2026-12-27 09:11:03 phase_t_top3000all.py minilm nq
+agreement of the first ten with the exact search 9.995075318655852 4
+TOP3000ALL_DONE minilm nq 18 s
+== 2026-12-27 09:11:20 phase_t_closest.py minilm nq
+{"closest lost, observed %": 5.870992661259174, "predicted %": 5.088837388953263, "agreement %": 99.19853225183468, "by build, observed %": [5.533024333719583, 5.590961761297798, 6.488991888760139]} {"recall": 0.9308709926612592, "closest lost %": 5.870992661259174, "complete miss %": 2.8389339513325607, "lost again in another build %": 39.49501363155468}
+CLOSEST_DONE minilm nq
+== 2026-12-27 09:11:27 engines bge-small pgvector qdrant v5 10
+== 2026-12-27 09:53:46 engines marco chroma v1 10
+== 2026-12-27 10:50:09 engines bge-small pgvector qdrant v6 10
+== 2026-12-27 11:59:42 engines bge-small pgvector qdrant v6 10
+== 2026-12-27 12:44:04 engines done bge-small pgvector qdrant v6 10
+== 2026-12-27 12:44:04 PART1_DONE
+== 2026-12-27 12:44:04 equal cost pgvector b16 14
+== 2026-12-27 13:08:41 equal cost done pgvector b16 14
+== 2026-12-27 13:08:41 equal cost pgvector d32 14
+== 2026-12-27 14:00:17 equal cost done pgvector d32 14
+== 2026-12-27 14:00:17 DENSE_DONE
+== 2026-12-27 14:00:17 engines marco pgvector qdrant v5 10
+== 2026-12-27 15:33:32 engines done marco pgvector qdrant v5 10
+== 2026-12-27 15:33:32 PART2_DONE
+== 2026-12-27 15:33:32 engines bge-small chroma v5 10
+== 2026-12-27 16:54:16 engines done bge-small chroma v5 10
+== 2026-12-27 16:54:16 engines bge-small milvus weaviate v5 14
+== 2026-12-27 17:51:19 engines done bge-small milvus weaviate v5 14
+== 2026-12-27 17:51:19 engines marco milvus weaviate v5 14
+== 2026-12-27 18:34:05 engines done marco milvus weaviate v5 14
+== 2026-12-27 18:34:05 PHASEZ_DONE
+== 2026-12-27 19:06:49 equal cost, second embedding model: minilm pgvector qdrant v5 10
+== 2026-12-27 20:10:11 done minilm pgvector qdrant v5 10
+== 2026-12-27 20:10:11 equal cost, second embedding model: minilm milvus weaviate v5 14
+== 2026-12-27 21:26:02 done minilm milvus weaviate v5 14
+== 2026-12-27 21:26:02 equal cost, second embedding model: minilm chroma v5 10
+== 2026-12-27 22:55:56 done minilm chroma v5 10
+== 2026-12-27 22:55:56 PHASEZ5_DONE
+== 2026-12-27 22:56:05 rates bge-small pgvector qdrant 10
+== 2026-12-28 01:08:07 rates bge-small pgvector qdrant 10
+== 2026-12-28 01:24:15 rates bge-small pgvector 14
+== 2026-12-28 01:41:49 done rates bge-small pgvector 14
+== 2026-12-28 01:41:49 rates marco pgvector 14
+== 2026-12-28 01:53:19 done rates marco pgvector 14
+== 2026-12-28 01:53:19 rates bge-small milvus weaviate 14
+== 2026-12-28 03:01:46 done rates bge-small milvus weaviate 14
+== 2026-12-28 03:33:38 rates marco milvus weaviate 14
+== 2026-12-28 04:30:17 done rates marco milvus weaviate 14
+== 2026-12-28 04:30:17 rates bge-small qdrant chroma 10
+== 2026-12-28 05:38:32 done rates bge-small qdrant chroma 10
+== 2026-12-28 05:38:32 rates marco qdrant chroma 10
+== 2026-12-28 06:28:07 done rates marco qdrant chroma 10
+== 2026-12-28 06:28:07 marco300k
+== 2026-12-28 06:32:06 PHASEZ8_DONE
+== 2026-12-28 06:32:19 rates bge-small weaviate again
+== 2026-12-28 07:17:11 rates bge-small milvus again
+== 2026-12-28 07:52:48 rates marco weaviate, effort 203

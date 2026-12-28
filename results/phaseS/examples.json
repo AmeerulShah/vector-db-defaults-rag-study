@@ -1,0 +1,406 @@
+[
+ {
+  "q": "make it or break it who goes to the olympics",
+  "gold": [
+   "Payson",
+   "Jordan",
+   "Lauren",
+   "Colleen",
+   "Kaylie"
+  ],
+  "fails_in_of_15": 13,
+  "right": "Make It or Break It",
+  "right_sim": 0.778,
+  "right_text": "Payson's mother, Kim (Peri Gilpin) takes over managing The Rock, as the girls are shut out of the National Tea",
+  "got": "Great Britain at the 2018 Winter Olympics",
+  "got_sim": 0.693,
+  "got_text": "* = decided on tie-break (combined time)",
+  "ans_exact": "Payson, Lauren, Kaylie, Jordan, and Colleen",
+  "ans_default": "Great Britain",
+  "same_page_true10": 0.7
+ },
+ {
+  "q": "what degree is a crock pot on low",
+  "gold": null,
+  "fails_in_of_15": 11,
+  "right": "Slow cooker",
+  "right_sim": 0.705,
+  "right_text": "A slow cooker, also known as a crock-pot (after a trademark owned by Sunbeam Products but sometimes used gener",
+  "got": "Academic degree",
+  "got_sim": 0.629,
+  "got_text": "The foundation degree[98] is a qualification at lower than Bachelor's level awarded following a two-year progr",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.7
+ },
+ {
+  "q": "what is the main character's name in layer cake",
+  "gold": [
+   "XXXX",
+   "XXXX,",
+   "Daniel Craig"
+  ],
+  "fails_in_of_15": 9,
+  "right": "Layer Cake (film)",
+  "right_sim": 0.727,
+  "right_text": "Layer Cake (also occasionally stylised as",
+  "got": "Chef (South Park)",
+  "got_sim": 0.648,
+  "got_text": "Jerome \"Chef\" McElroy is a cartoon character on the Comedy Central series South Park who was voiced by Isaac H",
+  "ans_exact": "XXXX",
+  "ans_default": "Not mentioned",
+  "same_page_true10": 0.7
+ },
+ {
+  "q": "ed edd n eddy double d boy or girl",
+  "gold": null,
+  "fails_in_of_15": 9,
+  "right": "List of Ed, Edd n Eddy characters",
+  "right_sim": 0.81,
+  "right_text": "Edd (Samuel Vincent) is the smartest of the Eds and the most polite, mature, and considerate of the three. As ",
+  "got": "Edward",
+  "got_sim": 0.704,
+  "got_text": "Short forms include Ed, Eddy, Eddie, Ted, Teddy and Ned. Edward can be abbreviated as Edw.",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.4
+ },
+ {
+  "q": "what happened to the fourth member of destinys child",
+  "gold": null,
+  "fails_in_of_15": 8,
+  "right": "Destiny's Child",
+  "right_sim": 0.748,
+  "right_text": "Destiny's Child was an American girl group whose final and best-known line-up comprised Beyoncé Knowles, Kelly",
+  "got": "Teen Wolf (season 4)",
+  "got_sim": 0.669,
+  "got_text": "Two months after the end of Season 3 and still healing from tragic losses (Allison, Boyd, Erica and Aiden), Sc",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.9
+ },
+ {
+  "q": "jonny cash one piece at a time car",
+  "gold": [
+   "Cadillac"
+  ],
+  "fails_in_of_15": 7,
+  "right": "One Piece at a Time",
+  "right_sim": 0.763,
+  "right_text": "\"One Piece at a Time\" is a country novelty song written by Wayne Kemp[1] and recorded by Johnny Cash and the T",
+  "got": "Top Gear test track",
+  "got_sim": 0.665,
+  "got_text": "The Liana has also been modified on several occasions. David Soul's Liana featured a red police light and a wh",
+  "ans_exact": "country novelty song",
+  "ans_default": "Not mentioned",
+  "same_page_true10": 0.3
+ },
+ {
+  "q": "who hosted they think it's all over",
+  "gold": [
+   "Nick Hancock",
+   "Des Lynam",
+   "comedian Nick Hancock",
+   "Lee Mack"
+  ],
+  "fails_in_of_15": 7,
+  "right": "They Think It's All Over (TV series)",
+  "right_sim": 0.774,
+  "right_text": "The show was originally produced for BBC Radio 5, where it was hosted by Des Lynam. The devisers, Simon Bulliv",
+  "got": "Top of the Pops",
+  "got_sim": 0.652,
+  "got_text": "Although the first edition premiÃ¨red to improved ratings, the All New format, hosted by MTV presenter Tim Kas",
+  "ans_exact": "Lee Mack",
+  "ans_default": "Not mentioned in the passages.",
+  "same_page_true10": 0.6
+ },
+ {
+  "q": "where does the phrase rock chalk jayhawk come from",
+  "gold": null,
+  "fails_in_of_15": 6,
+  "right": "Rock Chalk, Jayhawk",
+  "right_sim": 0.79,
+  "right_text": "\"Rock Chalk, Jayhawk\" (a.k.a. the \"Rock Chalk\" chant) is a chant used at University of Kansas Jayhawks sportin",
+  "got": "Origins of rock and roll",
+  "got_sim": 0.658,
+  "got_text": "The alliterative phrase rocking and rolling was originally used by mariners at least as early as the 17th cent",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.8
+ },
+ {
+  "q": "where is thank you for your service based",
+  "gold": [
+   "Kansas",
+   "Fort Riley, Kansas"
+  ],
+  "fails_in_of_15": 6,
+  "right": "Wikipedia:Thank you",
+  "right_sim": 0.712,
+  "right_text": "Thank you for replying.",
+  "got": "Location-based service",
+  "got_sim": 0.641,
+  "got_text": "For the carrier, location-based services provide added value by enabling services such as:",
+  "ans_exact": "Atlanta, Georgia",
+  "ans_default": "US",
+  "same_page_true10": 0.7
+ },
+ {
+  "q": "where does arsenic and old lace take place",
+  "gold": [
+   "Brooklyn, New York"
+  ],
+  "fails_in_of_15": 6,
+  "right": "Arsenic and Old Lace (play)",
+  "right_sim": 0.765,
+  "right_text": "The play was directed by Bretaigne Windust, and opened on Broadway at the Fulton Theatre on January 10, 1941. ",
+  "got": "Miss Peregrine's Home for Peculiar Children",
+  "got_sim": 0.66,
+  "got_text": "As a child, Jacob Magallan Portman has been fascinated with his grandfather Abraham's stories about surviving ",
+  "ans_exact": "Broadway",
+  "ans_default": "Not mentioned",
+  "same_page_true10": 0.6
+ },
+ {
+  "q": "is the son of the beast still at kings island",
+  "gold": null,
+  "fails_in_of_15": 6,
+  "right": "Son of Beast",
+  "right_sim": 0.748,
+  "right_text": "On July 27, 2012, following a thorough evaluation of the roller coaster, Kings Island announced that Son of Be",
+  "got": "The Horse and His Boy",
+  "got_sim": 0.669,
+  "got_text": "Rabadash rebuffs King Lune's offer of a conditional release. Aslan the Lion, the King of Beasts, son of the Em",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.7
+ },
+ {
+  "q": "when are two events said to be independent",
+  "gold": null,
+  "fails_in_of_15": 6,
+  "right": "Independence (probability theory)",
+  "right_sim": 0.803,
+  "right_text": "Note that an event is independent of itself if and only if",
+  "got": "Article Two of the United States Constitution",
+  "got_sim": 0.7,
+  "got_text": "To allow the government to act quickly in case of a major domestic or international crisis arising when Congre",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.9
+ },
+ {
+  "q": "georgia out of angus thongs and perfect snogging",
+  "gold": [
+   "Georgia Groome as Georgia Nicolson",
+   "Georgia Groome"
+  ],
+  "fails_in_of_15": 5,
+  "right": "Angus, Thongs and Perfect Snogging",
+  "right_sim": 0.751,
+  "right_text": "Angus, Thongs and Perfect Snogging is a 2008 British coming of age-comedy film co-written and directed by Guri",
+  "got": "Panty & Stocking with Garterbelt",
+  "got_sim": 0.669,
+  "got_text": "Kneesocks (ニーソックス, Nīsokkusu)",
+  "ans_exact": "moves to New Zealand",
+  "ans_default": "No",
+  "same_page_true10": 1.0
+ },
+ {
+  "q": "who ordered the forbidden city to be built",
+  "gold": [
+   "Zhu Di"
+  ],
+  "fails_in_of_15": 5,
+  "right": "History of the Forbidden City",
+  "right_sim": 0.77,
+  "right_text": "The site of the Forbidden City was situated on the Imperial city during the Mongol Yuan Dynasty. After the col",
+  "got": "History of urban planning",
+  "got_sim": 0.685,
+  "got_text": "In contrast, after the 1755 Lisbon earthquake, King Joseph I of Portugal and his ministers immediately launche",
+  "ans_exact": "Yongle Emperor",
+  "ans_default": "Not applicable",
+  "same_page_true10": 0.5
+ },
+ {
+  "q": "where did they film the book of eli",
+  "gold": [
+   "New Mexico",
+   "in New Mexico"
+  ],
+  "fails_in_of_15": 5,
+  "right": "The Book of Eli",
+  "right_sim": 0.812,
+  "right_text": "The Book of Eli is a 2010 American post-apocalyptic neo-Western action film directed by the Hughes brothers, w",
+  "got": "Jesus of Nazareth (miniseries)",
+  "got_sim": 0.696,
+  "got_text": "Principal photography was carried out in Morocco and Tunisia from September 1975 to May 1976. The synagogue sc",
+  "ans_exact": "New Mexico",
+  "ans_default": "Not mentioned",
+  "same_page_true10": 0.8
+ },
+ {
+  "q": "who came up with popcorn at the movies",
+  "gold": [
+   "Glen W. Dickson"
+  ],
+  "fails_in_of_15": 5,
+  "right": "Popcorn",
+  "right_sim": 0.737,
+  "right_text": "Popcorn can be cooked with butter or oil. Although small quantities can be popped in a stove-top kettle or pot",
+  "got": "The Great Movie Ride",
+  "got_sim": 0.664,
+  "got_text": "The film set within the soundstage featured a large neon theatre marquee and a cyclorama of the 1930s-era Holl",
+  "ans_exact": "Glen W. Dickson",
+  "ans_default": "Not mentioned",
+  "same_page_true10": 0.6
+ },
+ {
+  "q": "why wasnt agent matthews in miss congeniality 2",
+  "gold": [
+   "relocated to Miami",
+   "gets relocated to Miami"
+  ],
+  "fails_in_of_15": 5,
+  "right": "Miss Congeniality 2: Armed and Fabulous",
+  "right_sim": 0.705,
+  "right_text": "To capitalize on her publicity, the FBI decide to make Gracie the new \"face\" of the FBI. Hurt after being dump",
+  "got": "Agents of S.H.I.E.L.D. (season 2)",
+  "got_sim": 0.609,
+  "got_text": "McCreary introduced a new Hydra theme for the season, explaining that \"Last season got pretty musically compli",
+  "ans_exact": "relocated to Miami",
+  "ans_default": "not enough information",
+  "same_page_true10": 0.6
+ },
+ {
+  "q": "what year did return of the mack come out",
+  "gold": [
+   "18 March 1996",
+   "March 1996",
+   "1996"
+  ],
+  "fails_in_of_15": 5,
+  "right": "Return of the Mack",
+  "right_sim": 0.784,
+  "right_text": "CD single â€“ US",
+  "got": "Neither One of Us (Wants to Be the First to Say Goodbye)",
+  "got_sim": 0.637,
+  "got_text": "The group then headed back from Los Angeles to Detroit but while in their car, Bubba Knight recounted that the",
+  "ans_exact": "1996",
+  "ans_default": "1972",
+  "same_page_true10": 0.9
+ },
+ {
+  "q": "when does kubo and the two strings release",
+  "gold": [
+   "August 19, 2016",
+   "August 19, 2016"
+  ],
+  "fails_in_of_15": 5,
+  "right": "Kubo and the Two Strings",
+  "right_sim": 0.86,
+  "right_text": "Kubo and the Two Strings was released on DVD, Blu-ray, and digital media on November 22, 2016.[23]",
+  "got": "Bleach (2018 film)",
+  "got_sim": 0.672,
+  "got_text": "On February 5, 2018, it was revealed that the movie would premiere on July 20, 2018 in Japan.[5] A teaser trai",
+  "ans_exact": "August 19, 2016",
+  "ans_default": "Not mentioned",
+  "same_page_true10": 0.9
+ },
+ {
+  "q": "when was kudzu introduced to the united states",
+  "gold": [
+   "1876",
+   "in 1876"
+  ],
+  "fails_in_of_15": 4,
+  "right": "Kudzu in the United States",
+  "right_sim": 0.825,
+  "right_text": "The kudzu plant was introduced to the United States from Japan in 1876 at the Centennial Exposition in Philade",
+  "got": "Bushido",
+  "got_sim": 0.677,
+  "got_text": "The word bushidō was first used in Japan during the 17th century in Kōyō Gunkan,[3][4][5] but did not come int",
+  "ans_exact": "1876",
+  "ans_default": "not mentioned",
+  "same_page_true10": 1.0
+ },
+ {
+  "q": "when was the problem of cfc's discovered",
+  "gold": [
+   "late 1970s",
+   "1974",
+   "1973",
+   "1970s"
+  ],
+  "fails_in_of_15": 4,
+  "right": "Chlorofluorocarbon",
+  "right_sim": 0.783,
+  "right_text": "Since the late 1970s, the use of CFCs has been heavily regulated because of their destructive effects on the o",
+  "got": "Farm Credit System",
+  "got_sim": 0.669,
+  "got_text": "FCBs were created on July 6, 1988, in 11 of the 12 then-existing FCS Districts when the FLB and FICB in each d",
+  "ans_exact": "1974",
+  "ans_default": "1988",
+  "same_page_true10": 0.5
+ },
+ {
+  "q": "when is the running of the bulls held in spain",
+  "gold": [
+   "6–14 July"
+  ],
+  "fails_in_of_15": 4,
+  "right": "Running of the Bulls",
+  "right_sim": 0.8,
+  "right_text": "The Pamplona[2] encierro is the most popular in Spain and has been broadcast live by RTVE, the public Spanish ",
+  "got": "Spain at the 2016 Summer Olympics",
+  "got_sim": 0.728,
+  "got_text": "Track & road events",
+  "ans_exact": "from 6–14 July",
+  "ans_default": "Not mentioned",
+  "same_page_true10": 0.8
+ },
+ {
+  "q": "what percentage of the world population is vegan",
+  "gold": null,
+  "fails_in_of_15": 3,
+  "right": "Vegetarianism by country",
+  "right_sim": 0.841,
+  "right_text": "According to a 2014/12 survey 4.7% of the Japanese population are vegetarian or vegan (2.7% vegan). NOTE: The ",
+  "got": "Hinduism by country",
+  "got_sim": 0.736,
+  "got_text": "Hinduism has over 1.1 billion adherents worldwide (15â€“16% of world's population) with the majority living in",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.9
+ },
+ {
+  "q": "panic at the disco la devotee video cast",
+  "gold": [
+   "Noah Schnapp"
+  ],
+  "fails_in_of_15": 3,
+  "right": "LA Devotee",
+  "right_sim": 0.781,
+  "right_text": "\"LA Devotee\" is a song by American rock band Panic! at the Disco. It was released as the first promotional sin",
+  "got": "The Rocky Horror Show",
+  "got_sim": 0.638,
+  "got_text": "The cast featured Alfonso Nadal as Frank-N-Furter (renamed, possibly for copyright reasons, Frank-Burgesa in t",
+  "ans_exact": "Noah Schnapp",
+  "ans_default": "N/A",
+  "same_page_true10": 0.4
+ },
+ {
+  "q": "when do you hear the lub and dub sounds of the heart",
+  "gold": null,
+  "fails_in_of_15": 3,
+  "right": "Heart sounds",
+  "right_sim": 0.825,
+  "right_text": "In healthy adults, there are two normal heart sounds, often described as a lub and a dub (or dup), that occur ",
+  "got": "Angels We Have Heard on High",
+  "got_sim": 0.651,
+  "got_text": "Gloria in excelsis Deo (Bis)",
+  "ans_exact": null,
+  "ans_default": null,
+  "same_page_true10": 0.4
+ }
+]

@@ -1,0 +1,186 @@
+{
+ "cases": {
+  "bge-small|nq|qdrant": {
+   "uniform / guard, rate": 0.9543559019814033,
+   "corrected effort": 153.30070293645463,
+   "guard %": 0.6952491309385863,
+   "uniform %": 1.477404403244496,
+   "uniform % at the corrected effort": 1.5279531927458878
+  },
+  "bge-small|nq|weaviate": {
+   "uniform / guard, rate": 0.7196453341750544,
+   "corrected effort": 204.75196111574377,
+   "guard %": 0.6662804171494786,
+   "uniform %": 0.6662804171494786,
+   "uniform % at the corrected effort": 0.8931772981791074
+  },
+  "bge-small|nq|chroma": {
+   "uniform / guard, rate": 1.0596522370115926,
+   "corrected effort": 177.21337670266675,
+   "guard %": 0.8111239860950173,
+   "uniform %": 1.8539976825028968,
+   "uniform % at the corrected effort": 1.7323112818491022
+  },
+  "bge-small|nq|milvus": {
+   "uniform / guard, rate": 0.9845932747021136,
+   "corrected effort": 77.69377231746202,
+   "guard %": 1.2746234067207416,
+   "uniform %": 0.8980301274623407,
+   "uniform % at the corrected effort": 0.956089612960601
+  },
+  "bge-small|nq|pgvector": {
+   "uniform / guard, rate": 0.9742985255597644,
+   "corrected effort": 111.01587390677334,
+   "guard %": 1.8829663962920047,
+   "uniform %": 3.5052143684820396,
+   "uniform % at the corrected effort": 3.6367631216600067
+  },
+  "marco|marco|qdrant": {
+   "uniform / guard, rate": 1.0127671413778023,
+   "corrected effort": 165.71673717953752,
+   "guard %": 1.7000000000000002,
+   "uniform %": 2.7,
+   "uniform % at the corrected effort": 2.678337283574036
+  },
+  "marco|marco|weaviate": {
+   "uniform / guard, rate": 0.7539553451195,
+   "corrected effort": 169.34743851458882,
+   "guard %": 1.9333333333333333,
+   "uniform %": 2.0666666666666664,
+   "uniform % at the corrected effort": 3.118124941617735
+  },
+  "marco|marco|chroma": {
+   "uniform / guard, rate": 1.0939569154917275,
+   "corrected effort": 186.74143217387535,
+   "guard %": 3.2,
+   "uniform %": 4.766666666666667,
+   "uniform % at the corrected effort": 4.409556324618456
+  },
+  "marco|marco|milvus": {
+   "uniform / guard, rate": 0.9732041971346815,
+   "corrected effort": 75.87178593771748,
+   "guard %": 1.2,
+   "uniform %": 0.5,
+   "uniform % at the corrected effort": 0.5414871484049774
+  },
+  "marco|marco|pgvector": {
+   "uniform / guard, rate": 0.9997187626815404,
+   "corrected effort": 114.95633662365748,
+   "guard %": 6.266666666666667,
+   "uniform %": 6.433333333333334,
+   "uniform % at the corrected effort": 6.434768002476808
+  },
+  "bge-small|triviaqa|qdrant": {
+   "uniform / guard, rate": 0.9931567699738134,
+   "corrected effort": 161.38710552601074,
+   "guard %": 2.8666666666666667,
+   "uniform %": 3.0666666666666664,
+   "uniform % at the corrected effort": 3.1059509391704445
+  },
+  "bge-small|triviaqa|weaviate": {
+   "uniform / guard, rate": 0.6903042288303951,
+   "corrected effort": 182.51154754793032,
+   "guard %": 3.166666666666667,
+   "uniform %": 2.033333333333333,
+   "uniform % at the corrected effort": 3.2789413239291356
+  },
+  "bge-small|triviaqa|chroma": {
+   "uniform / guard, rate": 1.04455579635085,
+   "corrected effort": 169.27852021699638,
+   "guard %": 4.766666666666667,
+   "uniform %": 5.4,
+   "uniform % at the corrected effort": 5.1791698703002815
+  },
+  "bge-small|triviaqa|milvus": {
+   "uniform / guard, rate": 0.9061742682939223,
+   "corrected effort": 67.2969023429093,
+   "guard %": 6.866666666666667,
+   "uniform %": 2.466666666666667,
+   "uniform % at the corrected effort": 3.0533930542286347
+  },
+  "bge-small|triviaqa|pgvector": {
+   "uniform / guard, rate": 0.8510403369479675,
+   "corrected effort": 95.07811248242673,
+   "guard %": 10.066666666666666,
+   "uniform %": 7.166666666666667,
+   "uniform % at the corrected effort": 8.277356221304082
+  },
+  "bge-small|popqa|qdrant": {
+   "uniform / guard, rate": 0.9940291183216223,
+   "corrected effort": 161.6886774401459,
+   "guard %": 12.966666666666669,
+   "uniform %": 11.066666666666666,
+   "uniform % at the corrected effort": 11.149630892038877
+  },
+  "bge-small|popqa|weaviate": {
+   "uniform / guard, rate": 0.6656561959601668,
+   "corrected effort": 151.68169112244715,
+   "guard %": 13.266666666666666,
+   "uniform %": 7.966666666666667,
+   "uniform % at the corrected effort": 12.602884682391114
+  },
+  "bge-small|popqa|chroma": {
+   "uniform / guard, rate": 1.0334202157139425,
+   "corrected effort": 165.95327682360372,
+   "guard %": 19.633333333333333,
+   "uniform %": 18.23333333333333,
+   "uniform % at the corrected effort": 17.78448685890847
+  },
+  "bge-small|popqa|milvus": {
+   "uniform / guard, rate": 0.9379629125133048,
+   "corrected effort": 71.35388959827415,
+   "guard %": 21.5,
+   "uniform %": 8.266666666666666,
+   "uniform % at the corrected effort": 9.274224777660166
+  },
+  "bge-small|popqa|pgvector": {
+   "uniform / guard, rate": 0.9492742578931724,
+   "corrected effort": 107.89375209952844,
+   "guard %": 30.3,
+   "uniform %": 21.566666666666666,
+   "uniform % at the corrected effort": 22.251250792674426
+  }
+ },
+ "Weaviate, effort 203": {
+  "bge-small|nq|weaviate": {
+   "guard %": 0.6662804171494786,
+   "effort 203 %": 0.8980301274623407,
+   "only guard, only effort 203, p": [
+    10,
+    18,
+    0.1849333420395851
+   ],
+   "effort 203 / guard, rate": null
+  },
+  "marco|marco|weaviate": {
+   "guard %": 1.9333333333333333,
+   "effort 203 %": 2.7,
+   "only guard, only effort 203, p": [
+    10,
+    33,
+    0.0006061066312668117
+   ],
+   "effort 203 / guard, rate": null
+  },
+  "bge-small|triviaqa|weaviate": {
+   "guard %": 3.166666666666667,
+   "effort 203 %": 2.933333333333333,
+   "only guard, only effort 203, p": [
+    33,
+    26,
+    0.4349928051221534
+   ],
+   "effort 203 / guard, rate": null
+  },
+  "bge-small|popqa|weaviate": {
+   "guard %": 13.266666666666666,
+   "effort 203 %": 10.133333333333333,
+   "only guard, only effort 203, p": [
+    132,
+    38,
+    2.3096593466257956e-13
+   ],
+   "effort 203 / guard, rate": null
+  }
+ }
+}

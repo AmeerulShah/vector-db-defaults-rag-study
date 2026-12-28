@@ -1,0 +1,125 @@
+{
+ "questions": 2255,
+ "exact: correct answers %, mean of the models": 55.6430155210643,
+ "exact: correct answers % by model": {
+  "qwen25-3b": 52.50554323725055,
+  "qwen25-7b": 57.11751662971175,
+  "llama32-3b": 57.16186252771619,
+  "phi4-mini": 55.787139689578716
+ },
+ "qdrant": {
+  "turn wrong, % of all questions": 0.9866962305986696,
+  "turn right, % of all questions": 0.2697708795269771,
+  "net loss, points": 0.7169253510716925,
+  "turn wrong, part in blind spots %": [
+   75.65543071161049,
+   65.14395600093948,
+   84.50704225352112
+  ],
+  "net loss, part in blind spots %": [
+   95.36082474226804,
+   79.48648648648648,
+   120.21377592243468
+  ],
+  "outside blind spots: turn wrong, turn right, % of all questions": [
+   0.24020694752402066,
+   0.20694752402069477
+  ],
+  "inside: turn wrong, turn right": [
+   0.7464892830746489,
+   0.06282335550628233
+  ]
+ },
+ "weaviate": {
+  "turn wrong, % of all questions": 1.0384331116038432,
+  "turn right, % of all questions": 0.24020694752402066,
+  "net loss, points": 0.7982261640798226,
+  "turn wrong, part in blind spots %": [
+   68.32740213523131,
+   53.731227403355895,
+   80.30332856120256
+  ],
+  "net loss, part in blind spots %": [
+   87.03703703703704,
+   68.80724143338823,
+   110.65601092896175
+  ],
+  "outside blind spots: turn wrong, turn right, % of all questions": [
+   0.32889874353288984,
+   0.22542498152254248
+  ],
+  "inside: turn wrong, turn right": [
+   0.7095343680709535,
+   0.014781966001478198
+  ]
+ },
+ "chroma": {
+  "turn wrong, % of all questions": 1.6777531411677753,
+  "turn right, % of all questions": 0.22542498152254248,
+  "net loss, points": 1.4523281596452329,
+  "turn wrong, part in blind spots %": [
+   86.34361233480176,
+   78.45763760049473,
+   92.7401397717557
+  ],
+  "net loss, part in blind spots %": [
+   98.72773536895674,
+   89.12453099874934,
+   109.40203562340966
+  ],
+  "outside blind spots: turn wrong, turn right, % of all questions": [
+   0.22912047302291202,
+   0.2106430155210643
+  ],
+  "inside: turn wrong, turn right": [
+   1.4486326681448631,
+   0.014781966001478198
+  ]
+ },
+ "milvus": {
+  "turn wrong, % of all questions": 2.9785661492978566,
+  "turn right, % of all questions": 0.6319290465631929,
+  "net loss, points": 2.3466371027346637,
+  "turn wrong, part in blind spots %": [
+   70.09925558312655,
+   62.624948770491805,
+   76.8856593382578
+  ],
+  "net loss, part in blind spots %": [
+   84.40944881889764,
+   74.05849836113951,
+   95.48501020248
+  ],
+  "outside blind spots: turn wrong, turn right, % of all questions": [
+   0.8906134515890614,
+   0.524759793052476
+  ],
+  "inside: turn wrong, turn right": [
+   2.087952697708795,
+   0.10716925351071692
+  ]
+ },
+ "pgvector": {
+  "turn wrong, % of all questions": 4.597191426459719,
+  "turn right, % of all questions": 0.5543237250554324,
+  "net loss, points": 4.042867701404287,
+  "turn wrong, part in blind spots %": [
+   89.87138263665595,
+   85.19793459552496,
+   93.9096972685908
+  ],
+  "net loss, part in blind spots %": [
+   98.35466179159049,
+   92.24374789654905,
+   104.9571879806075
+  ],
+  "outside blind spots: turn wrong, turn right, % of all questions": [
+   0.4656319290465632,
+   0.3991130820399113
+  ],
+  "inside: turn wrong, turn right": [
+   4.131559497413155,
+   0.15521064301552107
+  ]
+ }
+}

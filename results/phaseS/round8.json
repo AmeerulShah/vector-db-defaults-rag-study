@@ -1,0 +1,170 @@
+{
+ "more effort, worse best passage: pairs of searches, cases, result files": [
+  780741,
+  0,
+  56
+ ],
+ "answerable": {
+  "triviaqa": {
+   "questions": 2058,
+   "qdrant": {
+    "default": 3.498542274052478,
+    "guard": 2.380952380952381,
+    "uniform": 2.2351797862001943,
+    "512": 0.6316812439261419,
+    "repeated %": 4.810495626822157
+   },
+   "weaviate": {
+    "default": 3.158406219630709,
+    "guard": 1.9436345966958213,
+    "uniform": 1.3119533527696794,
+    "512": 0.7288629737609329,
+    "repeated %": 4.8590864917395535
+   },
+   "chroma": {
+    "default": 4.907677356656948,
+    "guard": 3.3527696793002915,
+    "uniform": 3.3041788143828956,
+    "512": 1.1661807580174928,
+    "repeated %": 5.247813411078718
+   },
+   "milvus": {
+    "default": 8.406219630709428,
+    "guard": 5.782312925170068,
+    "uniform": 1.6034985422740524,
+    "512": 0.1457725947521866,
+    "repeated %": 5.247813411078718
+   },
+   "pgvector": {
+    "default": 11.710398445092322,
+    "guard": 8.35762876579203,
+    "uniform": 5.1020408163265305,
+    "512": 1.5063168124392614,
+    "repeated %": 5.733722060252672
+   }
+  },
+  "popqa": {
+   "questions": 999,
+   "qdrant": {
+    "default": 12.112112112112113,
+    "guard": 9.60960960960961,
+    "uniform": 8.208208208208207,
+    "512": 3.003003003003003,
+    "repeated %": 9.60960960960961
+   },
+   "weaviate": {
+    "default": 12.612612612612612,
+    "guard": 9.80980980980981,
+    "uniform": 6.206206206206207,
+    "512": 3.903903903903904,
+    "repeated %": 9.40940940940941
+   },
+   "chroma": {
+    "default": 17.217217217217218,
+    "guard": 14.014014014014014,
+    "uniform": 12.812812812812812,
+    "512": 6.406406406406406,
+    "repeated %": 8.708708708708707
+   },
+   "milvus": {
+    "default": 19.81981981981982,
+    "guard": 15.815815815815814,
+    "uniform": 5.005005005005005,
+    "512": 0.8008008008008007,
+    "repeated %": 8.508508508508509
+   },
+   "pgvector": {
+    "default": 28.02802802802803,
+    "guard": 22.822822822822822,
+    "uniform": 16.016016016016017,
+    "512": 7.107107107107106,
+    "repeated %": 9.40940940940941
+   }
+  }
+ },
+ "other shares, pgvector": {
+  "nq": {
+   "10": {
+    "repeated %": 10.341830822711472,
+    "guard": 1.8539976825028968,
+    "uniform, cost of a repeat: measured": 4.410088294442017,
+    "effort, cost of a repeat: measured": 95.12320612424207,
+    "uniform, cost of a repeat: one search with effort 512": 5.440259796795653,
+    "effort, cost of a repeat: one search with effort 512": 76.4256926587785
+   },
+   "20": {
+    "repeated %": 20.915411355735806,
+    "guard": 0.8400926998841253,
+    "uniform, cost of a repeat: measured": 2.3490095223613965,
+    "effort, cost of a repeat: measured": 171.76589958223133,
+    "uniform, cost of a repeat: one search with effort 512": 2.8479117777639145,
+    "effort, cost of a repeat: one search with effort 512": 137.6987785963241
+   },
+   "40": {
+    "repeated %": 39.65816917728853,
+    "guard": 0.6083429895712631,
+    "uniform, cost of a repeat: measured": 1.2216805776347166,
+    "effort, cost of a repeat: measured": 306.7500031904947,
+    "uniform, cost of a repeat: one search with effort 512": 1.5253158390841326,
+    "effort, cost of a repeat: one search with effort 512": 247.42606058706085
+   }
+  },
+  "triviaqa": {
+   "10": {
+    "repeated %": 9.4,
+    "guard": 10.033333333333333,
+    "uniform, cost of a repeat: measured": 8.971538564077441,
+    "effort, cost of a repeat: measured": 87.9070129036272,
+    "uniform, cost of a repeat: one search with effort 512": 10.368208448673386,
+    "effort, cost of a repeat: one search with effort 512": 72.04973177598649
+   },
+   "20": {
+    "repeated %": 20.0,
+    "guard": 6.433333333333334,
+    "uniform, cost of a repeat: measured": 5.570635753003972,
+    "effort, cost of a repeat: measured": 165.31195105278425,
+    "uniform, cost of a repeat: one search with effort 512": 6.200905576852416,
+    "effort, cost of a repeat: one search with effort 512": 133.81332236732013
+   },
+   "40": {
+    "repeated %": 40.400000000000006,
+    "guard": 3.3666666666666663,
+    "uniform, cost of a repeat: measured": 3.7497625008367392,
+    "effort, cost of a repeat: measured": 311.25381862787174,
+    "uniform, cost of a repeat: one search with effort 512": 4.299077211256765,
+    "effort, cost of a repeat: one search with effort 512": 253.2322745730886
+   }
+  },
+  "popqa": {
+   "10": {
+    "repeated %": 10.5,
+    "guard": 31.633333333333336,
+    "uniform, cost of a repeat: measured": 24.818215112870178,
+    "effort, cost of a repeat: measured": 96.39189802287297,
+    "uniform, cost of a repeat: one search with effort 512": 28.123101146784897,
+    "effort, cost of a repeat: one search with effort 512": 77.18622021799281
+   },
+   "20": {
+    "repeated %": 21.099999999999998,
+    "guard": 26.23333333333333,
+    "uniform, cost of a repeat: measured": 17.900264031877626,
+    "effort, cost of a repeat: measured": 173.09752483657658,
+    "uniform, cost of a repeat: one search with effort 512": 19.89506802435795,
+    "effort, cost of a repeat: one search with effort 512": 138.49582783555607
+   },
+   "40": {
+    "repeated %": 40.86666666666667,
+    "guard": 17.5,
+    "uniform, cost of a repeat: measured": 12.884763137559002,
+    "effort, cost of a repeat: measured": 314.1208753195855,
+    "uniform, cost of a repeat: one search with effort 512": 14.387057161011466,
+    "effort, cost of a repeat: one search with effort 512": 256.44779069246715
+   }
+  }
+ },
+ "pgvector, random order: blind %": 8.05330243337196,
+ "pgvector, one client, median ms: exact, effort 512": [
+  1840.787499997532,
+  16.873596662965912
+ ]
+}

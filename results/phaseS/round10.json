@@ -1,0 +1,1469 @@
+{
+ "return after a rebuild": {
+  "bge-small|nq": {
+   "qdrant": {
+    "builds": 6,
+    "blind %": 1.8153727307840866,
+    "return %": 45.345387336049484,
+    "95%": [
+     38.997455213061585,
+     51.24936284808898
+    ],
+    "others %": 1.0128640701114666,
+    "blind spots per build": 62.666666666666664,
+    "names": [
+     "v1",
+     "v2",
+     "v3",
+     "v5",
+     "v6",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "weaviate": {
+    "builds": 4,
+    "blind %": 2.0278099652375436,
+    "return %": 69.98506639105912,
+    "95%": [
+     63.702751840120456,
+     75.88255906102299
+    ],
+    "others %": 0.6208966532809632,
+    "blind spots per build": 70.0,
+    "names": [
+     "v1",
+     "v3",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "chroma": {
+    "builds": 4,
+    "blind %": 3.1068945538818076,
+    "return %": 62.51421535203582,
+    "95%": [
+     57.15219085444235,
+     67.54545874538167
+    ],
+    "others %": 1.203404170156116,
+    "blind spots per build": 107.25,
+    "names": [
+     "v1",
+     "v3",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "milvus": {
+    "builds": 4,
+    "blind %": 5.714078794901507,
+    "return %": 40.712048841687015,
+    "95%": [
+     36.69641328641964,
+     44.608939719155906
+    ],
+    "others %": 3.5915623931428686,
+    "blind spots per build": 197.25,
+    "names": [
+     "v1",
+     "v3",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "pgvector": {
+    "builds": 6,
+    "blind %": 8.328505214368482,
+    "return %": 68.10115098631638,
+    "95%": [
+     65.20665320006128,
+     70.86765445595866
+    ],
+    "others %": 2.9015153721896283,
+    "blind spots per build": 287.5,
+    "names": [
+     "v1",
+     "v2",
+     "v3",
+     "v5",
+     "v6",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "white-box": {
+    "builds": 3,
+    "blind %": 10.621861722672847,
+    "return %": 53.55130332372814,
+    "95%": [
+     50.00171707832519,
+     56.81600918127919
+    ],
+    "others %": 5.520412884995999,
+    "blind spots per build": 366.6666666666667
+   }
+  },
+  "bge-small|triviaqa": {
+   "qdrant": {
+    "builds": 5,
+    "blind %": 4.793333333333334,
+    "return %": 51.31955207862375,
+    "95%": [
+     46.698150605018085,
+     55.79018391567989
+    ],
+    "others %": 2.4505511302101595,
+    "blind spots per build": 143.8,
+    "names": [
+     "v1",
+     "v2",
+     "v5",
+     "v6",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "weaviate": {
+    "builds": 3,
+    "blind %": 5.155555555555556,
+    "return %": 77.16823038952292,
+    "95%": [
+     72.75486234041054,
+     81.24289390710523
+    ],
+    "others %": 1.241585289107662,
+    "blind spots per build": 154.66666666666666,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "chroma": {
+    "builds": 3,
+    "blind %": 7.411111111111111,
+    "return %": 71.21594688859263,
+    "95%": [
+     67.19691064104283,
+     74.94370992429367
+    ],
+    "others %": 2.3040987113540816,
+    "blind spots per build": 222.33333333333334,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "milvus": {
+    "builds": 3,
+    "blind %": 11.255555555555556,
+    "return %": 47.58432861796136,
+    "95%": [
+     43.94490829626469,
+     51.03146967617115
+    ],
+    "others %": 6.648295697272452,
+    "blind spots per build": 337.6666666666667,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "pgvector": {
+    "builds": 5,
+    "blind %": 15.120000000000001,
+    "return %": 74.96961092903355,
+    "95%": [
+     72.77863407619782,
+     77.09395581917899
+    ],
+    "others %": 4.464083647089749,
+    "blind spots per build": 453.6,
+    "names": [
+     "v1",
+     "v2",
+     "v5",
+     "v6",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "white-box": {
+    "builds": 3,
+    "blind %": 17.866666666666667,
+    "return %": 58.34791567581241,
+    "95%": [
+     55.573913055428406,
+     61.097661526490974
+    ],
+    "others %": 9.062847530456953,
+    "blind spots per build": 536.0
+   }
+  },
+  "bge-small|popqa": {
+   "qdrant": {
+    "builds": 5,
+    "blind %": 15.013333333333334,
+    "return %": 60.12085151697061,
+    "95%": [
+     57.6524255082892,
+     62.62811894347301
+    ],
+    "others %": 7.047487570143455,
+    "blind spots per build": 450.4,
+    "names": [
+     "v1",
+     "v2",
+     "v5",
+     "v6",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "weaviate": {
+    "builds": 3,
+    "blind %": 16.022222222222222,
+    "return %": 81.83804041832089,
+    "95%": [
+     79.70200018790648,
+     83.84834918046671
+    ],
+    "others %": 3.466554559203012,
+    "blind spots per build": 480.6666666666667,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "chroma": {
+    "builds": 3,
+    "blind %": 23.42222222222222,
+    "return %": 76.18553101009242,
+    "95%": [
+     74.20686145125795,
+     78.15162842957292
+    ],
+    "others %": 7.283762362557384,
+    "blind spots per build": 702.6666666666666,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "milvus": {
+    "builds": 3,
+    "blind %": 25.61111111111111,
+    "return %": 54.87327217610132,
+    "95%": [
+     52.5609944014546,
+     57.07775359117684
+    ],
+    "others %": 15.531599136670819,
+    "blind spots per build": 768.3333333333334,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "pgvector": {
+    "builds": 5,
+    "blind %": 36.75333333333333,
+    "return %": 79.51794429138556,
+    "95%": [
+     78.24204404780495,
+     80.67389578546901
+    ],
+    "others %": 11.903571457800835,
+    "blind spots per build": 1102.6,
+    "names": [
+     "v1",
+     "v2",
+     "v5",
+     "v6",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "white-box": {
+    "builds": 3,
+    "blind %": 41.27777777777778,
+    "return %": 72.17689589785728,
+    "95%": [
+     70.54830162775424,
+     73.71303450232742
+    ],
+    "others %": 19.56217702353544,
+    "blind spots per build": 1238.3333333333333
+   }
+  },
+  "marco|marco": {
+   "qdrant": {
+    "builds": 3,
+    "blind %": 3.344444444444444,
+    "return %": 52.614609674524836,
+    "95%": [
+     46.257080703428535,
+     58.70899748176907
+    ],
+    "others %": 1.6536147391659965,
+    "blind spots per build": 100.33333333333333,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "weaviate": {
+    "builds": 3,
+    "blind %": 4.144444444444444,
+    "return %": 84.51324450375685,
+    "95%": [
+     80.4399573278214,
+     88.21928406301808
+    ],
+    "others %": 0.6720985325075843,
+    "blind spots per build": 124.33333333333333,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "chroma": {
+    "builds": 2,
+    "blind %": 6.216666666666667,
+    "return %": 80.97969864274212,
+    "95%": [
+     76.62519045200608,
+     85.07999639172158
+    ],
+    "others %": 1.2616956316095855,
+    "blind spots per build": 186.5,
+    "names": [
+     "v1",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "milvus": {
+    "builds": 3,
+    "blind %": 5.4,
+    "return %": 40.23200559049616,
+    "95%": [
+     35.170906411398676,
+     45.40602365134654
+    ],
+    "others %": 3.4870140903386506,
+    "blind spots per build": 162.0,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "pgvector": {
+    "builds": 3,
+    "blind %": 11.933333333333334,
+    "return %": 75.1865731317984,
+    "95%": [
+     72.31343935879903,
+     77.9532787664825
+    ],
+    "others %": 3.367199928589241,
+    "blind spots per build": 358.0,
+    "names": [
+     "v1",
+     "v5",
+     "lists"
+    ],
+    "identical lists": []
+   },
+   "white-box": {
+    "builds": 3,
+    "blind %": 12.966666666666669,
+    "return %": 61.88911735895965,
+    "95%": [
+     58.65866606401896,
+     64.98397977750999
+    ],
+    "others %": 5.680281467196421,
+    "blind spots per build": 389.0
+   }
+  },
+  "minilm|nq": {
+   "qdrant": {
+    "builds": 2,
+    "blind %": 0.869061413673233,
+    "return %": 23.4375,
+    "95%": [
+     8.760660173160174,
+     38.095238095238095
+    ],
+    "others %": 0.672087637317593,
+    "blind spots per build": 30.0,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "milvus": {
+    "builds": 2,
+    "blind %": 1.9698725376593278,
+    "return %": 30.237154150197632,
+    "95%": [
+     19.79161184210526,
+     40.94272689236777
+    ],
+    "others %": 1.4725855130784709,
+    "blind spots per build": 68.0,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "pgvector": {
+    "builds": 2,
+    "blind %": 4.953650057937428,
+    "return %": 45.65306681270537,
+    "95%": [
+     38.95831527734005,
+     51.95151886663576
+    ],
+    "others %": 2.8342760235639117,
+    "blind spots per build": 171.0,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "white-box": {
+    "builds": 3,
+    "blind %": 5.870992661259174,
+    "return %": 39.49501363155468,
+    "95%": [
+     34.81753190440309,
+     44.06714389414413
+    ],
+    "others %": 3.7842973311486525,
+    "blind spots per build": 202.66666666666666
+   }
+  },
+  "minilm|triviaqa": {
+   "qdrant": {
+    "builds": 2,
+    "blind %": 3.833333333333333,
+    "return %": 43.56060606060606,
+    "95%": [
+     34.950841198741536,
+     51.54573253074359
+    ],
+    "others %": 2.252739331026528,
+    "blind spots per build": 115.0,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "milvus": {
+    "builds": 2,
+    "blind %": 5.783333333333333,
+    "return %": 34.205520199225234,
+    "95%": [
+     27.596311923331896,
+     40.57821391223244
+    ],
+    "others %": 4.107418809821641,
+    "blind spots per build": 173.5,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "pgvector": {
+    "builds": 2,
+    "blind %": 12.5,
+    "return %": 65.06712936625327,
+    "95%": [
+     61.14480295336067,
+     68.93191532556244
+    ],
+    "others %": 4.990462402243977,
+    "blind spots per build": 375.0,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "white-box": {
+    "builds": 3,
+    "blind %": 14.122222222222222,
+    "return %": 60.508383378169185,
+    "95%": [
+     57.3678180706174,
+     63.51351578899137
+    ],
+    "others %": 6.494583327952127,
+    "blind spots per build": 423.6666666666667
+   }
+  },
+  "minilm|popqa": {
+   "qdrant": {
+    "builds": 2,
+    "blind %": 6.783333333333333,
+    "return %": 48.71481768062675,
+    "95%": [
+     42.73725958855849,
+     54.54845403689098
+    ],
+    "others %": 3.7361214757998225,
+    "blind spots per build": 203.5,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "milvus": {
+    "builds": 2,
+    "blind %": 11.4,
+    "return %": 41.04897761812656,
+    "95%": [
+     36.308041433591995,
+     45.61125037865293
+    ],
+    "others %": 7.622206039575255,
+    "blind spots per build": 342.0,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "pgvector": {
+    "builds": 2,
+    "blind %": 23.400000000000002,
+    "return %": 71.12938596491227,
+    "95%": [
+     68.45603859242549,
+     73.67411538619344
+    ],
+    "others %": 8.828174711389874,
+    "blind spots per build": 702.0,
+    "names": [
+     "v1",
+     "v5"
+    ],
+    "identical lists": []
+   },
+   "white-box": {
+    "builds": 3,
+    "blind %": 24.688888888888886,
+    "return %": 61.34287014760985,
+    "95%": [
+     59.022242844000736,
+     63.6311361538563
+    ],
+    "others %": 12.673059974419798,
+    "blind spots per build": 740.6666666666666
+   }
+  }
+ },
+ "list needed, build A by failures in build B": {
+  "bge-small|nq": {
+   "blind in the other build: median": 35.166666666666664,
+   "quartiles": [
+    7.666666666666667,
+    154.70833333333334
+   ],
+   "not blind in the other build: median": 1.0,
+   "needs more than 40, blind / others %": [
+    47.03593449581956,
+    4.693820523450485
+   ],
+   "needs more than 10, blind / others %": [
+    74.12615862720104,
+    20.22975915857775
+   ],
+   "auc": 0.8070191695725412,
+   "same build: medians": [
+    96.33333333333333,
+    1.0
+   ]
+  },
+  "marco|marco": {
+   "blind in the other build: median": 56.333333333333336,
+   "quartiles": [
+    12.083333333333334,
+    351.75
+   ],
+   "not blind in the other build: median": 1.0,
+   "needs more than 40, blind / others %": [
+    55.51070230083411,
+    5.137791748908242
+   ],
+   "needs more than 10, blind / others %": [
+    78.4913889940334,
+    19.32682780526255
+   ],
+   "auc": 0.83864083045778,
+   "same build: medians": [
+    127.0,
+    1.0
+   ]
+  },
+  "minilm|nq": {
+   "blind in the other build: median": 17.25,
+   "quartiles": [
+    1.0,
+    81.75
+   ],
+   "not blind in the other build: median": 1.0,
+   "needs more than 40, blind / others %": [
+    35.035178518142466,
+    3.236050880330747
+   ],
+   "needs more than 10, blind / others %": [
+    59.13352109419304,
+    14.123277692103684
+   ],
+   "auc": 0.7455170276895183,
+   "same build: medians": [
+    81.5,
+    1.0
+   ]
+  }
+ },
+ "complete misses": {
+  "bge-small|nq": {
+   "qdrant": {
+    "v6": {
+     "complete misses %": 0.28968713789107764,
+     "n": 10,
+     "exposed, complete misses %": 90.0,
+     "exposed, blind spots %": 83.33333333333334,
+     "exposed, other blind spots %": 82.25806451612904
+    },
+    "v5": {
+     "complete misses %": 0.17381228273464658,
+     "n": 6,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 89.39393939393939,
+     "exposed, other blind spots %": 88.33333333333333
+    },
+    "v1": {
+     "complete misses %": 0.17381228273464658,
+     "n": 6,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 75.43859649122807,
+     "exposed, other blind spots %": 72.54901960784314
+    }
+   },
+   "weaviate": {
+    "v5": {
+     "complete misses %": 0.2607184241019699,
+     "n": 9,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 85.71428571428571,
+     "exposed, other blind spots %": 83.60655737704919
+    },
+    "v1": {
+     "complete misses %": 0.2317497103128621,
+     "n": 8,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 84.05797101449275,
+     "exposed, other blind spots %": 81.9672131147541
+    }
+   },
+   "chroma": {
+    "v5": {
+     "complete misses %": 0.869061413673233,
+     "n": 30,
+     "exposed, complete misses %": 93.33333333333333,
+     "exposed, blind spots %": 83.33333333333334,
+     "exposed, other blind spots %": 79.48717948717949
+    },
+    "v1": {
+     "complete misses %": 0.8111239860950173,
+     "n": 28,
+     "exposed, complete misses %": 96.42857142857143,
+     "exposed, blind spots %": 86.91588785046729,
+     "exposed, other blind spots %": 83.54430379746836
+    }
+   },
+   "milvus": {
+    "v5": {
+     "complete misses %": 0.8111239860950173,
+     "n": 28,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 98.97435897435898,
+     "exposed, other blind spots %": 98.80239520958084
+    },
+    "v1": {
+     "complete misses %": 0.7242178447276941,
+     "n": 25,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 97.26775956284153,
+     "exposed, other blind spots %": 96.83544303797468
+    }
+   },
+   "pgvector": {
+    "v6": {
+     "complete misses %": 2.6651216685979144,
+     "n": 92,
+     "exposed, complete misses %": 97.82608695652173,
+     "exposed, blind spots %": 93.35793357933579,
+     "exposed, other blind spots %": 91.06145251396647
+    },
+    "v5": {
+     "complete misses %": 2.7809965237543453,
+     "n": 96,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 94.26523297491039,
+     "exposed, other blind spots %": 91.2568306010929
+    },
+    "v1": {
+     "complete misses %": 3.273464658169177,
+     "n": 113,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 95.22184300341297,
+     "exposed, other blind spots %": 92.22222222222223
+    }
+   }
+  },
+  "bge-small|triviaqa": {
+   "qdrant": {
+    "v6": {
+     "complete misses %": 0.06666666666666667,
+     "n": 2,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 84.72222222222221,
+     "exposed, other blind spots %": 84.50704225352112
+    },
+    "v5": {
+     "complete misses %": 0.06666666666666667,
+     "n": 2,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 77.77777777777779,
+     "exposed, other blind spots %": 77.46478873239437
+    },
+    "v1": {
+     "complete misses %": 0.0,
+     "n": 0,
+     "exposed, complete misses %": null,
+     "exposed, blind spots %": 74.6268656716418,
+     "exposed, other blind spots %": 74.6268656716418
+    }
+   },
+   "weaviate": {
+    "v5": {
+     "complete misses %": 0.06666666666666667,
+     "n": 2,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 84.07643312101911,
+     "exposed, other blind spots %": 83.87096774193549
+    },
+    "v1": {
+     "complete misses %": 0.03333333333333333,
+     "n": 1,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 81.20805369127517,
+     "exposed, other blind spots %": 81.08108108108108
+    }
+   },
+   "chroma": {
+    "v5": {
+     "complete misses %": 0.26666666666666666,
+     "n": 8,
+     "exposed, complete misses %": 87.5,
+     "exposed, blind spots %": 81.53153153153153,
+     "exposed, other blind spots %": 81.30841121495327
+    },
+    "v1": {
+     "complete misses %": 0.33333333333333337,
+     "n": 10,
+     "exposed, complete misses %": 90.0,
+     "exposed, blind spots %": 78.9237668161435,
+     "exposed, other blind spots %": 78.40375586854461
+    }
+   },
+   "milvus": {
+    "v5": {
+     "complete misses %": 0.26666666666666666,
+     "n": 8,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 98.2089552238806,
+     "exposed, other blind spots %": 98.1651376146789
+    },
+    "v1": {
+     "complete misses %": 0.13333333333333333,
+     "n": 4,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 97.94117647058823,
+     "exposed, other blind spots %": 97.91666666666666
+    }
+   },
+   "pgvector": {
+    "v6": {
+     "complete misses %": 1.8333333333333333,
+     "n": 55,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 91.20879120879121,
+     "exposed, other blind spots %": 90.0
+    },
+    "v5": {
+     "complete misses %": 2.4,
+     "n": 72,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 90.06342494714588,
+     "exposed, other blind spots %": 88.2793017456359
+    },
+    "v1": {
+     "complete misses %": 1.866666666666667,
+     "n": 56,
+     "exposed, complete misses %": 98.21428571428571,
+     "exposed, blind spots %": 89.42528735632183,
+     "exposed, other blind spots %": 88.12664907651715
+    }
+   }
+  },
+  "bge-small|popqa": {
+   "qdrant": {
+    "v6": {
+     "complete misses %": 0.23333333333333336,
+     "n": 7,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 78.84615384615384,
+     "exposed, other blind spots %": 78.52494577006507
+    },
+    "v5": {
+     "complete misses %": 0.26666666666666666,
+     "n": 8,
+     "exposed, complete misses %": 87.5,
+     "exposed, blind spots %": 75.7918552036199,
+     "exposed, other blind spots %": 75.57603686635944
+    },
+    "v1": {
+     "complete misses %": 0.2,
+     "n": 6,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 76.5375854214123,
+     "exposed, other blind spots %": 76.21247113163973
+    }
+   },
+   "weaviate": {
+    "v5": {
+     "complete misses %": 0.5666666666666667,
+     "n": 17,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 77.27272727272727,
+     "exposed, other blind spots %": 76.44539614561027
+    },
+    "v1": {
+     "complete misses %": 0.5666666666666667,
+     "n": 17,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 74.27385892116183,
+     "exposed, other blind spots %": 73.33333333333333
+    }
+   },
+   "chroma": {
+    "v5": {
+     "complete misses %": 1.2333333333333334,
+     "n": 37,
+     "exposed, complete misses %": 94.5945945945946,
+     "exposed, blind spots %": 71.93732193732194,
+     "exposed, other blind spots %": 70.67669172932331
+    },
+    "v1": {
+     "complete misses %": 1.3,
+     "n": 39,
+     "exposed, complete misses %": 92.3076923076923,
+     "exposed, blind spots %": 72.97297297297297,
+     "exposed, other blind spots %": 71.83734939759037
+    }
+   },
+   "milvus": {
+    "v5": {
+     "complete misses %": 0.8,
+     "n": 24,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 97.79411764705883,
+     "exposed, other blind spots %": 97.72727272727273
+    },
+    "v1": {
+     "complete misses %": 0.5,
+     "n": 15,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 98.36512261580381,
+     "exposed, other blind spots %": 98.33101529902642
+    }
+   },
+   "pgvector": {
+    "v6": {
+     "complete misses %": 4.233333333333333,
+     "n": 127,
+     "exposed, complete misses %": 98.4251968503937,
+     "exposed, blind spots %": 85.48689138576779,
+     "exposed, other blind spots %": 83.74070138150903
+    },
+    "v5": {
+     "complete misses %": 4.766666666666667,
+     "n": 143,
+     "exposed, complete misses %": 97.9020979020979,
+     "exposed, blind spots %": 84.84573502722324,
+     "exposed, other blind spots %": 82.89885297184567
+    },
+    "v1": {
+     "complete misses %": 5.1,
+     "n": 153,
+     "exposed, complete misses %": 99.34640522875817,
+     "exposed, blind spots %": 86.54353562005277,
+     "exposed, other blind spots %": 84.5528455284553
+    }
+   }
+  },
+  "marco|marco": {
+   "qdrant": {
+    "v5": {
+     "complete misses %": 0.1,
+     "n": 3,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 72.11538461538461,
+     "exposed, other blind spots %": 71.28712871287128
+    },
+    "v1": {
+     "complete misses %": 0.1,
+     "n": 3,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 74.78260869565217,
+     "exposed, other blind spots %": 74.10714285714286
+    }
+   },
+   "weaviate": {
+    "v5": {
+     "complete misses %": 0.33333333333333337,
+     "n": 10,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 74.61538461538461,
+     "exposed, other blind spots %": 72.5
+    },
+    "v1": {
+     "complete misses %": 0.23333333333333336,
+     "n": 7,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 70.58823529411765,
+     "exposed, other blind spots %": 68.75
+    }
+   },
+   "chroma": {
+    "v1": {
+     "complete misses %": 0.6666666666666667,
+     "n": 20,
+     "exposed, complete misses %": 95.0,
+     "exposed, blind spots %": 72.4867724867725,
+     "exposed, other blind spots %": 69.8224852071006
+    }
+   },
+   "milvus": {
+    "v5": {
+     "complete misses %": 0.03333333333333333,
+     "n": 1,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 100.0,
+     "exposed, other blind spots %": 100.0
+    },
+    "v1": {
+     "complete misses %": 0.13333333333333333,
+     "n": 4,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 98.33333333333333,
+     "exposed, other blind spots %": 98.29545454545455
+    }
+   },
+   "pgvector": {
+    "v5": {
+     "complete misses %": 2.966666666666667,
+     "n": 89,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 89.4878706199461,
+     "exposed, other blind spots %": 86.17021276595744
+    },
+    "v1": {
+     "complete misses %": 2.533333333333333,
+     "n": 76,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 87.22222222222223,
+     "exposed, other blind spots %": 83.80281690140845
+    }
+   }
+  },
+  "minilm|nq": {
+   "qdrant": {
+    "v5": {
+     "complete misses %": 0.08690614136732329,
+     "n": 3,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 71.42857142857143,
+     "exposed, other blind spots %": 68.0
+    },
+    "v1": {
+     "complete misses %": 0.057937427578215524,
+     "n": 2,
+     "exposed, complete misses %": 50.0,
+     "exposed, blind spots %": 78.125,
+     "exposed, other blind spots %": 80.0
+    }
+   },
+   "weaviate": {
+    "v5": {
+     "complete misses %": 0.28968713789107764,
+     "n": 10,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 89.28571428571429,
+     "exposed, other blind spots %": 83.33333333333334
+    }
+   },
+   "chroma": {
+    "v5": {
+     "complete misses %": 0.7242178447276941,
+     "n": 25,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 92.72727272727272,
+     "exposed, other blind spots %": 86.66666666666667
+    }
+   },
+   "milvus": {
+    "v5": {
+     "complete misses %": 0.4634994206257242,
+     "n": 16,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 98.91304347826086,
+     "exposed, other blind spots %": 98.68421052631578
+    },
+    "v1": {
+     "complete misses %": 0.08690614136732329,
+     "n": 3,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 100.0,
+     "exposed, other blind spots %": 100.0
+    }
+   },
+   "pgvector": {
+    "v5": {
+     "complete misses %": 2.578215527230591,
+     "n": 89,
+     "exposed, complete misses %": 98.87640449438202,
+     "exposed, blind spots %": 92.16867469879519,
+     "exposed, other blind spots %": 84.4155844155844
+    },
+    "v1": {
+     "complete misses %": 2.72305909617613,
+     "n": 94,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 90.3409090909091,
+     "exposed, other blind spots %": 79.26829268292683
+    }
+   }
+  },
+  "minilm|triviaqa": {
+   "qdrant": {
+    "v5": {
+     "complete misses %": 0.06666666666666667,
+     "n": 2,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 79.16666666666666,
+     "exposed, other blind spots %": 78.8135593220339
+    },
+    "v1": {
+     "complete misses %": 0.06666666666666667,
+     "n": 2,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 76.36363636363637,
+     "exposed, other blind spots %": 75.92592592592592
+    }
+   },
+   "weaviate": {
+    "v5": {
+     "complete misses %": 0.26666666666666666,
+     "n": 8,
+     "exposed, complete misses %": 87.5,
+     "exposed, blind spots %": 86.46616541353383,
+     "exposed, other blind spots %": 86.4
+    }
+   },
+   "chroma": {
+    "v5": {
+     "complete misses %": 0.4,
+     "n": 12,
+     "exposed, complete misses %": 91.66666666666666,
+     "exposed, blind spots %": 76.11111111111111,
+     "exposed, other blind spots %": 75.0
+    }
+   },
+   "milvus": {
+    "v5": {
+     "complete misses %": 0.1,
+     "n": 3,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 98.5576923076923,
+     "exposed, other blind spots %": 98.53658536585365
+    },
+    "v1": {
+     "complete misses %": 0.03333333333333333,
+     "n": 1,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 97.84172661870504,
+     "exposed, other blind spots %": 97.82608695652173
+    }
+   },
+   "pgvector": {
+    "v5": {
+     "complete misses %": 2.2666666666666666,
+     "n": 68,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 86.96808510638297,
+     "exposed, other blind spots %": 84.0909090909091
+    },
+    "v1": {
+     "complete misses %": 2.3,
+     "n": 69,
+     "exposed, complete misses %": 98.55072463768117,
+     "exposed, blind spots %": 86.63101604278076,
+     "exposed, other blind spots %": 83.93442622950819
+    }
+   }
+  },
+  "minilm|popqa": {
+   "qdrant": {
+    "v5": {
+     "complete misses %": 0.23333333333333336,
+     "n": 7,
+     "exposed, complete misses %": 85.71428571428571,
+     "exposed, blind spots %": 77.04081632653062,
+     "exposed, other blind spots %": 76.71957671957672
+    },
+    "v1": {
+     "complete misses %": 0.13333333333333333,
+     "n": 4,
+     "exposed, complete misses %": 75.0,
+     "exposed, blind spots %": 84.83412322274881,
+     "exposed, other blind spots %": 85.02415458937197
+    }
+   },
+   "weaviate": {
+    "v5": {
+     "complete misses %": 0.26666666666666666,
+     "n": 8,
+     "exposed, complete misses %": 75.0,
+     "exposed, blind spots %": 77.22772277227723,
+     "exposed, other blind spots %": 77.31958762886599
+    }
+   },
+   "chroma": {
+    "v5": {
+     "complete misses %": 1.0,
+     "n": 30,
+     "exposed, complete misses %": 93.33333333333333,
+     "exposed, blind spots %": 78.50467289719626,
+     "exposed, other blind spots %": 76.97594501718214
+    }
+   },
+   "milvus": {
+    "v5": {
+     "complete misses %": 0.4333333333333333,
+     "n": 13,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 99.46808510638297,
+     "exposed, other blind spots %": 99.44903581267218
+    },
+    "v1": {
+     "complete misses %": 0.1,
+     "n": 3,
+     "exposed, complete misses %": 100.0,
+     "exposed, blind spots %": 98.7012987012987,
+     "exposed, other blind spots %": 98.68852459016394
+    }
+   },
+   "pgvector": {
+    "v5": {
+     "complete misses %": 5.066666666666666,
+     "n": 152,
+     "exposed, complete misses %": 98.02631578947368,
+     "exposed, blind spots %": 88.01169590643275,
+     "exposed, other blind spots %": 85.15037593984962
+    },
+    "v1": {
+     "complete misses %": 4.766666666666667,
+     "n": 143,
+     "exposed, complete misses %": 98.6013986013986,
+     "exposed, blind spots %": 88.75,
+     "exposed, other blind spots %": 86.30849220103987
+    }
+   }
+  }
+ },
+ "changed passages, pgvector's blind spots": {
+  "n": 170,
+  "correct %": {
+   "exact": [
+    55.88235294117647,
+    49.11764705882353,
+    62.64705882352941
+   ],
+   "nc": [
+    42.64705882352941,
+    35.88235294117647,
+    49.41176470588235
+   ],
+   "pgvector_CF": [
+    15.735294117647058,
+    11.029411764705882,
+    20.735294117647058
+   ],
+   "pgvector_D": [
+    8.38235294117647,
+    5.0,
+    12.205882352941178
+   ],
+   "closed": [
+    12.647058823529411,
+    9.411764705882353,
+    15.88235294117647
+   ]
+  },
+  "exact - without the closest": [
+   13.23529411764706,
+   7.205882352941176,
+   19.558823529411764
+  ],
+  "without the closest - next best": [
+   26.91176470588235,
+   20.0,
+   33.970588235294116
+  ],
+  "no passages - pgvector": [
+   4.264705882352941,
+   -0.14705882352941194,
+   8.382352941176471
+  ],
+  "next best - pgvector": [
+   7.352941176470589,
+   3.823529411764706,
+   11.176470588235293
+  ]
+ },
+ "complete misses exposed, first build, four question sets: n, exposed": [
+  591,
+  583
+ ],
+ "white-box index: blind spots with effort 40 that are still lost with effort 64, 128, 256, 512, 1024, 2048, %": [
+  73.36344979667389,
+  44.74064568055429,
+  28.097452493888298,
+  16.837032217731824,
+  9.923682067161009,
+  6.373412756349119
+ ],
+ "answerable questions: set, product, questions, guard %, uniform effort %": [
+  [
+   "triviaqa",
+   "qdrant",
+   2058,
+   2.380952380952381,
+   2.2351797862001943
+  ],
+  [
+   "triviaqa",
+   "weaviate",
+   2058,
+   1.9436345966958213,
+   1.3119533527696794
+  ],
+  [
+   "triviaqa",
+   "chroma",
+   2058,
+   3.3527696793002915,
+   3.3041788143828956
+  ],
+  [
+   "triviaqa",
+   "milvus",
+   2058,
+   5.782312925170068,
+   1.6034985422740524
+  ],
+  [
+   "triviaqa",
+   "pgvector",
+   2058,
+   8.35762876579203,
+   5.1020408163265305
+  ],
+  [
+   "popqa",
+   "qdrant",
+   999,
+   9.60960960960961,
+   8.208208208208207
+  ],
+  [
+   "popqa",
+   "weaviate",
+   999,
+   9.80980980980981,
+   6.206206206206207
+  ],
+  [
+   "popqa",
+   "chroma",
+   999,
+   14.014014014014014,
+   12.812812812812812
+  ],
+  [
+   "popqa",
+   "milvus",
+   999,
+   15.815815815815814,
+   5.005005005005005
+  ],
+  [
+   "popqa",
+   "pgvector",
+   999,
+   22.822822822822822,
+   16.016016016016017
+  ]
+ ],
+ "growth, MS MARCO, white-box: blind, complete misses, recall": {
+  "300000": [
+   [
+    9.700000000000001,
+    0.4,
+    0.8861666666666667
+   ],
+   [
+    10.299999999999999,
+    0.26666666666666666,
+    0.8881
+   ],
+   [
+    10.433333333333334,
+    0.4,
+    0.8849333333333333
+   ]
+  ],
+  "100000": [
+   [
+    7.9,
+    0.0,
+    0.9075
+   ],
+   [
+    7.466666666666668,
+    0.0,
+    0.9074666666666668
+   ],
+   [
+    6.966666666666667,
+    0.1,
+    0.9074666666666668
+   ]
+  ],
+  "1000000": [
+   [
+    11.5,
+    1.1666666666666667,
+    0.8728666666666667
+   ],
+   [
+    12.266666666666666,
+    1.5666666666666667,
+    0.8648999999999999
+   ],
+   [
+    11.866666666666667,
+    1.3666666666666667,
+    0.8699333333333333
+   ]
+  ],
+  "full": [
+   [
+    13.366666666666665,
+    3.6999999999999997,
+    0.8537000000000001
+   ],
+   [
+    12.9,
+    2.933333333333333,
+    0.8615
+   ],
+   [
+    12.633333333333333,
+    2.9000000000000004,
+    0.8617666666666667
+   ]
+  ]
+ },
+ "samples, MS MARCO, pgvector": {
+  "samples: blind, complete misses, recall": [
+   [
+    7.933333333333334,
+    0.2,
+    0.9104666666666666
+   ],
+   [
+    8.733333333333333,
+    0.2,
+    0.9087666666666667
+   ]
+  ],
+  "full collection, by build": [
+   [
+    12.0,
+    2.533333333333333,
+    0.8767333333333334
+   ],
+   [
+    12.366666666666665,
+    2.966666666666667,
+    0.8693666666666667
+   ],
+   [
+    11.433333333333334,
+    2.4,
+    0.8758666666666667
+   ]
+  ],
+  "complete misses, full / samples": [
+   13.166666666666664,
+   8.065980392156863,
+   27.200555555555557
+  ]
+ }
+}

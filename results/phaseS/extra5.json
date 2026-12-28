@@ -1,0 +1,293 @@
+{
+ "blind spots by id %, of them with an equally similar passage returned %": {
+  "qdrant": [
+   1.941,
+   0.0
+  ],
+  "weaviate": [
+   1.98,
+   0.0
+  ],
+  "chroma": [
+   3.235,
+   0.0
+  ],
+  "milvus": [
+   5.485,
+   0.0
+  ],
+  "pgvector": [
+   8.555,
+   0.0
+  ]
+ },
+ "incoming links of the closest passage": {
+  "blind spots": {
+   "n": 358,
+   "median": 13.0,
+   "share with at most 3 incoming links %": 2.79,
+   "at most 5 %": 8.38,
+   "none %": 0.0
+  },
+  "complete misses": {
+   "n": 133,
+   "median": 15.0,
+   "share with at most 3 incoming links %": 0.75,
+   "at most 5 %": 5.26,
+   "none %": 0.0
+  },
+  "other questions": {
+   "n": 3094,
+   "median": 18.0,
+   "share with at most 3 incoming links %": 0.32,
+   "at most 5 %": 1.91,
+   "none %": 0.0
+  }
+ },
+ "changes": {
+  "qdrant": {
+   "right to wrong %, wrong to right %": [
+    0.99,
+    0.27
+   ],
+   "share of the lost passages in blind spots %": 32.9,
+   "passages lost per blind spot": 4.34,
+   "two closest lost %": 0.9
+  },
+  "weaviate": {
+   "right to wrong %, wrong to right %": [
+    1.04,
+    0.24
+   ],
+   "share of the lost passages in blind spots %": 36.0,
+   "passages lost per blind spot": 5.05,
+   "two closest lost %": 1.12
+  },
+  "chroma": {
+   "right to wrong %, wrong to right %": [
+    1.68,
+    0.23
+   ],
+   "share of the lost passages in blind spots %": 50.4,
+   "passages lost per blind spot": 6.15,
+   "two closest lost %": 2.22
+  },
+  "milvus": {
+   "right to wrong %, wrong to right %": [
+    2.98,
+    0.63
+   ],
+   "share of the lost passages in blind spots %": 40.2,
+   "passages lost per blind spot": 5.46,
+   "two closest lost %": 3.2
+  },
+  "pgvector": {
+   "right to wrong %, wrong to right %": [
+    4.6,
+    0.55
+   ],
+   "share of the lost passages in blind spots %": 65.7,
+   "passages lost per blind spot": 7.1,
+   "two closest lost %": 6.7
+  }
+ },
+ "samples: closest, two closest, all ten lost %, passages lost per blind spot": {
+  "rand300k": [
+   8.2,
+   4.26,
+   0.41,
+   4.49
+  ],
+  "pages300k": [
+   9.7,
+   4.0,
+   0.55,
+   4.55
+  ]
+ },
+ "shared": {
+  "bge-small|triviaqa": {
+   "qdrant": {
+    "weaviate": 50,
+    "chroma": 65,
+    "milvus": 60,
+    "pgvector": 81,
+    "base": 4.47
+   },
+   "weaviate": {
+    "qdrant": 45,
+    "chroma": 71,
+    "milvus": 56,
+    "pgvector": 85,
+    "base": 4.97
+   },
+   "chroma": {
+    "qdrant": 39,
+    "weaviate": 48,
+    "milvus": 56,
+    "pgvector": 77,
+    "base": 7.43
+   },
+   "milvus": {
+    "qdrant": 24,
+    "weaviate": 25,
+    "chroma": 36,
+    "pgvector": 51,
+    "base": 11.33
+   },
+   "pgvector": {
+    "qdrant": 25,
+    "weaviate": 29,
+    "chroma": 39,
+    "milvus": 40,
+    "base": 14.5
+   }
+  },
+  "bge-small|popqa": {
+   "qdrant": {
+    "weaviate": 63,
+    "chroma": 77,
+    "milvus": 62,
+    "pgvector": 85,
+    "base": 14.63
+   },
+   "weaviate": {
+    "qdrant": 57,
+    "chroma": 83,
+    "milvus": 62,
+    "pgvector": 87,
+    "base": 16.07
+   },
+   "chroma": {
+    "qdrant": 48,
+    "weaviate": 57,
+    "milvus": 55,
+    "pgvector": 83,
+    "base": 23.43
+   },
+   "milvus": {
+    "qdrant": 37,
+    "weaviate": 40,
+    "chroma": 53,
+    "pgvector": 69,
+    "base": 24.47
+   },
+   "pgvector": {
+    "qdrant": 33,
+    "weaviate": 37,
+    "chroma": 52,
+    "milvus": 45,
+    "base": 37.9
+   }
+  },
+  "marco|marco": {
+   "qdrant": {
+    "weaviate": 56,
+    "chroma": 66,
+    "milvus": 55,
+    "pgvector": 79,
+    "base": 3.83
+   },
+   "weaviate": {
+    "qdrant": 54,
+    "chroma": 91,
+    "milvus": 50,
+    "pgvector": 86,
+    "base": 3.97
+   },
+   "chroma": {
+    "qdrant": 40,
+    "weaviate": 57,
+    "milvus": 42,
+    "pgvector": 82,
+    "base": 6.3
+   },
+   "milvus": {
+    "qdrant": 35,
+    "weaviate": 33,
+    "chroma": 44,
+    "pgvector": 60,
+    "base": 6.0
+   },
+   "pgvector": {
+    "qdrant": 25,
+    "weaviate": 28,
+    "chroma": 43,
+    "milvus": 30,
+    "base": 12.0
+   }
+  }
+ },
+ "second effort": {
+  "qdrant": {
+   "U128": [
+    26.9,
+    1.3
+   ],
+   "U256": [
+    16.4,
+    0.78
+   ],
+   "U512": [
+    10.0,
+    0.67
+   ]
+  },
+  "weaviate": {
+   "U128": [
+    26.1,
+    1.51
+   ],
+   "U256": [
+    12.0,
+    0.98
+   ],
+   "U512": [
+    10.0,
+    0.64
+   ]
+  },
+  "chroma": {
+   "U128": [
+    18.8,
+    2.61
+   ],
+   "U256": [
+    13.2,
+    1.36
+   ],
+   "U512": [
+    10.0,
+    0.75
+   ]
+  },
+  "milvus": {
+   "U128": [
+    24.5,
+    1.01
+   ],
+   "U256": [
+    15.3,
+    1.25
+   ],
+   "U512": [
+    10.0,
+    1.68
+   ]
+  },
+  "pgvector": {
+   "U128": [
+    32.2,
+    3.07
+   ],
+   "U256": [
+    18.7,
+    1.77
+   ],
+   "U512": [
+    10.0,
+    1.85
+   ]
+  }
+ }
+}

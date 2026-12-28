@@ -1,70 +1,87 @@
-# Vector-database defaults and RAG answers: code and data
+# Blind spots in vector databases: code and data
 
-Code, per-query records and analysis for the paper *Same Embeddings, Different Answers: How Vector-Database Defaults Change Retrieval-Augmented Generation* by Ameerul Ali Shah Pattan.
+Code, search results for every question, generated answers and analysis for the paper *Blind Spots in Vector Databases: An Empirical Study of Hidden Retrieval Failures in RAG Systems* by Ameerul Ali Shah Pattan.
 
-Archived version: https://doi.org/10.5281/zenodo.25467594 (all versions: https://doi.org/10.5281/zenodo.25463764; the version cited by the paper is listed there).
+Archived versions: https://doi.org/10.5281/zenodo.25463764 (always points to the newest version).
 
-The study holds the corpus, embeddings, queries and generator fixed and varies only the retrieval stack: five open-source vector databases (Qdrant, Weaviate, Chroma, Milvus, pgvector) at their defaults, with matched builds, search-effort sweeps, fresh rebuilds and single-core rebuilds, against exact search, on four BEIR collections with two embedding models and on Natural Questions (2.68M passages). Retrieved contexts are turned into answers by four generators (three families, two sizes).
+**What the paper shows.** At default settings, five open-source vector databases reach an average recall of 0.91 to 0.97. But the harm is concentrated: 2% to 9% of the questions are blind spots. Their closest passage is stored, the search does not return it, many of the other close passages are missing too, and no error is raised. On the main question set these questions account for 68% to 90% of the answers that turn from right to wrong. Many blind spots return after a rebuild from the same data, and a test on a sample of the collection understates the deepest ones. They can be exposed without the correct result: if a second search with more effort finds a closer passage, the first one has failed. Two repairs are compared at the same cost: more effort for every search, and a second search only where the best match score is low. On web searches the second is better in five of ten cases and worse in one; on trivia and entity questions the first is better in eight of ten and never worse. The same test shows which one to use without correct results.
+
+## Use it on your own database
+
+`code/guard.py` is one file without dependencies other than NumPy. It wraps the search function of any client.
+
+```python
+from guard import Guard, audit, compare, self_test
+
+def search(query, effort):                       # -> list of (id, similarity), best first; effort=None is the default
+    ...                                          # e.g. hnsw_ef (Qdrant), hnsw.ef_search (pgvector), ef (Milvus);
+                                                 # Weaviate and Chroma: ask for `effort` results and keep ten
+
+failed = self_test(search, sample_of_queries)    # test without correct results: more effort must not find a better best match
+audit(search, exact_search, sample_of_queries)   # test with correct results: average recall, share of blind spots and of complete misses
+guarded = Guard(search)                          # repeats the 10% of searches with the lowest best match score
+hits = guarded(query)                            # use in place of search(query, None)
+mix = Guard(lambda q, effort: search(q, effort or 80), share=0.05)   # optional: somewhat more effort for every search, a second search for the lowest 5%
+
+# which repair is better for your questions? Share of the queries that each one still gets wrong, seen by a search with much more effort
+compare({"guard": guarded, "more effort": lambda q: search(q, 115), "mix": mix}, lambda q: search(q, 512), sample_of_queries)
+```
+
+`paper/paper_numbers3.py` replays the stored results of every product through this file, one question at a time.
+
+Not in the paper: the mix of both repairs (half of the extra cost for each) was measured as well. It stayed within 0.6 points of the better repair on Natural Questions, MS MARCO and TriviaQA and was up to 3.0 points behind on PopQA (lists `MX` in `results/phaseV/`).
 
 ## What is here
 
 | Path | Contents |
 |---|---|
-| `code/engines.py` | One adapter per engine (`load`, `search`), plus exact search (FAISS); documents each engine's default path |
-| `code/embed.py` | Embeds a BEIR collection once with a sentence-transformers model; writes vectors, ids and SHA-256 hashes (`meta.json`) |
-| `code/prep_nq.sh`, `code/nq_answers.py` | NQ corpus and the 2,255 questions matched to NQ-Open gold answers |
-| `code/run_sweep.py` | Builds one index per engine (default or matched) and searches at several `ef` values |
-| `code/run_pilot.py` | One default build and search (used for fresh rebuilds and k=100) |
-| `code/rag_answer.py` | RAG answers from each retrieval run through llama.cpp `llama-server` (chat endpoint, greedy, prompt cache off, prompt-hash cache) |
-| `code/phase*.sh` | The run queues, in order: A embeddings; B_all engines x 8 BEIR settings; D/D2/D3/D4 NQ scale and follow-ups; F/F2/F3 answers; H/H2 single-core rebuilds; X macOS vs Ubuntu client |
-| `code/nq_calibration.py` | Held-out calibration on NQ (seeded half chooses ef for a recall target, other half evaluated) |
-| `code/phaseN.sh` | NQ search-effort sweep (ef 40/64/256, Chroma 512), answers for those runs, rebuilds with a 2-vCPU VM |
-| `code/xclient.py` | Client-environment check: same index queried from macOS and from an Ubuntu 24.04 container |
-| `code/phase_c.py` | Recall@10, Robustness-delta@10, zero-recall, 1/Ratio@10, nDCG@10, QPS, held-out calibration |
-| `code/phase_g.py` | Exact McNemar on answer correctness, 20k paired bootstrap on nDCG@10, Holm correction |
-| `code/phase_g2.py` | nDCG@10 differences: paired t-test (primary) and 100k sign-flip permutation test, 95% CIs, Holm correction (the tests reported in the paper) |
-| `code/paper_numbers.py` | Per-engine numbers used in the paper (set changes, cross-engine and rebuild disagreement) |
-| `code/stats_sampler.sh` | Container memory/CPU sampler and watchdog used during runs |
-| `paper/make_paper_tables.py` | Regenerates every table and Figure 1 of the paper from `results/` |
-| `results/<set>/<engine>__<condition>__k<k>.json` | Per-query top-k ids for every engine, condition and build (plus `exact__default`) |
-| `results/nq/answers_<model>/` | Every generated answer with its context ids, prompt hash, EM, containment and F1 |
-| `results/phaseC`, `results/phaseG`, `results/paper_numbers.json`, `results/phaseH_identical_lists.json`, `results/xclient/` | Derived metrics and statistics |
-| `data/<set>/` | Query ids, relevance labels, NQ gold answers and the vector hashes (`meta.json`); vectors are regenerated by `embed.py` |
-| `reproducibility/` | Run logs with timestamps, engine image digests, client package versions, host description, container memory samples, Milvus index evidence |
+| `code/guard.py` | The guard (also as part of the mix), the test without correct results, the comparison of repairs by this test, and the test against exact search; `choose_share` sets the share of repeated searches from a sample |
+| `code/engines.py` | One adapter per product: load with default settings, search |
+| `code/run_guard.py`, `code/vclient.py`, `code/lat_repeat.py` | Default search, higher effort for all questions and the guard, through each product's public client; clean timing |
+| `code/equal_cost.py`, `code/equal_cost2.py`, `code/equal_rates.py`, `code/phase_v_equal2.py`, `code/repeat_equal_cost.py` | The guard against the uniform effort that costs the same: 16 clients, three rounds in rotated order (Table 4); the same with the second embedding model; the rates with the questions of every set; the cost of one repeated search under load; `BUILD="32,200"` builds the denser pgvector graph |
+| `code/run_pg_extra.py` | pgvector on samples of the collection, with a random loading order, and with queries from other fields; `code/run_pg_marco300k.py`: samples of the second collection |
+| `paper/paper_numbers3.py` | Every number of the paper from the stored results: blind spots, complete misses, answer loss by group, repeats after a rebuild, shared wrong passages, guard, equal cost, other question sets |
+| `code/phase_t_*.py` | White-box index (Faiss HNSW): builds, growth of the collections (`phase_t_growth2.py`, `phase_t_growth_marco.py`), size of the pockets (`phase_t_closest.py`, in samples `phase_t_pocket300k.py`), incoming links, loading order, cluster index (IVF), denser graph |
+| `code/phase_s_*.py` | What the answers depend on: number and rank of the missing passages, measures of search quality against answer loss (`phase_s_measures.py`, `phase_s_measures2.py`), the test without correct results (`phase_s_meta.py`), the best match score as a sign (`phase_s_auc.py`), the choice of a repair by the test (`phase_s_choose.py`), answers that turn wrong and right (`phase_s_gross.py`), other shares of repeats, answerable questions, predictions from a sample, comparison of the measures (`phase_s_round8.py`, `phase_s_round9.py`), repeats after a rebuild on every question set and the growth of the second collection (`phase_s_round10.py`), the comparison of the repairs corrected for the rates measured on every question set (`phase_s_equalcheck.py`) |
+| `code/phase_v_*.py` | Final numbers for the guard, the other question sets, the second embedding model and the second collection |
+| `code/rag_answer.py`, `code/rag_answer_v.py`, `code/closed_book.py` | Answers of the language models (llama.cpp, most likely next word, one prompt per distinct context); the same questions without passages |
+| `code/check_numbers.py`, `code/check_numbers2.py` | Recompute the numbers of the paper from the raw result files with plain loops, independently of the scripts in `paper/` |
+| `code/kw_search.py`, `code/kw_all.py`, `code/phase_s_kw.py` | Keyword search (SQLite FTS5, BM25) over the same passages, and how many blind spots it makes up for |
+| `code/embed.py`, `code/embed_second.py`, `code/embed_marco.py`, `code/answerable.py` | Embeddings and question filters |
+| `paper/` | Scripts that produce every number, table and figure of the paper from `results/` |
+| `results/nq/` | Default builds, rebuilds and effort sweeps on 2.68 million passages, with answers |
+| `results/phaseS/`, `results/phaseT/`, `results/phaseV/` | Derived results, white-box results, guard runs and their answers |
+| `results/<set>/` | Runs on smaller BEIR collections |
+| `data/` | Question ids, reference answers, sampled question sets, vector hashes |
+| `code/exploratory/` | Analyses that the paper does not use |
+| `reproducibility/` | Image digests, package versions, run logs, the plan for the runs with the second embedding model |
 
-## Environment used
-
-- Host: Apple M4 Pro, 24 GB, macOS 26.7 (`reproducibility/host.txt`); Python 3.12 client (`reproducibility/requirements_client.txt`).
-- Engines: pinned images run one at a time in an Ubuntu virtual machine (colima 0.10.3, 6 vCPU, 14 GB); digests in `reproducibility/engine_images.txt`: Qdrant 1.16.2, Weaviate 1.36.0, Chroma 1.3.5, Milvus 2.6.6 standalone, pgvector on PostgreSQL 17.
-- Generators: Qwen2.5-3B/7B-Instruct, Llama-3.2-3B-Instruct, Phi-4-mini-instruct, Q4_K_M GGUF, llama.cpp b12801 with Metal.
-- Verified environments: macOS host client and Ubuntu 24.04 container client return identical top-10 lists on the same index (`results/xclient/summary.json`).
+Passage vectors (4 GB per collection and embedding model) and index graphs are not included; `code/embed*.py` and `code/phase_t_mech.py` regenerate them.
 
 ## Reproduce
 
 ```bash
 python3 -m venv venv && venv/bin/pip install -r reproducibility/requirements_client.txt
-export VDB=$PWD                       # scripts use $VDB for the project root
-python code/embed.py fiqa BAAI/bge-small-en-v1.5      # repeat for each set and model (see code/phaseA.sh)
-bash code/prep_nq.sh                  # NQ corpus + embeddings
-bash code/phaseB_all.sh               # 5 engines x 8 BEIR settings: defaults, sweeps, matched, 3 rebuilds, k=100
-bash code/phaseD.sh                   # NQ (2.68M) defaults, ef 128/512, rebuilds (then D2-D4)
-export LLAMA_BIN=/path/to/llama.cpp/bin MODELS=/path/to/gguf
-bash code/phaseF.sh && bash code/phaseF2.sh && bash code/phaseF3.sh   # RAG answers
-bash code/phaseH.sh && bash code/phaseX.sh                            # rebuild cause, client environment
-python code/phase_c.py && python code/phase_g.py && python code/phase_g2.py && python code/paper_numbers.py
-cd paper && python make_paper_tables.py
+export VDB=$PWD LLAMA_BIN=/path/to/llama.cpp/bin MODELS=/path/to/gguf
+bash code/prep_nq.sh                                                   # passages and embeddings
+python code/embed_second.py qsets                                      # question sets
+python code/phase_t_exact.py bge-small                                 # exact search
+bash code/phaseV.sh run bge-small "qdrant weaviate chroma pgvector milvus" v1 14   # guard in five products
+bash code/phaseV.sh equal "qdrant weaviate chroma pgvector milvus" v3 14   # guard and more effort for all at the same cost
+python code/phase_t_mech.py bge-small 16 64 0                          # white-box index (repeat for builds 1 and 2)
+python code/phase_t_top3000all.py bge-small nq && python code/phase_t_closest.py bge-small nq    # size of the pockets, blind spots in other indexes
+python code/phase_t_growth2.py && python code/phase_t_growth_marco.py  # growth of the collections
+bash code/phaseV.sh marco300k                                         # samples of the second collection in pgvector
+MODES=EQ,U512 bash code/phaseV.sh run bge-small "qdrant weaviate chroma pgvector milvus" v5 14    # guard, uniform effort and mix on the other question sets
+bash code/phaseV.sh equal2 minilm "qdrant weaviate chroma pgvector milvus" v5 14                    # all repairs at the same cost with the second embedding model
+python code/phase_v_equal2.py && python code/phase_v_final.py && python paper/paper_numbers3.py     # final numbers
+bash code/phaseV.sh rates bge-small "qdrant weaviate chroma pgvector milvus" 14                      # rates of both repairs with the questions of every set (also: marco)
+UEF=203 RP=u203_ bash code/phaseV.sh rates marco weaviate 14                                          # the same in Weaviate with the uniform effort 203 (also: bge-small)
+python code/check_numbers.py && python code/check_numbers2.py             # independent check
 ```
 
-Each queue resumes where it stopped (finished files are skipped) and runs one engine container at a time. Run times on the host above: embeddings 2.4 h, BEIR engine runs about 2.5 h, NQ builds and searches about 7 h, answers about 3 h (3B models) and 2 h (7B).
-
-## To extend
-
-Add an engine by writing a class with `load(ids, X, build=None)` and `search(Q, k, ef=None)` in `code/engines.py`; add a generator by adding a GGUF path to `code/phaseF.sh`. All analysis scripts discover new result files by name.
-
-## Limitations
-
-Absolute throughput depends on the host and is only compared within an engine. Chroma's NQ passes above default search effort exceeded the 14 GB VM. Answer scoring follows NQ-Open (containment, EM, F1) and can miss paraphrased answers equally in all conditions.
+Products run one at a time in containers whose ports are bound to localhost. Every step resumes where it stopped.
 
 ## License
 
-Code: MIT. Data and results: CC BY 4.0. BEIR and NQ remain under their own licenses.
+Code: MIT. Data and results: CC BY 4.0. BEIR, Natural Questions, TriviaQA, PopQA and MS MARCO remain under their own licenses.

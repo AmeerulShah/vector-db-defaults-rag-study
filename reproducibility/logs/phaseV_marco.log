@@ -1,0 +1,428 @@
+vm default    Running    aarch64    6       10GiB     100GiB    docker     
+== Sun Dec 27 03:45:12 PST 2026 marco pgvector v1
+$VDB/code/../results/phaseV/marco__pgvector__v1: load 688s
+marco D {'mean': 7.675, 'p50': 5.653, 'p95': 20.439, 'p99': 30.831}
+marco threshold (10% quantile of best score on the calibration half) 0.712
+marco U128 {'mean': 13.151, 'p50': 10.742, 'p95': 27.485, 'p99': 43.462}
+marco U256 {'mean': 71.664, 'p50': 30.658, 'p95': 297.815, 'p99': 569.886}
+marco U512 {'mean': 84.497, 'p50': 32.526, 'p95': 270.677, 'p99': 1204.158}
+marco G {'mean': 6.784, 'p50': 3.42, 'p95': 28.024, 'p99': 51.933, 'flagged%': 9.47}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__pgvector__v1
+vp Up 20 minutes
+disk 55 GB
+== Sun Dec 27 04:06:08 PST 2026 marco qdrant v1
+$VDB/code/../results/phaseV/marco__qdrant__v1: load 511s
+marco D {'mean': 3.769, 'p50': 2.853, 'p95': 6.733, 'p99': 16.689}
+marco threshold (10% quantile of best score on the calibration half) 0.7379
+marco U128 {'mean': 4.478, 'p50': 3.148, 'p95': 9.267, 'p99': 22.089}
+marco U256 {'mean': 5.003, 'p50': 4.154, 'p95': 7.497, 'p99': 24.984}
+marco U512 {'mean': 6.891, 'p50': 5.726, 'p95': 9.53, 'p99': 35.039}
+marco G {'mean': 4.253, 'p50': 2.756, 'p95': 9.93, 'p99': 20.121, 'flagged%': 9.47}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__qdrant__v1
+vc Up 1 second
+vq Up 9 minutes
+disk 60 GB
+== Sun Dec 27 04:16:11 PST 2026 marco milvus v1
+2026-12-27 04:46:06,907 [WARNING][_recover]: Connection recovery failed (connection_manager.py:759)
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 419, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 2095, in get_loading_progress
+    response = self._stub.GetLoadingProgress(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_interceptor.py", line 276, in __call__
+    response, ignored_call = self._with_call(
+                             ^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_interceptor.py", line 331, in _with_call
+    return call.result(), call
+           ^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 447, in result
+    raise self
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_interceptor.py", line 314, in continuation
+    response, call = self._thunk(new_method).with_call(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1182, in with_call
+    return _end_unary_response_blocking(state, call, True, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Stream removed (Socket closed)"
+	debug_error_string = "UNAVAILABLE:Stream removed (Socket closed)"
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 270, in _wait_for_channel_ready
+    target_final_channel, target_stub = self._setup_identifier_interceptor(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 463, in _setup_identifier_interceptor
+    else self._internal_register(user, host, stub=target_stub, timeout=timeout)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 3511, in _internal_register
+    response = target_stub.Connect(request=req, timeout=kwargs.get("timeout"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:19530: Socket closed"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:19530: Socket closed"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 755, in _recover
+    managed.handler.reconnect(address=new_address, timeout=managed.connect_timeout)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 331, in reconnect
+    new_final_channel, new_stub = self._wait_for_channel_ready(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 277, in _wait_for_channel_ready
+    raise MilvusException(
+pymilvus.exceptions.MilvusException: <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>
+2026-12-27 04:46:07,378 [ERROR][_log_rpc_error]: RPC error: [get_loading_progress], <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>, <elapsed:18870.7ms>
+Traceback:
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 419, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 2095, in get_loading_progress
+    response = self._stub.GetLoadingProgress(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_interceptor.py", line 276, in __call__
+    response, ignored_call = self._with_call(
+                             ^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_interceptor.py", line 331, in _with_call
+    return call.result(), call
+           ^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 447, in result
+    raise self
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_interceptor.py", line 314, in continuation
+    response, call = self._thunk(new_method).with_call(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1182, in with_call
+    return _end_unary_response_blocking(state, call, True, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Stream removed (Socket closed)"
+	debug_error_string = "UNAVAILABLE:Stream removed (Socket closed)"
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 270, in _wait_for_channel_ready
+    target_final_channel, target_stub = self._setup_identifier_interceptor(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 463, in _setup_identifier_interceptor
+    else self._internal_register(user, host, stub=target_stub, timeout=timeout)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 3511, in _internal_register
+    response = target_stub.Connect(request=req, timeout=kwargs.get("timeout"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 1168, in __call__
+    return _end_unary_response_blocking(state, call, False, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/grpc/_channel.py", line 999, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:19530: Socket closed"
+	debug_error_string = "UNAVAILABLE:failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:19530: Socket closed"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 425, in handler
+    args[0]._on_rpc_error(e)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 580, in <lambda>
+    handler._on_rpc_error = lambda error: self.handle_error(handler, error)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 811, in handle_error
+    self._recover(managed)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 755, in _recover
+    managed.handler.reconnect(address=new_address, timeout=managed.connect_timeout)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 331, in reconnect
+    new_final_channel, new_stub = self._wait_for_channel_ready(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 277, in _wait_for_channel_ready
+    raise MilvusException(
+pymilvus.exceptions.MilvusException: <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>
+ (decorators.py:472)
+2026-12-27 04:46:07,383 [ERROR][_log_rpc_error]: RPC error: [wait_for_loading_collection], <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>, <elapsed:101808.2ms>
+Traceback:
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 456, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 419, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 1991, in wait_for_loading_collection
+    progress = self.get_loading_progress(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 521, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 425, in handler
+    args[0]._on_rpc_error(e)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 580, in <lambda>
+    handler._on_rpc_error = lambda error: self.handle_error(handler, error)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 811, in handle_error
+    self._recover(managed)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 755, in _recover
+    managed.handler.reconnect(address=new_address, timeout=managed.connect_timeout)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 331, in reconnect
+    new_final_channel, new_stub = self._wait_for_channel_ready(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 277, in _wait_for_channel_ready
+    raise MilvusException(
+pymilvus.exceptions.MilvusException: <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>
+ (decorators.py:472)
+2026-12-27 04:46:07,385 [ERROR][_log_rpc_error]: RPC error: [load_collection], <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>, <elapsed:101828.1ms>
+Traceback:
+Traceback (most recent call last):
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 456, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 419, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 1954, in load_collection
+    self.wait_for_loading_collection(
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 521, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 456, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 419, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 1991, in wait_for_loading_collection
+    progress = self.get_loading_progress(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 521, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 425, in handler
+    args[0]._on_rpc_error(e)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 580, in <lambda>
+    handler._on_rpc_error = lambda error: self.handle_error(handler, error)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 811, in handle_error
+    self._recover(managed)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 755, in _recover
+    managed.handler.reconnect(address=new_address, timeout=managed.connect_timeout)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 331, in reconnect
+    new_final_channel, new_stub = self._wait_for_channel_ready(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 277, in _wait_for_channel_ready
+    raise MilvusException(
+pymilvus.exceptions.MilvusException: <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>
+ (decorators.py:472)
+Traceback (most recent call last):
+  File "$VDB/code/run_guard.py", line 17, in <module>
+    else: e.load(ids,X,build=None)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/code/engines.py", line 113, in load
+    time.sleep(5); self.c.release_collection("bench"); self.c.load_collection("bench"); time.sleep(5)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/milvus_client/milvus_client.py", line 1061, in load_collection
+    conn.load_collection(
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 521, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 456, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 419, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 1954, in load_collection
+    self.wait_for_loading_collection(
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 521, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 456, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 419, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 1991, in wait_for_loading_collection
+    progress = self.get_loading_progress(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 521, in handler
+    raise e from e
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 518, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 565, in handler
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/decorators.py", line 425, in handler
+    args[0]._on_rpc_error(e)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 580, in <lambda>
+    handler._on_rpc_error = lambda error: self.handle_error(handler, error)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 811, in handle_error
+    self._recover(managed)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/connection_manager.py", line 755, in _recover
+    managed.handler.reconnect(address=new_address, timeout=managed.connect_timeout)
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 331, in reconnect
+    new_final_channel, new_stub = self._wait_for_channel_ready(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$VDB/venv/lib/python3.12/site-packages/pymilvus/client/grpc_handler.py", line 277, in _wait_for_channel_ready
+    raise MilvusException(
+pymilvus.exceptions.MilvusException: <MilvusException: (code=2, message=Fail connecting to server on 127.0.0.1:19530, illegal connection params or server unavailable)>
+vc Up 22 minutes
+vm Up 30 minutes
+disk 55 GB
+PHASEV_DONE marco pgvector qdrant milvus v1 Sun Dec 27 04:46:52 PST 2026
+vm default    Running    aarch64    6       10GiB     100GiB    docker     
+have pgvector
+have qdrant
+== Sun Dec 27 04:47:16 PST 2026 marco milvus v1
+$VDB/code/../results/phaseV/marco__milvus__v1: load 1714s
+marco D {'mean': 1.652, 'p50': 1.519, 'p95': 2.365, 'p99': 4.054}
+marco threshold (10% quantile of best score on the calibration half) 0.7373
+marco U128 {'mean': 3.557, 'p50': 3.105, 'p95': 4.867, 'p99': 12.464}
+marco U256 {'mean': 4.998, 'p50': 4.607, 'p95': 7.232, 'p99': 11.404}
+marco U512 {'mean': 8.208, 'p50': 7.006, 'p95': 13.684, 'p99': 34.026}
+marco G {'mean': 3.246, 'p50': 1.908, 'p95': 10.831, 'p99': 19.893, 'flagged%': 10.0}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__milvus__v1
+vm Up 29 minutes
+disk 41 GB
+PHASEV_DONE marco pgvector qdrant milvus v1 Sun Dec 27 05:17:13 PST 2026
+vm default    Running    aarch64    6       14GiB     100GiB    docker     
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+== Sun Dec 27 08:02:03 PST 2026 marco weaviate v1
+$VDB/code/../results/phaseV/marco__weaviate__v1: load 1230s
+marco D {'mean': 9.969, 'p50': 8.323, 'p95': 21.501, 'p99': 30.713}
+marco threshold (10% quantile of best score on the calibration half) 0.738
+marco U128 {'mean': 4.467, 'p50': 3.892, 'p95': 8.433, 'p99': 14.417}
+marco U256 {'mean': 6.179, 'p50': 5.851, 'p95': 9.811, 'p99': 13.561}
+marco U512 {'mean': 11.019, 'p50': 9.572, 'p95': 21.156, 'p99': 37.328}
+marco G {'mean': 7.225, 'p50': 4.557, 'p95': 25.53, 'p99': 38.945, 'flagged%': 9.57}
+  np.savez_compressed(fn+".npz",**out); json.dump(meta,open(fn+".json","w"),indent=1); os.path.exists(fn+".part.npz") and os.remove(fn+".part.npz"); print("GUARD_RUN_DONE",fn,flush=True)
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__weaviate__v1
+            Please make sure to close the connection using `client.close()`.
+vw Up 22 minutes
+disk 67 GB
+PHASEV_DONE marco weaviate v1 Sun Dec 27 08:24:57 PST 2026
+vm default    Running    aarch64    6       10GiB     100GiB    docker     
+== Sun Dec 27 09:54:00 PST 2026 marco chroma v1
+$VDB/code/../results/phaseV/marco__chroma__v1: load 3259s
+marco D {'mean': 3.022, 'p50': 2.551, 'p95': 5.115, 'p99': 8.527}
+marco threshold (10% quantile of best score on the calibration half) 0.7329
+marco U128 {'mean': 7.849, 'p50': 5.946, 'p95': 19.688, 'p99': 34.506}
+marco U256 {'mean': 4.741, 'p50': 4.131, 'p95': 8.242, 'p99': 15.365}
+marco EQ {'mean': 3.208, 'p50': 3.056, 'p95': 4.532, 'p99': 6.171}
+marco U512 {'mean': 8.948, 'p50': 7.392, 'p95': 17.412, 'p99': 31.798}
+marco G {'mean': 3.695, 'p50': 2.429, 'p95': 9.955, 'p99': 19.613, 'flagged%': 9.93}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__chroma__v1
+vc Up 55 minutes
+disk 59 GB
+PHASEV_DONE marco chroma v1 Sun Dec 27 10:50:04 PST 2026
+vm default    Running    aarch64    6       10GiB     100GiB    docker     
+== Sun Dec 27 14:00:37 PST 2026 marco pgvector v5
+$VDB/code/../results/phaseV/marco__pgvector__v5: load 2268s
+marco D {'mean': 193.187, 'p50': 140.028, 'p95': 541.656, 'p99': 891.443}
+marco threshold (10% quantile of best score on the calibration half) 0.7167
+marco EQ {'mean': 306.446, 'p50': 229.742, 'p95': 792.196, 'p99': 1266.9}
+marco U512 {'mean': 243.136, 'p50': 69.708, 'p95': 1092.967, 'p99': 2331.916}
+marco MX {'mean': 31.546, 'p50': 19.875, 'p95': 92.454, 'p99': 199.044}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__pgvector__v5
+vp Up About an hour
+disk 57 GB
+== Sun Dec 27 15:22:05 PST 2026 marco qdrant v5
+$VDB/code/../results/phaseV/marco__qdrant__v5: load 566s
+marco D {'mean': 5.968, 'p50': 3.385, 'p95': 18.785, 'p99': 34.438}
+marco threshold (10% quantile of best score on the calibration half) 0.7383
+marco EQ {'mean': 5.289, 'p50': 4.035, 'p95': 11.576, 'p99': 20.58}
+marco U512 {'mean': 8.622, 'p50': 6.266, 'p95': 17.273, 'p99': 60.08}
+marco MX {'mean': 4.456, 'p50': 3.821, 'p95': 7.529, 'p99': 15.831}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__qdrant__v5
+vq Up 11 minutes
+disk 59 GB
+PHASEV_DONE marco pgvector qdrant v5 Sun Dec 27 15:33:32 PST 2026
+vm default    Running    aarch64    6       14GiB     100GiB    docker     
+== Sun Dec 27 17:51:53 PST 2026 marco milvus v5
+$VDB/code/../results/phaseV/marco__milvus__v5: load 638s
+marco D {'mean': 6.929, 'p50': 4.694, 'p95': 13.835, 'p99': 56.034}
+marco threshold (10% quantile of best score on the calibration half) 0.74
+marco EQ {'mean': 8.303, 'p50': 7.961, 'p95': 11.021, 'p99': 14.625}
+marco U512 {'mean': 28.441, 'p50': 22.849, 'p95': 35.516, 'p99': 168.956}
+marco MX {'mean': 7.173, 'p50': 6.353, 'p95': 10.256, 'p99': 19.078}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__milvus__v5
+vm Up 13 minutes
+disk 49 GB
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+== Sun Dec 27 18:05:25 PST 2026 marco weaviate v5
+$VDB/code/../results/phaseV/marco__weaviate__v5: load 1546s
+marco D {'mean': 11.337, 'p50': 9.311, 'p95': 23.507, 'p99': 35.029}
+marco threshold (10% quantile of best score on the calibration half) 0.7374
+marco EQ {'mean': 10.172, 'p50': 8.716, 'p95': 21.78, 'p99': 33.089}
+marco U512 {'mean': 15.588, 'p50': 12.386, 'p95': 35.728, 'p99': 59.945}
+marco MX {'mean': 10.673, 'p50': 8.398, 'p95': 25.168, 'p99': 35.803}
+  np.savez_compressed(fn+".npz",**out); json.dump(meta,open(fn+".json","w"),indent=1); os.path.exists(fn+".part.npz") and os.remove(fn+".part.npz"); print("GUARD_RUN_DONE",fn,flush=True)
+GUARD_RUN_DONE $VDB/code/../results/phaseV/marco__weaviate__v5
+            Please make sure to close the connection using `client.close()`.
+vw Up 28 minutes
+disk 63 GB
+PHASEV_DONE marco milvus weaviate v5 Sun Dec 27 18:34:05 PST 2026

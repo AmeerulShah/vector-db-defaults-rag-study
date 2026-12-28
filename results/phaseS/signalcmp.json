@@ -1,0 +1,232 @@
+{
+ "qdrant": {
+  "best score": [
+   0.881,
+   0.989
+  ],
+  "mean of 10 scores": [
+   0.944,
+   0.987
+  ],
+  "10th score": [
+   0.933,
+   0.976
+  ],
+  "spread best-10th": [
+   0.58,
+   0.83
+  ],
+  "standard deviation": [
+   0.593,
+   0.834
+  ],
+  "best score minus sample mean": [
+   0.863,
+   0.992
+  ],
+  "best score in sample SDs": [
+   0.807,
+   0.958
+  ],
+  "best score minus sample top-10": [
+   0.77,
+   0.953
+  ],
+  "shortfall vs extrapolated maximum": [
+   0.823,
+   0.967
+  ],
+  "coherence of returned passages": [
+   0.914,
+   0.769
+  ],
+  "disagreement with a second search (other effort)": [
+   0.977,
+   0.987
+  ]
+ },
+ "weaviate": {
+  "best score": [
+   0.954,
+   0.994
+  ],
+  "mean of 10 scores": [
+   0.977,
+   0.988
+  ],
+  "10th score": [
+   0.959,
+   0.975
+  ],
+  "spread best-10th": [
+   0.792,
+   0.924
+  ],
+  "standard deviation": [
+   0.8,
+   0.932
+  ],
+  "best score minus sample mean": [
+   0.933,
+   0.995
+  ],
+  "best score in sample SDs": [
+   0.918,
+   0.985
+  ],
+  "best score minus sample top-10": [
+   0.906,
+   0.997
+  ],
+  "shortfall vs extrapolated maximum": [
+   0.922,
+   0.986
+  ],
+  "coherence of returned passages": [
+   0.865,
+   0.79
+  ],
+  "disagreement with a second search (other effort)": [
+   0.879,
+   0.928
+  ]
+ },
+ "chroma": {
+  "best score": [
+   0.945,
+   0.986
+  ],
+  "mean of 10 scores": [
+   0.972,
+   0.973
+  ],
+  "10th score": [
+   0.95,
+   0.948
+  ],
+  "spread best-10th": [
+   0.796,
+   0.873
+  ],
+  "standard deviation": [
+   0.804,
+   0.875
+  ],
+  "best score minus sample mean": [
+   0.943,
+   0.988
+  ],
+  "best score in sample SDs": [
+   0.927,
+   0.976
+  ],
+  "best score minus sample top-10": [
+   0.918,
+   0.985
+  ],
+  "shortfall vs extrapolated maximum": [
+   0.931,
+   0.981
+  ],
+  "coherence of returned passages": [
+   0.871,
+   0.791
+  ],
+  "disagreement with a second search (other effort)": [
+   0.888,
+   0.968
+  ]
+ },
+ "pgvector": {
+  "best score": [
+   0.958,
+   0.985
+  ],
+  "mean of 10 scores": [
+   0.969,
+   0.977
+  ],
+  "10th score": [
+   0.948,
+   0.962
+  ],
+  "spread best-10th": [
+   0.771,
+   0.862
+  ],
+  "standard deviation": [
+   0.775,
+   0.862
+  ],
+  "best score minus sample mean": [
+   0.95,
+   0.983
+  ],
+  "best score in sample SDs": [
+   0.941,
+   0.976
+  ],
+  "best score minus sample top-10": [
+   0.931,
+   0.982
+  ],
+  "shortfall vs extrapolated maximum": [
+   0.945,
+   0.978
+  ],
+  "coherence of returned passages": [
+   0.852,
+   0.829
+  ],
+  "disagreement with a second search (other effort)": [
+   0.916,
+   0.937
+  ]
+ },
+ "milvus": {
+  "best score": [
+   0.904,
+   0.984
+  ],
+  "mean of 10 scores": [
+   0.958,
+   0.976
+  ],
+  "10th score": [
+   0.945,
+   0.962
+  ],
+  "spread best-10th": [
+   0.599,
+   0.826
+  ],
+  "standard deviation": [
+   0.607,
+   0.816
+  ],
+  "best score minus sample mean": [
+   0.873,
+   0.979
+  ],
+  "best score in sample SDs": [
+   0.851,
+   0.969
+  ],
+  "best score minus sample top-10": [
+   0.804,
+   0.961
+  ],
+  "shortfall vs extrapolated maximum": [
+   0.86,
+   0.976
+  ],
+  "coherence of returned passages": [
+   0.925,
+   0.931
+  ],
+  "disagreement with a second search (other effort)": [
+   0.99,
+   0.999
+  ]
+ }
+}

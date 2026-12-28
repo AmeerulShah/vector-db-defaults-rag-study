@@ -1,0 +1,266 @@
+{
+ "first five": {
+  "qdrant": {
+   "loss": 0.7169253510716925,
+   "0": {
+    "n": 22,
+    "share %": 0.3252032520325203,
+    "acc exact": 67.04545454545455,
+    "acc default": 4.545454545454546,
+    "share of the loss %": 28.350515463917525
+   },
+   "1-2": {
+    "n": 51,
+    "share %": 0.753880266075388,
+    "acc exact": 46.568627450980394,
+    "acc default": 22.54901960784314,
+    "share of the loss %": 25.257731958762886
+   },
+   "3-4": {
+    "n": 334,
+    "share %": 4.937176644493717,
+    "acc exact": 54.191616766467064,
+    "acc default": 47.455089820359284,
+    "share of the loss %": 46.391752577319586
+   },
+   "5": {
+    "n": 6358,
+    "share %": 93.98373983739837,
+    "acc exact": 55.752595155709336,
+    "acc default": 55.752595155709336,
+    "share of the loss %": -0.0
+   },
+   "failures (ten) whose first five passages are unchanged %": 0.0,
+   "failures (ten) that lose at least three of the first five %": 83.5820895522388,
+   "questions whose first five changed %": 6.3118994826311905
+  },
+  "weaviate": {
+   "loss": 0.7982261640798226,
+   "0": {
+    "n": 25,
+    "share %": 0.36954915003695493,
+    "acc exact": 69.0,
+    "acc default": 0.0,
+    "share of the loss %": 31.944444444444443
+   },
+   "1-2": {
+    "n": 56,
+    "share %": 0.827790096082779,
+    "acc exact": 54.01785714285714,
+    "acc default": 18.303571428571427,
+    "share of the loss %": 37.03703703703704
+   },
+   "3-4": {
+    "n": 364,
+    "share %": 5.380635624538064,
+    "acc exact": 54.670329670329664,
+    "acc default": 50.06868131868132,
+    "share of the loss %": 31.01851851851852
+   },
+   "5": {
+    "n": 6320,
+    "share %": 93.4220251293422,
+    "acc exact": 55.660601265822784,
+    "acc default": 55.660601265822784,
+    "share of the loss %": -0.0
+   },
+   "failures (ten) whose first five passages are unchanged %": 0.0,
+   "failures (ten) that lose at least three of the first five %": 90.0,
+   "questions whose first five changed %": 6.917960088691796
+  },
+  "chroma": {
+   "loss": 1.4523281596452329,
+   "0": {
+    "n": 76,
+    "share %": 1.123429416112343,
+    "acc exact": 72.69736842105263,
+    "acc default": 1.3157894736842104,
+    "share of the loss %": 55.216284987277355
+   },
+   "1-2": {
+    "n": 69,
+    "share %": 1.0199556541019956,
+    "acc exact": 52.53623188405797,
+    "acc default": 15.217391304347828,
+    "share of the loss %": 26.208651399491096
+   },
+   "3-4": {
+    "n": 335,
+    "share %": 4.951958610495196,
+    "acc exact": 47.08955223880597,
+    "acc default": 41.64179104477612,
+    "share of the loss %": 18.575063613231553
+   },
+   "5": {
+    "n": 6285,
+    "share %": 92.90465631929047,
+    "acc exact": 55.92680986475735,
+    "acc default": 55.92680986475735,
+    "share of the loss %": -0.0
+   },
+   "failures (ten) whose first five passages are unchanged %": 0.0,
+   "failures (ten) that lose at least three of the first five %": 91.7910447761194,
+   "questions whose first five changed %": 7.5388026607538805
+  },
+  "pgvector": {
+   "loss": 4.042867701404287,
+   "0": {
+    "n": 289,
+    "share %": 4.271988174427198,
+    "acc exact": 63.4083044982699,
+    "acc default": 1.7301038062283738,
+    "share of the loss %": 65.17367458866545
+   },
+   "1-2": {
+    "n": 181,
+    "share %": 2.675535846267554,
+    "acc exact": 50.41436464088398,
+    "acc default": 14.088397790055248,
+    "share of the loss %": 24.04021937842779
+   },
+   "3-4": {
+    "n": 525,
+    "share %": 7.760532150776053,
+    "acc exact": 46.95238095238095,
+    "acc default": 41.333333333333336,
+    "share of the loss %": 10.786106032906764
+   },
+   "5": {
+    "n": 5770,
+    "share %": 85.2919438285292,
+    "acc exact": 56.20883882149047,
+    "acc default": 56.20883882149047,
+    "share of the loss %": -0.0
+   },
+   "failures (ten) whose first five passages are unchanged %": 0.0,
+   "failures (ten) that lose at least three of the first five %": 90.85106382978724,
+   "questions whose first five changed %": 14.974131559497414
+  },
+  "milvus": {
+   "loss": 2.3466371027346637,
+   "0": {
+    "n": 78,
+    "share %": 1.1529933481152994,
+    "acc exact": 69.23076923076923,
+    "acc default": 5.128205128205128,
+    "share of the loss %": 31.496062992125985
+   },
+   "1-2": {
+    "n": 177,
+    "share %": 2.616407982261641,
+    "acc exact": 57.20338983050848,
+    "acc default": 18.07909604519774,
+    "share of the loss %": 43.62204724409449
+   },
+   "3-4": {
+    "n": 824,
+    "share %": 12.180339985218035,
+    "acc exact": 50.970873786407765,
+    "acc default": 46.17718446601942,
+    "share of the loss %": 24.881889763779526
+   },
+   "5": {
+    "n": 5686,
+    "share %": 84.05025868440502,
+    "acc exact": 56.085121350685895,
+    "acc default": 56.085121350685895,
+    "share of the loss %": -0.0
+   },
+   "failures (ten) whose first five passages are unchanged %": 0.7633587786259541,
+   "failures (ten) that lose at least three of the first five %": 81.67938931297711,
+   "questions whose first five changed %": 16.348854397634884
+  }
+ },
+ "answerable": {
+  "bge-small|nq|qdrant": {
+   "n answerable": 2072,
+   "failures, answerable %": 0.6756756756756757,
+   "failures, others %": 1.0144927536231882,
+   "complete misses, answerable %": 0.14478764478764478
+  },
+  "bge-small|nq|weaviate": {
+   "n answerable": 2072,
+   "failures, answerable %": 0.8687258687258688,
+   "failures, others %": 1.3768115942028984,
+   "complete misses, answerable %": 0.2413127413127413
+  },
+  "bge-small|nq|chroma": {
+   "n answerable": 2072,
+   "failures, answerable %": 1.833976833976834,
+   "failures, others %": 2.8260869565217392,
+   "complete misses, answerable %": 0.5791505791505791
+  },
+  "bge-small|nq|pgvector": {
+   "n answerable": 2072,
+   "failures, answerable %": 6.901544401544402,
+   "failures, others %": 9.420289855072465,
+   "complete misses, answerable %": 2.9922779922779923
+  },
+  "bge-small|nq|milvus": {
+   "n answerable": 2072,
+   "failures, answerable %": 3.523166023166023,
+   "failures, others %": 4.782608695652174,
+   "complete misses, answerable %": 0.6756756756756757
+  },
+  "bge-small|triviaqa|qdrant": {
+   "n answerable": 2058,
+   "failures, answerable %": 1.2147716229348884,
+   "failures, others %": 2.335456475583864,
+   "complete misses, answerable %": 0.0
+  },
+  "bge-small|triviaqa|weaviate": {
+   "n answerable": 2058,
+   "failures, answerable %": 1.2147716229348884,
+   "failures, others %": 5.520169851380043,
+   "complete misses, answerable %": 0.0
+  },
+  "bge-small|triviaqa|chroma": {
+   "n answerable": 2058,
+   "failures, answerable %": 3.2555879494655007,
+   "failures, others %": 9.129511677282377,
+   "complete misses, answerable %": 0.24295432458697766
+  },
+  "bge-small|triviaqa|pgvector": {
+   "n answerable": 2058,
+   "failures, answerable %": 10.689990281827017,
+   "failures, others %": 20.488322717622083,
+   "complete misses, answerable %": 1.5063168124392614
+  },
+  "bge-small|triviaqa|milvus": {
+   "n answerable": 2058,
+   "failures, answerable %": 5.782312925170068,
+   "failures, others %": 12.845010615711253,
+   "complete misses, answerable %": 0.1457725947521866
+  },
+  "bge-small|popqa|qdrant": {
+   "n answerable": 999,
+   "failures, answerable %": 5.7057057057057055,
+   "failures, others %": 8.79560219890055,
+   "complete misses, answerable %": 0.10010010010010009
+  },
+  "bge-small|popqa|weaviate": {
+   "n answerable": 999,
+   "failures, answerable %": 8.208208208208207,
+   "failures, others %": 12.343828085957021,
+   "complete misses, answerable %": 0.8008008008008007
+  },
+  "bge-small|popqa|chroma": {
+   "n answerable": 999,
+   "failures, answerable %": 14.114114114114114,
+   "failures, others %": 24.18790604697651,
+   "complete misses, answerable %": 1.4014014014014013
+  },
+  "bge-small|popqa|pgvector": {
+   "n answerable": 999,
+   "failures, answerable %": 28.72872872872873,
+   "failures, others %": 45.627186406796596,
+   "complete misses, answerable %": 4.404404404404405
+  },
+  "bge-small|popqa|milvus": {
+   "n answerable": 999,
+   "failures, answerable %": 16.216216216216218,
+   "failures, others %": 26.786606696651678,
+   "complete misses, answerable %": 0.8008008008008007
+  }
+ }
+}

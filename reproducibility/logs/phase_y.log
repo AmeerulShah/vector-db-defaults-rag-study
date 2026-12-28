@@ -1,0 +1,23 @@
+== 2026-12-27 01:14:37 engines bge-small pgvector qdrant v2 9
+== 2026-12-27 03:35:34 engines bge-small pgvector qdrant v2 9
+== 2026-12-27 03:35:47 engines done bge-small pgvector qdrant v2 9
+== 2026-12-27 03:35:47 phase_t_mech.py minilm 16 64 0
+popqa swept
+MECH_DONE minilm_M16_efc64_b0 {'nq_ef10': 341.3, 'nq_ef20': 463.2, 'nq_ef40': 677.6, 'nq_ef64': 915.5, 'nq_ef100': 1260.5, 'nq_ef128': 1521.9, 'nq_ef256': 2680.8, 'nq_ef512': 4934.0, 'nq_ef1024': 9269.7, 'nq_ef2048': 17423.7, 'triviaqa_ef10': 369.2, 'triviaqa_ef20': 513.4, 'triviaqa_ef40': 760.3, 'triviaqa_ef64': 1036.1, 'triviaqa_ef100': 1431.6, 'triviaqa_ef128': 1731.2, 'triviaqa_ef256': 3041.9, 'triviaqa_ef512': 5524.9, 'triviaqa_ef1024': 10120.4, 'triviaqa_ef2048': 18548.7, 'popqa_ef10': 411.4, 'popqa_ef20': 587.6, 'popqa_ef40': 888.1, 'popqa_ef64': 1220.2, 'popqa_ef100': 1696.2, 'popqa_ef128': 2055.2, 'popqa_ef256': 3657.6, 'popqa_ef512': 6774.3, 'popqa_ef1024': 12655.6, 'popqa_ef2048': 23405.6}
+== 2026-12-27 03:40:10 phase_t_mech.py minilm 16 64 1
+popqa swept
+MECH_DONE minilm_M16_efc64_b1 {'nq_ef10': 338.7, 'nq_ef20': 457.0, 'nq_ef40': 669.0, 'nq_ef64': 908.4, 'nq_ef100': 1253.7, 'nq_ef128': 1513.2, 'nq_ef256': 2678.8, 'nq_ef512': 4936.6, 'nq_ef1024': 9271.3, 'nq_ef2048': 17422.7, 'triviaqa_ef10': 371.0, 'triviaqa_ef20': 511.2, 'triviaqa_ef40': 760.3, 'triviaqa_ef64': 1035.7, 'triviaqa_ef100': 1429.2, 'triviaqa_ef128': 1728.2, 'triviaqa_ef256': 3043.7, 'triviaqa_ef512': 5522.0, 'triviaqa_ef1024': 10117.6, 'triviaqa_ef2048': 18557.3, 'popqa_ef10': 403.8, 'popqa_ef20': 579.1, 'popqa_ef40': 878.0, 'popqa_ef64': 1208.2, 'popqa_ef100': 1678.6, 'popqa_ef128': 2040.8, 'popqa_ef256': 3649.2, 'popqa_ef512': 6770.0, 'popqa_ef1024': 12665.2, 'popqa_ef2048': 23427.8}
+== 2026-12-27 03:42:04 phase_t_mech.py minilm 16 64 2
+popqa swept
+MECH_DONE minilm_M16_efc64_b2 {'nq_ef10': 340.9, 'nq_ef20': 463.4, 'nq_ef40': 678.8, 'nq_ef64': 920.5, 'nq_ef100': 1263.0, 'nq_ef128': 1523.9, 'nq_ef256': 2686.4, 'nq_ef512': 4940.8, 'nq_ef1024': 9275.3, 'nq_ef2048': 17417.5, 'triviaqa_ef10': 370.5, 'triviaqa_ef20': 513.3, 'triviaqa_ef40': 758.1, 'triviaqa_ef64': 1033.3, 'triviaqa_ef100': 1427.6, 'triviaqa_ef128': 1726.4, 'triviaqa_ef256': 3044.2, 'triviaqa_ef512': 5518.2, 'triviaqa_ef1024': 10120.5, 'triviaqa_ef2048': 18546.5, 'popqa_ef10': 407.3, 'popqa_ef20': 585.0, 'popqa_ef40': 879.5, 'popqa_ef64': 1206.5, 'popqa_ef100': 1682.0, 'popqa_ef128': 2039.1, 'popqa_ef256': 3651.8, 'popqa_ef512': 6771.5, 'popqa_ef1024': 12660.3, 'popqa_ef2048': 23417.3}
+== 2026-12-27 03:44:52 engines marco pgvector qdrant milvus v1 10
+== 2026-12-27 04:46:56 engines marco pgvector qdrant milvus v1 10
+== 2026-12-27 05:17:13 engines done marco pgvector qdrant milvus v1 10
+== 2026-12-27 05:17:13 equal cost pgvector qdrant milvus chroma 10
+== 2026-12-27 06:46:15 equal cost weaviate milvus 14
+== 2026-12-27 07:46:26 equal cost done weaviate milvus 14
+== 2026-12-27 07:46:26 waiting for the answers to the equal-cost lists
+== 2026-12-27 08:01:26 answers done (0 left)
+== 2026-12-27 08:01:26 engines marco weaviate v1 14
+== 2026-12-27 08:24:57 engines done marco weaviate v1 14
+== 2026-12-27 08:24:57 engines minilm pgvector qdrant milvus v1 14

@@ -1,0 +1,662 @@
+{
+ "n_queries": 3452,
+ "n_with_answers": 2255,
+ "exact_accuracy_per_model": [
+  52.5,
+  57.1,
+  57.2,
+  55.8
+ ],
+ "qdrant": {
+  "recall": 0.974,
+  "zero_pct": 0.14,
+  "fail_pct": 1.3,
+  "near_pct": 11.5,
+  "perfect_pct": 87.2,
+  "loss_pts_ci": [
+   -0.72,
+   -1.16,
+   -0.3
+  ],
+  "zero: share%, acc exact%, acc default%, contribution pts": [
+   0.18,
+   62.5,
+   0.0,
+   -0.11
+  ],
+  "part: share%, acc exact%, acc default%, contribution pts": [
+   1.2,
+   63.9,
+   37.0,
+   -0.32
+  ],
+  "near: share%, acc exact%, acc default%, contribution pts": [
+   10.38,
+   57.1,
+   54.3,
+   -0.29
+  ],
+  "perfect: share%, acc exact%, acc default%, contribution pts": [
+   88.25,
+   55.4,
+   55.4,
+   0.0
+  ],
+  "guard5 loss_ci": [
+   -0.11,
+   -0.38,
+   0.14
+  ],
+  "guard5 fail%,zero%,recall": [
+   0.55,
+   0.0,
+   0.982
+  ],
+  "guard10 loss_ci": [
+   -0.04,
+   -0.27,
+   0.18
+  ],
+  "guard10 fail%,zero%,recall": [
+   0.43,
+   0.0,
+   0.984
+  ],
+  "guard15 loss_ci": [
+   0.01,
+   -0.17,
+   0.21
+  ],
+  "guard15 fail%,zero%,recall": [
+   0.32,
+   0.0,
+   0.986
+  ],
+  "guard20 loss_ci": [
+   0.01,
+   -0.17,
+   0.2
+  ],
+  "guard20 fail%,zero%,recall": [
+   0.26,
+   0.0,
+   0.987
+  ],
+  "uniform ef40 loss_ci": [
+   -1.47,
+   -2.1,
+   -0.88
+  ],
+  "uniform ef64 loss_ci": [
+   -1.14,
+   -1.65,
+   -0.65
+  ],
+  "uniform ef128 loss_ci": [
+   -0.48,
+   -0.85,
+   -0.12
+  ],
+  "uniform ef256 loss_ci": [
+   -0.11,
+   -0.32,
+   0.07
+  ],
+  "uniform ef512 loss_ci": [
+   0.04,
+   -0.11,
+   0.21
+  ]
+ },
+ "weaviate": {
+  "recall": 0.972,
+  "zero_pct": 0.35,
+  "fail_pct": 1.1,
+  "near_pct": 12.7,
+  "perfect_pct": 86.2,
+  "loss_pts_ci": [
+   -0.85,
+   -1.29,
+   -0.45
+  ],
+  "zero: share%, acc exact%, acc default%, contribution pts": [
+   0.18,
+   81.2,
+   0.0,
+   -0.14
+  ],
+  "part: share%, acc exact%, acc default%, contribution pts": [
+   0.67,
+   60.0,
+   5.0,
+   -0.37
+  ],
+  "near: share%, acc exact%, acc default%, contribution pts": [
+   12.24,
+   57.8,
+   55.0,
+   -0.34
+  ],
+  "perfect: share%, acc exact%, acc default%, contribution pts": [
+   86.92,
+   55.3,
+   55.3,
+   0.0
+  ],
+  "guard5 loss_ci": [
+   -0.27,
+   -0.54,
+   -0.02
+  ],
+  "guard5 fail%,zero%,recall": [
+   0.26,
+   0.0,
+   0.982
+  ],
+  "guard10 loss_ci": [
+   -0.24,
+   -0.5,
+   -0.01
+  ],
+  "guard10 fail%,zero%,recall": [
+   0.2,
+   0.0,
+   0.984
+  ],
+  "guard15 loss_ci": [
+   -0.24,
+   -0.5,
+   -0.01
+  ],
+  "guard15 fail%,zero%,recall": [
+   0.2,
+   0.0,
+   0.985
+  ],
+  "guard20 loss_ci": [
+   -0.24,
+   -0.5,
+   -0.01
+  ],
+  "guard20 fail%,zero%,recall": [
+   0.2,
+   0.0,
+   0.986
+  ],
+  "uniform ef40 loss_ci": [
+   -1.64,
+   -2.23,
+   -1.08
+  ],
+  "uniform ef64 loss_ci": [
+   -1.08,
+   -1.57,
+   -0.6
+  ],
+  "uniform ef128 loss_ci": [
+   -0.74,
+   -1.15,
+   -0.37
+  ],
+  "uniform ef256 loss_ci": [
+   -0.21,
+   -0.47,
+   0.01
+  ],
+  "uniform ef512 loss_ci": [
+   -0.19,
+   -0.39,
+   -0.02
+  ]
+ },
+ "chroma": {
+  "recall": 0.961,
+  "zero_pct": 0.87,
+  "fail_pct": 2.38,
+  "near_pct": 13.5,
+  "perfect_pct": 84.2,
+  "loss_pts_ci": [
+   -1.43,
+   -1.95,
+   -0.95
+  ],
+  "zero: share%, acc exact%, acc default%, contribution pts": [
+   0.84,
+   84.2,
+   2.6,
+   -0.69
+  ],
+  "part: share%, acc exact%, acc default%, contribution pts": [
+   1.29,
+   55.2,
+   15.5,
+   -0.51
+  ],
+  "near: share%, acc exact%, acc default%, contribution pts": [
+   13.08,
+   53.1,
+   51.3,
+   -0.23
+  ],
+  "perfect: share%, acc exact%, acc default%, contribution pts": [
+   84.79,
+   55.8,
+   55.8,
+   0.0
+  ],
+  "guard5 loss_ci": [
+   -0.35,
+   -0.65,
+   -0.09
+  ],
+  "guard5 fail%,zero%,recall": [
+   0.58,
+   0.06,
+   0.977
+  ],
+  "guard10 loss_ci": [
+   -0.24,
+   -0.51,
+   -0.01
+  ],
+  "guard10 fail%,zero%,recall": [
+   0.46,
+   0.0,
+   0.981
+  ],
+  "guard15 loss_ci": [
+   -0.21,
+   -0.47,
+   0.01
+  ],
+  "guard15 fail%,zero%,recall": [
+   0.43,
+   0.0,
+   0.982
+  ],
+  "guard20 loss_ci": [
+   -0.2,
+   -0.45,
+   0.02
+  ],
+  "guard20 fail%,zero%,recall": [
+   0.41,
+   0.0,
+   0.983
+  ],
+  "uniform ef128 loss_ci": [
+   -0.99,
+   -1.45,
+   -0.57
+  ],
+  "uniform ef512 loss_ci": [
+   -0.14,
+   -0.37,
+   0.04
+  ]
+ },
+ "pgvector": {
+  "recall": 0.906,
+  "zero_pct": 3.1,
+  "fail_pct": 7.79,
+  "near_pct": 18.8,
+  "perfect_pct": 73.4,
+  "loss_pts_ci": [
+   -4.49,
+   -5.38,
+   -3.65
+  ],
+  "zero: share%, acc exact%, acc default%, contribution pts": [
+   3.41,
+   66.9,
+   1.3,
+   -2.24
+  ],
+  "part: share%, acc exact%, acc default%, contribution pts": [
+   4.04,
+   54.7,
+   14.0,
+   -1.64
+  ],
+  "near: share%, acc exact%, acc default%, contribution pts": [
+   18.94,
+   53.0,
+   49.8,
+   -0.61
+  ],
+  "perfect: share%, acc exact%, acc default%, contribution pts": [
+   73.61,
+   55.9,
+   55.9,
+   0.0
+  ],
+  "guard5 loss_ci": [
+   -2.08,
+   -2.73,
+   -1.49
+  ],
+  "guard5 fail%,zero%,recall": [
+   3.79,
+   0.7,
+   0.94
+  ],
+  "guard10 loss_ci": [
+   -0.81,
+   -1.26,
+   -0.39
+  ],
+  "guard10 fail%,zero%,recall": [
+   1.62,
+   0.17,
+   0.961
+  ],
+  "guard15 loss_ci": [
+   -0.52,
+   -0.93,
+   -0.14
+  ],
+  "guard15 fail%,zero%,recall": [
+   1.13,
+   0.06,
+   0.968
+  ],
+  "guard20 loss_ci": [
+   -0.34,
+   -0.7,
+   -0.02
+  ],
+  "guard20 fail%,zero%,recall": [
+   0.84,
+   0.06,
+   0.972
+  ],
+  "uniform ef40 loss_ci": [
+   -3.95,
+   -4.78,
+   -3.15
+  ],
+  "uniform ef64 loss_ci": [
+   -2.8,
+   -3.53,
+   -2.14
+  ],
+  "uniform ef128 loss_ci": [
+   -1.61,
+   -2.15,
+   -1.11
+  ],
+  "uniform ef256 loss_ci": [
+   -0.72,
+   -1.11,
+   -0.38
+  ],
+  "uniform ef512 loss_ci": [
+   -0.22,
+   -0.49,
+   0.0
+  ]
+ },
+ "milvus": {
+  "recall": 0.93,
+  "zero_pct": 0.41,
+  "fail_pct": 4.06,
+  "near_pct": 26.5,
+  "perfect_pct": 69.4,
+  "loss_pts_ci": [
+   -2.11,
+   -2.77,
+   -1.46
+  ],
+  "zero: share%, acc exact%, acc default%, contribution pts": [
+   0.44,
+   65.0,
+   0.0,
+   -0.29
+  ],
+  "part: share%, acc exact%, acc default%, contribution pts": [
+   3.5,
+   65.2,
+   30.1,
+   -1.23
+  ],
+  "near: share%, acc exact%, acc default%, contribution pts": [
+   25.81,
+   54.6,
+   52.3,
+   -0.59
+  ],
+  "perfect: share%, acc exact%, acc default%, contribution pts": [
+   70.24,
+   55.5,
+   55.5,
+   0.0
+  ],
+  "guard5 loss_ci": [
+   -0.75,
+   -1.21,
+   -0.31
+  ],
+  "guard5 fail%,zero%,recall": [
+   1.74,
+   0.03,
+   0.951
+  ],
+  "guard10 loss_ci": [
+   -0.41,
+   -0.8,
+   -0.03
+  ],
+  "guard10 fail%,zero%,recall": [
+   1.16,
+   0.0,
+   0.96
+  ],
+  "guard15 loss_ci": [
+   -0.27,
+   -0.62,
+   0.06
+  ],
+  "guard15 fail%,zero%,recall": [
+   0.87,
+   0.0,
+   0.966
+  ],
+  "guard20 loss_ci": [
+   -0.17,
+   -0.48,
+   0.13
+  ],
+  "guard20 fail%,zero%,recall": [
+   0.81,
+   0.0,
+   0.97
+  ],
+  "uniform ef40 loss_ci": [
+   -0.82,
+   -1.21,
+   -0.44
+  ],
+  "uniform ef64 loss_ci": [
+   -0.58,
+   -0.9,
+   -0.28
+  ],
+  "uniform ef128 loss_ci": [
+   -0.23,
+   -0.47,
+   -0.03
+  ],
+  "uniform ef256 loss_ci": [
+   -0.07,
+   -0.19,
+   0.03
+  ],
+  "uniform ef512 loss_ci": [
+   -0.02,
+   -0.11,
+   0.04
+  ]
+ },
+ "guard10_vs_default_mcnemar": [
+  [
+   "qdrant",
+   "qwen25-3b",
+   18,
+   2,
+   0.0004024505615234375,
+   0.0028171539306640625
+  ],
+  [
+   "qdrant",
+   "qwen25-7b",
+   20,
+   4,
+   0.001543879508972168,
+   0.00771939754486084
+  ],
+  [
+   "qdrant",
+   "llama32-3b",
+   17,
+   3,
+   0.0025768280029296875,
+   0.01030731201171875
+  ],
+  [
+   "qdrant",
+   "phi4-mini",
+   19,
+   4,
+   0.002599477767944336,
+   0.01030731201171875
+  ],
+  [
+   "weaviate",
+   "qwen25-3b",
+   16,
+   3,
+   0.004425048828125,
+   0.01030731201171875
+  ],
+  [
+   "weaviate",
+   "qwen25-7b",
+   17,
+   3,
+   0.0025768280029296875,
+   0.01030731201171875
+  ],
+  [
+   "weaviate",
+   "llama32-3b",
+   16,
+   1,
+   0.000274658203125,
+   0.002197265625
+  ],
+  [
+   "weaviate",
+   "phi4-mini",
+   14,
+   1,
+   0.0009765625,
+   0.005859375
+  ],
+  [
+   "chroma",
+   "qwen25-3b",
+   27,
+   3,
+   8.430331945419312e-06,
+   7.58729875087738e-05
+  ],
+  [
+   "chroma",
+   "qwen25-7b",
+   32,
+   3,
+   4.176981747150421e-07,
+   5.012378096580505e-06
+  ],
+  [
+   "chroma",
+   "llama32-3b",
+   33,
+   4,
+   1.0843941709026694e-06,
+   1.1928335879929364e-05
+  ],
+  [
+   "chroma",
+   "phi4-mini",
+   27,
+   2,
+   1.6242265701293945e-06,
+   1.6242265701293945e-05
+  ],
+  [
+   "pgvector",
+   "qwen25-3b",
+   83,
+   3,
+   2.7421554294015713e-21,
+   4.9358797729228284e-20
+  ],
+  [
+   "pgvector",
+   "qwen25-7b",
+   87,
+   2,
+   1.2944084116747769e-23,
+   2.459375982182076e-22
+  ],
+  [
+   "pgvector",
+   "llama32-3b",
+   90,
+   2,
+   1.7282743364816433e-24,
+   3.4565486729632865e-23
+  ],
+  [
+   "pgvector",
+   "phi4-mini",
+   85,
+   6,
+   5.782725134355012e-19,
+   9.830632728403521e-18
+  ],
+  [
+   "milvus",
+   "qwen25-3b",
+   43,
+   5,
+   1.3680484300948592e-08,
+   1.778462959123317e-07
+  ],
+  [
+   "milvus",
+   "qwen25-7b",
+   44,
+   5,
+   7.59715845788378e-09,
+   1.0636021841037291e-07
+  ],
+  [
+   "milvus",
+   "llama32-3b",
+   40,
+   2,
+   4.1109160520136356e-10,
+   6.577465683221817e-09
+  ],
+  [
+   "milvus",
+   "phi4-mini",
+   41,
+   3,
+   1.6183321349672042e-09,
+   2.4274982024508063e-08
+  ]
+ ]
+}

@@ -1,0 +1,805 @@
+$VDB/code/../results/phaseV/bge-small__weaviate__v1: load 1s
+nq D {'mean': 6.686, 'p50': 5.869, 'p95': 13.238, 'p99': 19.825}
+nq threshold (10% quantile of best score on the calibration half) 0.7464
+nq U128 {'mean': 5.835, 'p50': 4.404, 'p95': 14.332, 'p99': 23.911}
+nq U256 {'mean': 6.049, 'p50': 5.056, 'p95': 11.015, 'p99': 29.724}
+nq U512 {'mean': 17.416, 'p50': 11.25, 'p95': 51.058, 'p99': 121.258}
+nq G {'mean': 9.839, 'p50': 6.141, 'p95': 29.537, 'p99': 53.066, 'flagged%': 10.75}
+triviaqa D {'mean': 7.458, 'p50': 6.165, 'p95': 16.222, 'p99': 24.442}
+triviaqa threshold (10% quantile of best score on the calibration half) 0.6446
+triviaqa U128 {'mean': 4.773, 'p50': 4.261, 'p95': 8.28, 'p99': 12.641}
+triviaqa U256 {'mean': 6.336, 'p50': 5.94, 'p95': 9.983, 'p99': 14.035}
+triviaqa U512 {'mean': 9.372, 'p50': 8.448, 'p95': 14.474, 'p99': 34.047}
+triviaqa G {'mean': 4.845, 'p50': 3.457, 'p95': 15.791, 'p99': 20.74, 'flagged%': 9.47}
+popqa D {'mean': 5.135, 'p50': 4.386, 'p95': 10.664, 'p99': 17.653}
+popqa threshold (10% quantile of best score on the calibration half) 0.6286
+popqa U128 {'mean': 4.459, 'p50': 3.854, 'p95': 7.83, 'p99': 14.887}
+popqa U256 {'mean': 6.568, 'p50': 6.048, 'p95': 10.213, 'p99': 15.098}
+popqa U512 {'mean': 12.466, 'p50': 10.936, 'p95': 22.035, 'p99': 37.395}
+popqa G {'mean': 6.275, 'p50': 4.188, 'p95': 19.143, 'p99': 29.71, 'flagged%': 10.3}
+$VDB/code/run_guard.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/phaseV/bge-small__weaviate__v1.json' mode='w' encoding='utf-8'>
+  np.savez_compressed(fn+".npz",**out); json.dump(meta,open(fn+".json","w"),indent=1); os.path.exists(fn+".part.npz") and os.remove(fn+".part.npz"); print("GUARD_RUN_DONE",fn,flush=True)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+GUARD_RUN_DONE $VDB/code/../results/phaseV/bge-small__weaviate__v1
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+sys:1: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 60578), raddr=('127.0.0.1', 8080)>
+weaviate round 0 {'D': [6.79, 5.58, 14.77, 22.22, 0.0], 'U128': [5.13, 4.3, 10.5, 18.75, 0.0], 'U256': [7.9, 6.34, 18.16, 32.55, 0.0], 'U512': [7.91, 7.62, 11.48, 14.52, 0.0], 'G': [4.11, 2.93, 13.4, 17.34, 10.75]}
+weaviate round 1 {'D': [3.07, 2.94, 4.51, 6.21, 0.0], 'U128': [4.65, 3.91, 7.88, 21.25, 0.0], 'U256': [8.29, 7.51, 15.22, 21.51, 0.0], 'U512': [12.4, 9.96, 27.29, 54.27, 0.0], 'G': [3.86, 2.82, 12.29, 15.71, 10.75]}
+weaviate round 2 {'D': [4.16, 3.36, 7.71, 16.86, 0.0], 'U128': [3.75, 3.52, 5.63, 8.05, 0.0], 'U256': [6.75, 5.71, 11.94, 28.01, 0.0], 'U512': [8.63, 8.06, 13.68, 19.73, 0.0], 'G': [4.41, 3.08, 13.62, 20.92, 10.75]}
+$VDB/code/lat_repeat.py:37: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/phaseV/lat_bge-small__weaviate__v1.json' mode='w' encoding='utf-8'>
+  out["load_avg_end"]=os.getloadavg(); out["median_of_rounds"]={m:{k:float(np.median([r[m][k] for r in out["rounds"]])) for k in ("mean","p50","p95","p99")} for m in M}; json.dump(out,open(f"{O}/lat_{emb}__{eng}__{btag}.json","w"),indent=1); print("LAT_DONE",eng,out["median_of_rounds"],flush=True)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+LAT_DONE weaviate {'D': {'mean': 4.163515168173494, 'p50': 3.3572500105947256, 'p95': 7.711229665437711, 'p99': 16.85711667523718}, 'U128': {'mean': 4.647010778240036, 'p50': 3.9111460209824145, 'p95': 7.883183142985216, 'p99': 18.754860067274393}, 'U256': {'mean': 7.895536034907293, 'p50': 6.337478989735246, 'p95': 15.215221347170878, 'p99': 28.005857091629768}, 'U512': {'mean': 8.626551938526223, 'p50': 8.055958489421755, 'p95': 13.676408183528098, 'p99': 19.729713740525746}, 'G': {'mean': 4.109374429651662, 'p50': 2.933666983153671, 'p95': 13.402712519746274, 'p99': 17.34424510446842}}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 60957), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 1 D {'clients': 1, 'searches': 2448, 'per_second': 163.17, 'mean': 6.13, 'p50': 4.36, 'p95': 15.82, 'p99': 27.54, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 60972), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 1 G {'clients': 1, 'searches': 1794, 'per_second': 119.44, 'mean': 8.37, 'p50': 5.27, 'p95': 25.39, 'p99': 44.12, 'repeated%': 10.7}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 60993), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 1 U128 {'clients': 1, 'searches': 2766, 'per_second': 184.4, 'mean': 5.42, 'p50': 4.4, 'p95': 10.85, 'p99': 21.75, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61021), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 1 U256 {'clients': 1, 'searches': 2574, 'per_second': 171.59, 'mean': 5.83, 'p50': 4.97, 'p95': 10.5, 'p99': 27.35, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61052), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 1 U512 {'clients': 1, 'searches': 1669, 'per_second': 111.25, 'mean': 8.98, 'p50': 8.6, 'p95': 13.66, 'p99': 18.79, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61092), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61090), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61089), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61087), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61091), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61093), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61094), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61088), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 8 D {'clients': 8, 'searches': 13634, 'per_second': 908.77, 'mean': 8.8, 'p50': 5.67, 'p95': 24.73, 'p99': 61.8, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61160), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61175), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61187), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61163), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61158), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61159), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=19, family=2, type=1, proto=6, laddr=('127.0.0.1', 61180), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=20, family=2, type=1, proto=6, laddr=('127.0.0.1', 61176), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 8 G {'clients': 8, 'searches': 6477, 'per_second': 430.19, 'mean': 18.59, 'p50': 10.24, 'p95': 56.83, 'p99': 133.16, 'repeated%': 10.47}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61240), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61244), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61243), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61241), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61239), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61238), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61237), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61242), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 8 U128 {'clients': 8, 'searches': 9443, 'per_second': 628.35, 'mean': 12.73, 'p50': 7.96, 'p95': 39.5, 'p99': 71.16, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61310), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61307), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61312), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61308), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61304), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61322), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61305), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61335), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 8 U256 {'clients': 8, 'searches': 3092, 'per_second': 205.74, 'mean': 38.87, 'p50': 18.19, 'p95': 136.14, 'p99': 210.53, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61406), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61407), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61402), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61405), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61408), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61401), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61403), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61404), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 8 U512 {'clients': 8, 'searches': 2089, 'per_second': 139.08, 'mean': 57.51, 'p50': 38.15, 'p95': 157.38, 'p99': 280.26, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61490), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61538), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61473), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61474), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61491), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61525), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61546), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61532), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61475), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61493), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61495), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61558), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61507), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61504), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61539), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61494), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 16 D {'clients': 16, 'searches': 18399, 'per_second': 1217.87, 'mean': 13.13, 'p50': 9.52, 'p95': 29.25, 'p99': 100.88, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61608), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61638), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61637), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61671), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61670), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61635), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61636), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61641), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61697), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61669), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61618), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61690), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61642), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61609), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61619), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61611), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 16 G {'clients': 16, 'searches': 4571, 'per_second': 303.51, 'mean': 52.71, 'p50': 28.52, 'p95': 170.72, 'p99': 325.72, 'repeated%': 10.54}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61809), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61768), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61789), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61752), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61814), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61753), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61792), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61802), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61776), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61836), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61835), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61755), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61786), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61744), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61807), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61757), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 16 U128 {'clients': 16, 'searches': 11762, 'per_second': 779.0, 'mean': 20.53, 'p50': 11.38, 'p95': 73.51, 'p99': 140.94, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61878), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61919), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61924), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61943), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61900), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61892), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61923), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61929), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61881), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61925), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61968), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61944), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61898), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61903), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 61880), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 61891), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 16 U256 {'clients': 16, 'searches': 4850, 'per_second': 322.1, 'mean': 49.66, 'p50': 30.92, 'p95': 160.96, 'p99': 287.51, 'repeated%': 0.0}
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62009), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 62037), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62094), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62060), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62049), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62031), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62059), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62010), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62097), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62027), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 62035), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62029), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 62030), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=18, family=2, type=1, proto=6, laddr=('127.0.0.1', 62026), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$VDB/venv/lib/python3.12/site-packages/weaviate/warnings.py:331: ResourceWarning: Con004: The connection to Weaviate was not closed properly. This can lead to memory leaks.
+            Please make sure to close the connection using `client.close()`.
+  warnings.warn(
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62038), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+$HOME ResourceWarning: unclosed <socket.socket fd=17, family=2, type=1, proto=6, laddr=('127.0.0.1', 62039), raddr=('127.0.0.1', 8080)>
+  self._target(*self._args, **self._kwargs)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+weaviate 16 U512 {'clients': 16, 'searches': 4759, 'per_second': 312.32, 'mean': 51.22, 'p50': 27.31, 'p95': 211.23, 'p99': 470.93, 'repeated%': 0.0}
+$VDB/code/load_test.py:24: ResourceWarning: unclosed file <_io.TextIOWrapper name='$VDB/code/../results/phaseV/load_bge-small__weaviate__v1.json' mode='w' encoding='UTF-8'>
+  out["load_avg_end"]=os.getloadavg(); json.dump(out,open(f"{O}/load_{emb}__{eng}__{tag}.json","w"),indent=1); print("LOAD_DONE",eng,flush=True); os._exit(0)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+LOAD_DONE weaviate
+$HOME UserWarning: resource_tracker: There appear to be 7 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+WEAVIATE_MANUAL_DONE

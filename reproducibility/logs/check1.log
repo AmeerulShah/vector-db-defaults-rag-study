@@ -1,0 +1,126 @@
+Table 2          qdrant: recall 0.974, lose nothing 87%, passages lost per blind spot 4.3, blind spots 1.9% (builds 1.8 to 2.1), complete misses 0.2%, answer loss 0.7, in blind spots 95%, loss of the others 0.0
+Table 2          qdrant: answers that turn wrong 1.0% of all, 76% of them in blind spots
+Table 2          weaviate: recall 0.972, lose nothing 86%, passages lost per blind spot 5.1, blind spots 2.0% (builds 1.9 to 2.1), complete misses 0.3%, answer loss 0.8, in blind spots 87%, loss of the others 0.1
+Table 2          weaviate: answers that turn wrong 1.0% of all, 68% of them in blind spots
+Table 2          chroma: recall 0.961, lose nothing 84%, passages lost per blind spot 6.1, blind spots 3.2% (builds 3.1 to 3.3), complete misses 0.8%, answer loss 1.5, in blind spots 99%, loss of the others 0.0
+Table 2          chroma: answers that turn wrong 1.7% of all, 86% of them in blind spots
+Table 2          milvus: recall 0.926, lose nothing 68%, passages lost per blind spot 5.5, blind spots 5.5% (builds 4.9 to 6.0), complete misses 0.6%, answer loss 2.3, in blind spots 84%, loss of the others 0.4
+Table 2          milvus: answers that turn wrong 3.0% of all, 70% of them in blind spots
+Table 2          pgvector: recall 0.908, lose nothing 73%, passages lost per blind spot 7.1, blind spots 8.6% (builds 8.3 to 8.8), complete misses 3.0%, answer loss 4.0, in blind spots 98%, loss of the others 0.1
+Table 2          pgvector: answers that turn wrong 4.6% of all, 90% of them in blind spots
+Section 4.1      pgvector's blind spots: correct answers 57% -> 7%
+Fig. 1a          closest passage missing: 1 missing 24.6 (n=234), 2 missing 29.7 (n=158), 3 missing 39.3 (n=189), 4 missing 49.5 (n=204), 5 missing 64.0 (n=490)
+Fig. 1a          closest passage returned: 1 missing 0.1 (n=1620), 2 missing 5.8 (n=345), 3 missing 13.0 (n=125), 4 missing 9.4 (n=16); together 1.9
+Table 3          qdrant: qdrant 39, weaviate 42, chroma 53, milvus 54, pgvector 74
+Table 3          weaviate: qdrant 41, weaviate 69, chroma 66, milvus 54, pgvector 80
+Table 3          chroma: qdrant 32, weaviate 40, chroma 68, milvus 45, pgvector 78
+Table 3          milvus: qdrant 19, weaviate 19, chroma 27, milvus 41, pgvector 47
+Table 3          pgvector: qdrant 17, weaviate 18, chroma 30, milvus 30, pgvector 69
+Section 4.1      pgvector's blind spots (170 questions), % correct: exact 56 (4 models), closest taken away 43 (4 models), next best 16 (4 models), returned 8 (4 models)
+Section 4.1      pgvector's blind spots that also lose the second closest, all first five: 78%, 53%
+Section 4.1      graph index: recall 0.87, blind spots 10.4%, of them all first five lost 53%, complete misses 3.9%, passages lost per blind spot 7.4, answer loss 5.1 (4 models)
+Section 4.1      cluster index: recall 0.86, blind spots 9.1%, of them all first five lost 12%, complete misses 0.4%, passages lost per blind spot 5.0, answer loss 2.5 (4 models)
+Section 4.1      62 configurations, line through the origin on average recall: root mean square error 0.50 points
+Section 4.1      62 configurations, line through the origin on recall of the first five: root mean square error 0.45 points
+Section 4.1      62 configurations, line through the origin on recall below 0.2: root mean square error 0.47 points
+Section 4.1      62 configurations, line through the origin on blind spots: root mean square error 0.27 points
+Section 4.3      pgvector, rand300k: recall 0.91, blind spots 8%, complete misses 0.4%
+Section 4.3      pgvector, pages300k: recall 0.89, blind spots 10%, complete misses 0.6%
+Fig. 2a          pgvector, pocket at most 10: 3% blind spots
+Fig. 2a          pgvector, pocket above 320: 63% blind spots
+Section 4.4      qdrant: a blind spot has the lower score in 95% of the pairs; guard, fourth build: blind spots 1.7% -> 0.7%
+Section 4.4      weaviate: a blind spot has the lower score in 95% of the pairs; guard, fourth build: blind spots 2.0% -> 0.6%
+Section 4.4      chroma: a blind spot has the lower score in 98% of the pairs; guard, fourth build: blind spots 3.1% -> 0.8%
+Section 4.4      milvus: a blind spot has the lower score in 94% of the pairs; guard, fourth build: blind spots 5.3% -> 1.7%
+Section 4.4      pgvector: a blind spot has the lower score in 97% of the pairs; guard, fourth build: blind spots 8.5% -> 1.9%
+Table 4          qdrant: effort 163, searches/s 2000, 1420, 1430, 600; blind spots 1.8, 0.4, 1.0, 0.3; answer loss 0.7, 0.1, 0.6, 0.1; blind only with the guard 4, only with uniform effort 25, p=0.0001
+Section 4.4      qdrant: lost answers recovered over two builds 80%
+Table 4          weaviate: effort 306, searches/s 1540, 750, 730, 570; blind spots 2.1, 0.8, 0.7, 0.4; answer loss 0.6, 0.2, 0.2, 0.1; blind only with the guard 13, only with uniform effort 11, p=0.84
+Section 4.4      weaviate: lost answers recovered over two builds 73%
+Table 4          chroma: effort 157, searches/s 550, 470, 490, 260; blind spots 3.2, 0.6, 1.7, 0.4; answer loss 1.2, 0.3, 0.8, 0.1; blind only with the guard 3, only with uniform effort 43, p=4.6e-10
+Section 4.4      chroma: lost answers recovered over two builds 82%
+Table 4          milvus: effort 80, searches/s 2530, 1530, 1540, 430; blind spots 6.0, 1.6, 0.9, 0.0; answer loss 2.1, 0.2, 0.3, 0.0; blind only with the guard 50, only with uniform effort 26, p=0.0079
+Section 4.4      milvus: lost answers recovered over two builds 85%
+Table 4          pgvector: effort 115, searches/s 1830, 860, 820, 220; blind spots 8.4, 1.9, 3.4, 0.6; answer loss 4.1, 0.6, 1.5, 0.1; blind only with the guard 31, only with uniform effort 84, p=8e-07
+Section 4.4      pgvector: lost answers recovered over two builds 85%
+Table 5          bge-small nq qdrant (v6): recall 0.97, complete misses 0.3%, blind spots 2.1%, guard 0.7%, uniform effort at the same cost 1.5% (p=7.4e-06), mix 0.7%, uniform effort 512 0.4%, second search with effort 512 exposes 83% of them (0 false alarms), a blind spot has the lower score in 95%, share chosen 10%
+Table 5          bge-small nq weaviate (v5): recall 0.97, complete misses 0.3%, blind spots 2.0%, guard 0.7%, uniform effort at the same cost 0.7% (p=1), mix 0.4%, uniform effort 512 0.3%, second search with effort 512 exposes 86% of them (0 false alarms), a blind spot has the lower score in 94%, share chosen 10%
+Table 5          bge-small nq chroma (v5): recall 0.96, complete misses 0.9%, blind spots 3.1%, guard 0.8%, uniform effort at the same cost 1.9% (p=1.7e-08), mix 0.9%, uniform effort 512 0.7%, second search with effort 512 exposes 83% of them (0 false alarms), a blind spot has the lower score in 98%, share chosen 10%
+Table 5          bge-small nq milvus (v5): recall 0.92, complete misses 0.8%, blind spots 5.6%, guard 1.3%, uniform effort at the same cost 0.9% (p=0.15), mix 0.6%, uniform effort 512 0.1%, second search with effort 512 exposes 99% of them (0 false alarms), a blind spot has the lower score in 95%, share chosen 20%
+Table 5          bge-small nq pgvector (v6): recall 0.91, complete misses 2.7%, blind spots 7.9%, guard 1.9%, uniform effort at the same cost 3.5% (p=8.3e-08), mix 2.0%, uniform effort 512 0.8%, second search with effort 512 exposes 93% of them (0 false alarms), a blind spot has the lower score in 97%, share chosen 15%
+Table 5          bge-small triviaqa qdrant (v6): recall 0.94, complete misses 0.1%, blind spots 4.8%, guard 2.9%, uniform effort at the same cost 3.1% (p=0.5), mix 3.0%, uniform effort 512 0.9%, second search with effort 512 exposes 85% of them (0 false alarms), a blind spot has the lower score in 88%, share chosen 15%
+Table 5          bge-small triviaqa weaviate (v5): recall 0.93, complete misses 0.1%, blind spots 5.2%, guard 3.2%, uniform effort at the same cost 2.0% (p=8.2e-06), mix 2.4%, uniform effort 512 1.2%, second search with effort 512 exposes 84% of them (0 false alarms), a blind spot has the lower score in 90%, share chosen 20%
+Table 5          bge-small triviaqa chroma (v5): recall 0.90, complete misses 0.3%, blind spots 7.4%, guard 4.8%, uniform effort at the same cost 5.4% (p=0.042), mix 5.1%, uniform effort 512 1.9%, second search with effort 512 exposes 82% of them (0 false alarms), a blind spot has the lower score in 89%, share chosen 25%
+Table 5          bge-small triviaqa milvus (v5): recall 0.86, complete misses 0.3%, blind spots 11.2%, guard 6.9%, uniform effort at the same cost 2.5% (p=4e-21), mix 3.0%, uniform effort 512 0.3%, second search with effort 512 exposes 98% of them (0 false alarms), a blind spot has the lower score in 86%, share chosen 35%
+Table 5          bge-small triviaqa pgvector (v6): recall 0.82, complete misses 1.8%, blind spots 15.2%, guard 10.1%, uniform effort at the same cost 7.2% (p=1.6e-09), mix 7.6%, uniform effort 512 2.2%, second search with effort 512 exposes 91% of them (0 false alarms), a blind spot has the lower score in 90%, share chosen 45%
+Table 5          bge-small popqa qdrant (v6): recall 0.84, complete misses 0.2%, blind spots 15.6%, guard 13.0%, uniform effort at the same cost 11.1% (p=2.9e-06), mix 12.1%, uniform effort 512 4.2%, second search with effort 512 exposes 79% of them (0 false alarms), a blind spot has the lower score in 80%, share chosen 45%
+Table 5          bge-small popqa weaviate (v5): recall 0.82, complete misses 0.6%, blind spots 16.1%, guard 13.3%, uniform effort at the same cost 8.0% (p=2.8e-32), mix 9.6%, uniform effort 512 5.1%, second search with effort 512 exposes 77% of them (0 false alarms), a blind spot has the lower score in 82%, share chosen 50%
+Table 5          bge-small popqa chroma (v5): recall 0.75, complete misses 1.2%, blind spots 23.4%, guard 19.6%, uniform effort at the same cost 18.2% (p=0.0036), mix 18.7%, uniform effort 512 8.7%, second search with effort 512 exposes 72% of them (0 false alarms), a blind spot has the lower score in 82%, share chosen 60%
+Table 5          bge-small popqa milvus (v5): recall 0.70, complete misses 0.8%, blind spots 27.2%, guard 21.5%, uniform effort at the same cost 8.3% (p=2.5e-80), mix 11.3%, uniform effort 512 1.1%, second search with effort 512 exposes 98% of them (0 false alarms), a blind spot has the lower score in 80%, share chosen 65%
+Table 5          bge-small popqa pgvector (v6): recall 0.61, complete misses 4.2%, blind spots 35.6%, guard 30.3%, uniform effort at the same cost 21.6% (p=9.7e-41), mix 23.4%, uniform effort 512 9.2%, second search with effort 512 exposes 85% of them (0 false alarms), a blind spot has the lower score in 83%, share chosen 75%
+Table 5          marco marco qdrant (v5): recall 0.95, complete misses 0.1%, blind spots 3.5%, guard 1.7%, uniform effort at the same cost 2.7% (p=2.8e-06), mix 1.9%, uniform effort 512 1.2%, second search with effort 512 exposes 72% of them (0 false alarms), a blind spot has the lower score in 94%, share chosen 10%
+Table 5          marco marco weaviate (v5): recall 0.96, complete misses 0.3%, blind spots 4.3%, guard 1.9%, uniform effort at the same cost 2.1% (p=0.57), mix 1.9%, uniform effort 512 1.4%, second search with effort 512 exposes 75% of them (0 false alarms), a blind spot has the lower score in 96%, share chosen 15%
+Table 5          marco marco chroma (v1): recall 0.93, complete misses 0.7%, blind spots 6.3%, guard 3.2%, uniform effort at the same cost 4.8% (p=1.8e-10), mix 3.7%, uniform effort 512 2.3%, second search with effort 512 exposes 72% of them (0 false alarms), a blind spot has the lower score in 96%, share chosen 15%
+Table 5          marco marco milvus (v5): recall 0.94, complete misses 0.0%, blind spots 3.5%, guard 1.2%, uniform effort at the same cost 0.5% (p=0.0031), mix 0.5%, uniform effort 512 0.0%, second search with effort 512 exposes 100% of them (0 false alarms), a blind spot has the lower score in 91%, share chosen 20%
+Table 5          marco marco pgvector (v5): recall 0.87, complete misses 3.0%, blind spots 12.4%, guard 6.3%, uniform effort at the same cost 6.4% (p=0.74), mix 5.6%, uniform effort 512 2.6%, second search with effort 512 exposes 89% of them (0 false alarms), a blind spot has the lower score in 96%, share chosen 30%
+Table 5          minilm nq qdrant (v5): recall 0.99, complete misses 0.1%, blind spots 0.8%, guard 0.3%, uniform effort at the same cost 0.6% (p=0.065), mix 0.3%, uniform effort 512 0.3%, second search with effort 512 exposes 71% of them (0 false alarms), a blind spot has the lower score in 93%, share chosen 10%
+Table 5          minilm nq weaviate (v5): recall 0.99, complete misses 0.3%, blind spots 0.8%, guard 0.2%, uniform effort at the same cost 0.2% (p=1), mix 0.2%, uniform effort 512 0.1%, second search with effort 512 exposes 89% of them (0 false alarms), a blind spot has the lower score in 94%, share chosen 10%
+Table 5          minilm nq chroma (v5): recall 0.98, complete misses 0.7%, blind spots 1.6%, guard 0.2%, uniform effort at the same cost 1.0% (p=2.2e-07), mix 0.3%, uniform effort 512 0.2%, second search with effort 512 exposes 93% of them (0 false alarms), a blind spot has the lower score in 98%, share chosen 10%
+Table 5          minilm nq milvus (v5): recall 0.97, complete misses 0.5%, blind spots 2.7%, guard 0.7%, uniform effort at the same cost 0.4% (p=0.11), mix 0.1%, uniform effort 512 0.0%, second search with effort 512 exposes 99% of them (0 false alarms), a blind spot has the lower score in 92%, share chosen 10%
+Table 5          minilm nq pgvector (v5): recall 0.94, complete misses 2.6%, blind spots 4.8%, guard 0.7%, uniform effort at the same cost 2.2% (p=4.3e-11), mix 0.8%, uniform effort 512 0.5%, second search with effort 512 exposes 92% of them (0 false alarms), a blind spot has the lower score in 98%, share chosen 15%
+Table 5          minilm triviaqa qdrant (v5): recall 0.96, complete misses 0.1%, blind spots 4.0%, guard 1.9%, uniform effort at the same cost 2.4% (p=0.032), mix 1.9%, uniform effort 512 1.0%, second search with effort 512 exposes 79% of them (0 false alarms), a blind spot has the lower score in 92%, share chosen 10%
+Table 5          minilm triviaqa weaviate (v5): recall 0.95, complete misses 0.3%, blind spots 4.4%, guard 1.8%, uniform effort at the same cost 1.8% (p=1), mix 1.5%, uniform effort 512 0.9%, second search with effort 512 exposes 86% of them (0 false alarms), a blind spot has the lower score in 93%, share chosen 15%
+Table 5          minilm triviaqa chroma (v5): recall 0.93, complete misses 0.4%, blind spots 6.0%, guard 2.9%, uniform effort at the same cost 3.9% (p=0.00077), mix 3.5%, uniform effort 512 1.7%, second search with effort 512 exposes 76% of them (0 false alarms), a blind spot has the lower score in 93%, share chosen 15%
+Table 5          minilm triviaqa milvus (v5): recall 0.91, complete misses 0.1%, blind spots 6.9%, guard 2.7%, uniform effort at the same cost 1.4% (p=0.00039), mix 1.1%, uniform effort 512 0.1%, second search with effort 512 exposes 99% of them (0 false alarms), a blind spot has the lower score in 90%, share chosen 20%
+Table 5          minilm triviaqa pgvector (v5): recall 0.85, complete misses 2.3%, blind spots 12.5%, guard 6.9%, uniform effort at the same cost 7.3% (p=0.35), mix 6.2%, uniform effort 512 2.2%, second search with effort 512 exposes 87% of them (0 false alarms), a blind spot has the lower score in 93%, share chosen 35%
+Table 5          minilm popqa qdrant (v5): recall 0.92, complete misses 0.2%, blind spots 6.5%, guard 4.3%, uniform effort at the same cost 4.1% (p=0.57), mix 4.2%, uniform effort 512 1.8%, second search with effort 512 exposes 77% of them (0 false alarms), a blind spot has the lower score in 87%, share chosen 25%
+Table 5          minilm popqa weaviate (v5): recall 0.92, complete misses 0.3%, blind spots 6.7%, guard 4.3%, uniform effort at the same cost 2.9% (p=6.5e-07), mix 3.2%, uniform effort 512 2.0%, second search with effort 512 exposes 77% of them (0 false alarms), a blind spot has the lower score in 89%, share chosen 25%
+Table 5          minilm popqa chroma (v5): recall 0.87, complete misses 1.0%, blind spots 10.7%, guard 7.0%, uniform effort at the same cost 7.8% (p=0.047), mix 7.5%, uniform effort 512 3.1%, second search with effort 512 exposes 79% of them (0 false alarms), a blind spot has the lower score in 88%, share chosen 25%
+Table 5          minilm popqa milvus (v5): recall 0.84, complete misses 0.4%, blind spots 12.5%, guard 7.7%, uniform effort at the same cost 2.7% (p=7.1e-24), mix 3.3%, uniform effort 512 0.1%, second search with effort 512 exposes 99% of them (0 false alarms), a blind spot has the lower score in 84%, share chosen 40%
+Table 5          minilm popqa pgvector (v5): recall 0.75, complete misses 5.1%, blind spots 22.8%, guard 16.3%, uniform effort at the same cost 13.9% (p=3.3e-05), mix 14.8%, uniform effort 512 4.1%, second search with effort 512 exposes 88% of them (0 false alarms), a blind spot has the lower score in 89%, share chosen 50%
+Section 4.5      first embedding model, 20 comparisons, Holm: guard better qdrant nq, chroma nq, pgvector nq, qdrant marco, chroma marco; uniform effort better weaviate triviaqa, milvus triviaqa, pgvector triviaqa, qdrant popqa, weaviate popqa, chroma popqa, milvus popqa, pgvector popqa, milvus marco
+Section 4.5      first embedding model, nq: the guard removes 67% to 77% of the blind spots
+Section 4.5      first embedding model, triviaqa: the guard removes 34% to 40% of the blind spots
+Section 4.5      first embedding model, popqa: the guard removes 15% to 21% of the blind spots
+Section 4.5      first embedding model, marco: the guard removes 49% to 66% of the blind spots
+Section 4.5      first embedding model, qdrant: the uniform effort of the same cost removes 22% to 36%
+Section 4.5      first embedding model, weaviate: the uniform effort of the same cost removes 51% to 67%
+Section 4.5      first embedding model, chroma: the uniform effort of the same cost removes 22% to 41%
+Section 4.5      first embedding model, milvus: the uniform effort of the same cost removes 70% to 86%
+Section 4.5      first embedding model, pgvector: the uniform effort of the same cost removes 39% to 55%
+Section 4.5      first embedding model: with all questions, the test without correct results chooses the better of guard and uniform effort in 20 and the best of all three repairs in 20 of 20 cases
+Section 4.5      first embedding model: the mix is behind the better one by at most 0.53 points on the other sets and 3.03 on PopQA
+Section 4.5      second embedding model, 15 comparisons, Holm: guard better chroma nq, pgvector nq, chroma triviaqa; uniform effort better milvus triviaqa, weaviate popqa, milvus popqa, pgvector popqa
+Section 4.5      second embedding model, nq: the guard removes 57% to 87% of the blind spots
+Section 4.5      second embedding model, triviaqa: the guard removes 45% to 62% of the blind spots
+Section 4.5      second embedding model, popqa: the guard removes 29% to 38% of the blind spots
+Section 4.5      second embedding model, qdrant: the uniform effort of the same cost removes 32% to 40%
+Section 4.5      second embedding model, weaviate: the uniform effort of the same cost removes 57% to 79%
+Section 4.5      second embedding model, chroma: the uniform effort of the same cost removes 27% to 40%
+Section 4.5      second embedding model, milvus: the uniform effort of the same cost removes 78% to 86%
+Section 4.5      second embedding model, pgvector: the uniform effort of the same cost removes 39% to 54%
+Section 4.5      second embedding model: with all questions, the test without correct results chooses the better of guard and uniform effort in 14 and the best of all three repairs in 15 of 15 cases
+Section 4.5      second embedding model: the mix is behind the better one by at most 0.57 points on the other sets and 0.90 on PopQA
+Section 4.5      triviaqa qdrant: answer loss 1.0 points (1000 questions, 4 models), of it in blind spots 67%
+Section 4.5      triviaqa weaviate: answer loss 1.0 points (1000 questions, 4 models), of it in blind spots 51%
+Section 4.5      triviaqa chroma: answer loss 1.5 points (1000 questions, 4 models), of it in blind spots 60%
+Section 4.5      triviaqa milvus: answer loss 2.5 points (1000 questions, 4 models), of it in blind spots 83%
+Section 4.5      triviaqa pgvector: answer loss 4.5 points (1000 questions, 4 models), of it in blind spots 87%
+Section 4.5      triviaqa: closest passage returned, another of the first five missing: 3.7 points (n=663)
+Section 4.1      triviaqa, 20 configurations, line on average recall: root mean square error 0.36 points
+Section 4.1      triviaqa, 20 configurations, line on recall of the first five: root mean square error 0.31 points
+Section 4.1      triviaqa, 20 configurations, line on recall below 0.2: root mean square error 0.74 points
+Section 4.1      triviaqa, 20 configurations, line on blind spots: root mean square error 0.20 points
+Section 4.5      popqa qdrant: answer loss 1.7 points (999 questions, 4 models), of it in blind spots 67%
+Section 4.5      popqa weaviate: answer loss 3.4 points (999 questions, 4 models), of it in blind spots 67%
+Section 4.5      popqa chroma: answer loss 4.4 points (999 questions, 4 models), of it in blind spots 73%
+Section 4.5      popqa milvus: answer loss 4.1 points (999 questions, 4 models), of it in blind spots 73%
+Section 4.5      popqa pgvector: answer loss 7.5 points (999 questions, 4 models), of it in blind spots 84%
+Section 4.5      popqa: closest passage returned, another of the first five missing: 4.1 points (n=1261)
+Section 4.1      popqa, 20 configurations, line on average recall: root mean square error 0.45 points
+Section 4.1      popqa, 20 configurations, line on recall of the first five: root mean square error 0.45 points
+Section 4.1      popqa, 20 configurations, line on recall below 0.2: root mean square error 1.82 points
+Section 4.1      popqa, 20 configurations, line on blind spots: root mean square error 0.51 points
+Section 4.4      keyword search returns the closest passage, % of the blind spots: qdrant 54, weaviate 60, chroma 54, milvus 53, pgvector 57; of all questions 52
+Section 4.3      complete misses of the white-box index: the best returned passage is number 23 in the collection (381 cases)
+CHECK_DONE

@@ -1,0 +1,257 @@
+{
+ "answer loss that a sample predicts, pgvector": {
+  "full collection, three builds": [
+   4.252407583507304,
+   3.546853200314698,
+   5.003349033650527
+  ],
+  "rand300k": [
+   3.1535372687543686,
+   2.353513810490718,
+   3.994621292654299
+  ],
+  "pages300k": [
+   3.7576774391117507,
+   2.8520742980452236,
+   4.707617035047147
+  ],
+  "both samples": [
+   3.4556073539330603,
+   2.6442826055696402,
+   4.3128448277833495
+  ],
+  "measured on the full collection": [
+   4.042867701404286,
+   3.3185513673318554,
+   4.800628233555064
+  ],
+  "samples / full, predicted": [
+   0.8126237398633699,
+   0.66031264410396,
+   0.9801238167104015
+  ],
+  "blind spots among the questions with a reference answer, %": {
+   "full collection, three builds": 7.982261640798225,
+   "rand300k": 7.716186252771619,
+   "pages300k": 9.534368070953436,
+   "both samples": 8.625277161862527
+  }
+ },
+ "NQ, filtered like the other sets": {
+  "questions": 2072,
+  "qdrant": {
+   "loss": 0.7722007722007722,
+   "share of the net loss in blind spots %": 95.3125
+  },
+  "weaviate": {
+   "loss": 0.8486164736164736,
+   "share of the net loss in blind spots %": 86.7298578199052
+  },
+  "chroma": {
+   "loss": 1.5645109395109393,
+   "share of the net loss in blind spots %": 98.7146529562982
+  },
+  "milvus": {
+   "loss": 2.541827541827542,
+   "share of the net loss in blind spots %": 83.22784810126582
+  },
+  "pgvector": {
+   "loss": 4.35971685971686,
+   "share of the net loss in blind spots %": 98.33948339483395
+  },
+  "closest kept, other of the first five lost: loss, n": [
+   2.234787291330102,
+   1857
+  ]
+ },
+ "measures, difference of the errors": {
+  "NQ, 62 configurations": {
+   "average recall": 0.5011375388853934,
+   "blind spots": 0.2687644552291543,
+   "at most 1": 0.4723184635411495,
+   "at most 2": 0.38697149212469795,
+   "at most 3": 0.31760377461026224,
+   "at most 4": 0.31826298761751626,
+   "at most 5": 0.418320518141397,
+   "at most 6": 0.516271900080304,
+   "at most 7": 0.6159682604822933,
+   "at most 8": 0.6751625515518281,
+   "at most 9": 0.7728962404917282,
+   "best threshold": "at most 3",
+   "best threshold minus blind spots": [
+    0.048839319381107915,
+    -0.08458956723822711,
+    0.19547260088244406
+   ],
+   "0.2 minus blind spots": [
+    0.20355400831199516,
+    0.02847035357492338,
+    0.37206518410937645
+   ],
+   "average recall minus blind spots": [
+    0.23237308365623904,
+    0.15199836710516149,
+    0.28017930298648663
+   ],
+   "share of resamples in which blind spots beat every threshold": 0.727
+  },
+  "triviaqa, 15 configurations, 4 models": {
+   "average recall": 0.3362790965565032,
+   "blind spots": 0.22383154517068116,
+   "at most 1": 0.7871698093420311,
+   "at most 2": 0.7168677751580981,
+   "at most 3": 0.6110977660144465,
+   "at most 4": 0.5464722266359129,
+   "at most 5": 0.37783533687911586,
+   "at most 6": 0.25764160845021356,
+   "at most 7": 0.318521400821549,
+   "at most 8": 0.43437627121168965,
+   "at most 9": 0.6697210254307554,
+   "best threshold": "at most 3",
+   "best threshold minus blind spots": [
+    0.3872662208437654,
+    -0.11765848478855502,
+    0.7101699462848107
+   ],
+   "0.2 minus blind spots": [
+    0.5633382641713499,
+    0.026868473370612565,
+    0.9439029711689003
+   ],
+   "average recall minus blind spots": [
+    0.11244755138582202,
+    -0.09941674288084144,
+    0.2240075277462682
+   ],
+   "share of resamples in which blind spots beat every threshold": 0.50275
+  },
+  "popqa, 15 configurations, 4 models": {
+   "average recall": 0.4707518457876791,
+   "blind spots": 0.4847254504411019,
+   "at most 1": 1.8437169448862718,
+   "at most 2": 1.6417270433590443,
+   "at most 3": 1.441814483614505,
+   "at most 4": 1.18873744083159,
+   "at most 5": 0.8620975021942259,
+   "at most 6": 0.6501681220758351,
+   "at most 7": 0.5392184455840794,
+   "at most 8": 0.7265794740313835,
+   "at most 9": 1.0785270794772535,
+   "best threshold": "at most 3",
+   "best threshold minus blind spots": [
+    0.9570890331734032,
+    0.30258225405590145,
+    1.4189011950784471
+   ],
+   "0.2 minus blind spots": [
+    1.35899149444517,
+    0.607530263719747,
+    1.906115373701951
+   ],
+   "average recall minus blind spots": [
+    -0.013973604653422789,
+    -0.17332152863606914,
+    0.12920577848240328
+   ],
+   "share of resamples in which blind spots beat every threshold": 0.61925
+  }
+ },
+ "guard: 10% at 512, 20% at 256": {
+  "nq": {
+   "qdrant": [
+    0.6662804171494786,
+    0.7242178447276941
+   ],
+   "weaviate": [
+    0.6373117033603708,
+    0.9559675550405562
+   ],
+   "chroma": [
+    0.7531865585168018,
+    1.2746234067207416
+   ],
+   "milvus": [
+    1.6801853997682505,
+    0.9269988412514484
+   ],
+   "pgvector": [
+    1.8539976825028968,
+    1.7091541135573582
+   ]
+  },
+  "triviaqa": {
+   "qdrant": [
+    2.8000000000000003,
+    3.0
+   ],
+   "weaviate": [
+    3.1333333333333333,
+    3.0
+   ],
+   "chroma": [
+    4.6,
+    4.733333333333333
+   ],
+   "milvus": [
+    7.2666666666666675,
+    4.533333333333333
+   ],
+   "pgvector": [
+    10.033333333333333,
+    7.7
+   ]
+  },
+  "popqa": {
+   "qdrant": [
+    12.333333333333334,
+    11.4
+   ],
+   "weaviate": [
+    13.033333333333333,
+    12.366666666666665
+   ],
+   "chroma": [
+    19.6,
+    19.133333333333333
+   ],
+   "milvus": [
+    18.8,
+    14.833333333333334
+   ],
+   "pgvector": [
+    31.633333333333336,
+    28.26666666666667
+   ]
+  }
+ },
+ "where failed searches stop, pgvector": {
+  "full collection": {
+   "cases": 886,
+   "best score, quartiles": [
+    0.6675743460655212,
+    0.6918976306915283,
+    0.7177048027515411
+   ],
+   "rank of the best returned passage, quartiles": [
+    3.0,
+    6.0,
+    15.0
+   ],
+   "rank above 10, %": 34.76297968397291
+  },
+  "samples": {
+   "cases": 618,
+   "best score, quartiles": [
+    0.6399930715560913,
+    0.6591814458370209,
+    0.6858963519334793
+   ],
+   "rank of the best returned passage, quartiles": [
+    2.0,
+    2.0,
+    4.0
+   ],
+   "rank above 10, %": 5.339805825242718
+  }
+ }
+}

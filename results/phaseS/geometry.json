@@ -1,0 +1,172 @@
+{
+ "qdrant": {
+  "zero": 5,
+  "le50": 45,
+  "exact_top1_sim": [
+   0.758,
+   0.758,
+   0.809
+  ],
+  "exact_gap_top1_top100": [
+   0.14,
+   0.126,
+   0.122
+  ],
+  "returned_top1_sim": [
+   0.675,
+   0.714,
+   0.809
+  ],
+  "shortfall_top1": [
+   0.092,
+   0.019,
+   0.0
+  ],
+  "passages_better_than_returned_best_median": [
+   15,
+   1,
+   0
+  ],
+  "auc_low_returned_top1->le50": 0.881,
+  "auc_low_returned_top1->zero": 0.989,
+  "auc_low_spread->le50": 0.58,
+  "auc_exact_top1->le50": 0.761,
+  "auc_exact_gap100->le50": 0.507
+ },
+ "weaviate": {
+  "zero": 12,
+  "le50": 38,
+  "exact_top1_sim": [
+   0.767,
+   0.75,
+   0.809
+  ],
+  "exact_gap_top1_top100": [
+   0.123,
+   0.117,
+   0.122
+  ],
+  "returned_top1_sim": [
+   0.66,
+   0.675,
+   0.809
+  ],
+  "shortfall_top1": [
+   0.095,
+   0.069,
+   0.0
+  ],
+  "passages_better_than_returned_best_median": [
+   21,
+   4,
+   0
+  ],
+  "auc_low_returned_top1->le50": 0.954,
+  "auc_low_returned_top1->zero": 0.994,
+  "auc_low_spread->le50": 0.792,
+  "auc_exact_top1->le50": 0.798,
+  "auc_exact_gap100->le50": 0.525
+ },
+ "chroma": {
+  "zero": 30,
+  "le50": 82,
+  "exact_top1_sim": [
+   0.784,
+   0.771,
+   0.81
+  ],
+  "exact_gap_top1_top100": [
+   0.127,
+   0.116,
+   0.123
+  ],
+  "returned_top1_sim": [
+   0.671,
+   0.684,
+   0.81
+  ],
+  "shortfall_top1": [
+   0.099,
+   0.065,
+   0.0
+  ],
+  "passages_better_than_returned_best_median": [
+   17,
+   5,
+   0
+  ],
+  "auc_low_returned_top1->le50": 0.945,
+  "auc_low_returned_top1->zero": 0.986,
+  "auc_low_spread->le50": 0.796,
+  "auc_exact_top1->le50": 0.722,
+  "auc_exact_gap100->le50": 0.501
+ },
+ "pgvector": {
+  "zero": 107,
+  "le50": 269,
+  "exact_top1_sim": [
+   0.784,
+   0.772,
+   0.814
+  ],
+  "exact_gap_top1_top100": [
+   0.139,
+   0.121,
+   0.124
+  ],
+  "returned_top1_sim": [
+   0.669,
+   0.688,
+   0.814
+  ],
+  "shortfall_top1": [
+   0.107,
+   0.071,
+   0.0
+  ],
+  "passages_better_than_returned_best_median": [
+   22,
+   6,
+   0
+  ],
+  "auc_low_returned_top1->le50": 0.958,
+  "auc_low_returned_top1->zero": 0.985,
+  "auc_low_spread->le50": 0.771,
+  "auc_exact_top1->le50": 0.73,
+  "auc_exact_gap100->le50": 0.515
+ },
+ "milvus": {
+  "zero": 14,
+  "le50": 140,
+  "exact_top1_sim": [
+   0.767,
+   0.753,
+   0.815
+  ],
+  "exact_gap_top1_top100": [
+   0.134,
+   0.121,
+   0.124
+  ],
+  "returned_top1_sim": [
+   0.674,
+   0.705,
+   0.815
+  ],
+  "shortfall_top1": [
+   0.089,
+   0.025,
+   0.0
+  ],
+  "passages_better_than_returned_best_median": [
+   13,
+   2,
+   0
+  ],
+  "auc_low_returned_top1->le50": 0.904,
+  "auc_low_returned_top1->zero": 0.984,
+  "auc_low_spread->le50": 0.599,
+  "auc_exact_top1->le50": 0.783,
+  "auc_exact_gap100->le50": 0.519
+ }
+}

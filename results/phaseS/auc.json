@@ -1,0 +1,569 @@
+{
+ "bge-small|nq": {
+  "qdrant": {
+   "v1": {
+    "blind %": 1.6512166859791424,
+    "auc best score": 95.9894581815363,
+    "auc gap 1-10": 76.1310492726662,
+    "blind spots in the lowest 10% of the scores, %": 84.21052631578947,
+    "lowest 10%: blind, %": 13.872832369942195
+   },
+   "v5": {
+    "blind %": 1.9119351100811124,
+    "auc best score": 92.88872183142709,
+    "auc gap 1-10": 76.61628094292004,
+    "blind spots in the lowest 10% of the scores, %": 81.81818181818183,
+    "lowest 10%: blind, %": 15.606936416184972
+   },
+   "v6": {
+    "blind %": 2.085747392815759,
+    "auc best score": 95.19189677843524,
+    "auc gap 1-10": 74.67455621301775,
+    "blind spots in the lowest 10% of the scores, %": 81.94444444444444,
+    "lowest 10%: blind, %": 17.052023121387283
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "blind %": 1.998841251448436,
+    "auc best score": 95.69372866035206,
+    "auc gap 1-10": 80.78285716733711,
+    "blind spots in the lowest 10% of the scores, %": 86.95652173913044,
+    "lowest 10%: blind, %": 17.341040462427745
+   },
+   "v5": {
+    "blind %": 2.0278099652375436,
+    "auc best score": 93.58367829686576,
+    "auc gap 1-10": 72.82757455436344,
+    "blind spots in the lowest 10% of the scores, %": 78.57142857142857,
+    "lowest 10%: blind, %": 15.895953757225435
+   }
+  },
+  "chroma": {
+   "v1": {
+    "blind %": 3.0996523754345304,
+    "auc best score": 96.84645795789503,
+    "auc gap 1-10": 83.8428118408002,
+    "blind spots in the lowest 10% of the scores, %": 86.91588785046729,
+    "lowest 10%: blind, %": 26.878612716763005
+   },
+   "v5": {
+    "blind %": 3.1286210892236386,
+    "auc best score": 98.25530524543682,
+    "auc gap 1-10": 85.07470538720538,
+    "blind spots in the lowest 10% of the scores, %": 92.5925925925926,
+    "lowest 10%: blind, %": 28.901734104046245
+   }
+  },
+  "milvus": {
+   "v1": {
+    "blind %": 5.301274623406721,
+    "auc best score": 92.91706994167765,
+    "auc gap 1-10": 78.15177181905865,
+    "blind spots in the lowest 10% of the scores, %": 70.49180327868852,
+    "lowest 10%: blind, %": 37.283236994219656
+   },
+   "v5": {
+    "blind %": 5.648899188876014,
+    "auc best score": 95.11143651149791,
+    "auc gap 1-10": 79.67564929186052,
+    "blind spots in the lowest 10% of the scores, %": 77.94871794871796,
+    "lowest 10%: blind, %": 43.93063583815029
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "blind %": 8.487833140208574,
+    "auc best score": 97.75191311027488,
+    "auc gap 1-10": 83.78385824347144,
+    "blind spots in the lowest 10% of the scores, %": 82.25255972696246,
+    "lowest 10%: blind, %": 69.65317919075144
+   },
+   "v5": {
+    "blind %": 8.082271147161066,
+    "auc best score": 97.22332358486196,
+    "auc gap 1-10": 82.82546395607201,
+    "blind spots in the lowest 10% of the scores, %": 82.79569892473118,
+    "lowest 10%: blind, %": 66.76300578034682
+   },
+   "v6": {
+    "blind %": 7.850521436848204,
+    "auc best score": 97.48112350661387,
+    "auc gap 1-10": 83.61883461651341,
+    "blind spots in the lowest 10% of the scores, %": 83.02583025830258,
+    "lowest 10%: blind, %": 65.02890173410405
+   }
+  }
+ },
+ "bge-small|triviaqa": {
+  "qdrant": {
+   "v1": {
+    "blind %": 4.466666666666667,
+    "auc best score": 88.04199518805137,
+    "auc gap 1-10": 79.29768464030164,
+    "blind spots in the lowest 10% of the scores, %": 55.970149253731336,
+    "lowest 10%: blind, %": 25.0
+   },
+   "v5": {
+    "blind %": 4.8,
+    "auc best score": 88.3933434484905,
+    "auc gap 1-10": 81.04429271708683,
+    "blind spots in the lowest 10% of the scores, %": 48.61111111111111,
+    "lowest 10%: blind, %": 23.333333333333332
+   },
+   "v6": {
+    "blind %": 4.8,
+    "auc best score": 88.12271436352319,
+    "auc gap 1-10": 79.13821778711485,
+    "blind spots in the lowest 10% of the scores, %": 52.083333333333336,
+    "lowest 10%: blind, %": 25.0
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "blind %": 4.966666666666667,
+    "auc best score": 88.91569895409359,
+    "auc gap 1-10": 81.502545909948,
+    "blind spots in the lowest 10% of the scores, %": 53.691275167785236,
+    "lowest 10%: blind, %": 26.666666666666668
+   },
+   "v5": {
+    "blind %": 5.233333333333333,
+    "auc best score": 89.94916556700893,
+    "auc gap 1-10": 83.05436752690147,
+    "blind spots in the lowest 10% of the scores, %": 56.68789808917197,
+    "lowest 10%: blind, %": 29.666666666666668
+   }
+  },
+  "chroma": {
+   "v1": {
+    "blind %": 7.433333333333334,
+    "auc best score": 89.87826008322689,
+    "auc gap 1-10": 82.97005672799146,
+    "blind spots in the lowest 10% of the scores, %": 52.91479820627802,
+    "lowest 10%: blind, %": 39.33333333333333
+   },
+   "v5": {
+    "blind %": 7.3999999999999995,
+    "auc best score": 89.17524435882967,
+    "auc gap 1-10": 82.41208270905895,
+    "blind spots in the lowest 10% of the scores, %": 51.35135135135135,
+    "lowest 10%: blind, %": 38.0
+   }
+  },
+  "milvus": {
+   "v1": {
+    "blind %": 11.333333333333332,
+    "auc best score": 86.18996019460415,
+    "auc gap 1-10": 80.90181335692172,
+    "blind spots in the lowest 10% of the scores, %": 40.588235294117645,
+    "lowest 10%: blind, %": 46.0
+   },
+   "v5": {
+    "blind %": 11.166666666666666,
+    "auc best score": 85.85069026350425,
+    "auc gap 1-10": 79.73296743300384,
+    "blind spots in the lowest 10% of the scores, %": 42.08955223880597,
+    "lowest 10%: blind, %": 47.0
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "blind %": 14.499999999999998,
+    "auc best score": 89.42188165176671,
+    "auc gap 1-10": 82.40823642759517,
+    "blind spots in the lowest 10% of the scores, %": 42.758620689655174,
+    "lowest 10%: blind, %": 62.0
+   },
+   "v5": {
+    "blind %": 15.766666666666667,
+    "auc best score": 90.52516123958499,
+    "auc gap 1-10": 82.60599479113941,
+    "blind spots in the lowest 10% of the scores, %": 42.49471458773784,
+    "lowest 10%: blind, %": 67.0
+   },
+   "v6": {
+    "blind %": 15.166666666666668,
+    "auc best score": 89.74666983311384,
+    "auc gap 1-10": 82.33588808048533,
+    "blind spots in the lowest 10% of the scores, %": 42.857142857142854,
+    "lowest 10%: blind, %": 65.0
+   }
+  }
+ },
+ "bge-small|popqa": {
+  "qdrant": {
+   "v1": {
+    "blind %": 14.633333333333335,
+    "auc best score": 78.76278930763627,
+    "auc gap 1-10": 76.22267248609998,
+    "blind spots in the lowest 10% of the scores, %": 25.05694760820046,
+    "lowest 10%: blind, %": 36.666666666666664
+   },
+   "v5": {
+    "blind %": 14.733333333333334,
+    "auc best score": 78.51381877102799,
+    "auc gap 1-10": 76.76334381710824,
+    "blind spots in the lowest 10% of the scores, %": 23.755656108597282,
+    "lowest 10%: blind, %": 35.0
+   },
+   "v6": {
+    "blind %": 15.6,
+    "auc best score": 79.6947364334805,
+    "auc gap 1-10": 76.11812391137036,
+    "blind spots in the lowest 10% of the scores, %": 25.213675213675213,
+    "lowest 10%: blind, %": 39.33333333333333
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "blind %": 16.066666666666666,
+    "auc best score": 81.73721817025302,
+    "auc gap 1-10": 77.89706643288655,
+    "blind spots in the lowest 10% of the scores, %": 28.008298755186722,
+    "lowest 10%: blind, %": 45.0
+   },
+   "v5": {
+    "blind %": 16.133333333333333,
+    "auc best score": 81.67570523853946,
+    "auc gap 1-10": 78.22214685516825,
+    "blind spots in the lowest 10% of the scores, %": 26.859504132231404,
+    "lowest 10%: blind, %": 43.333333333333336
+   }
+  },
+  "chroma": {
+   "v1": {
+    "blind %": 23.433333333333334,
+    "auc best score": 82.35307231709862,
+    "auc gap 1-10": 77.28486225152356,
+    "blind spots in the lowest 10% of the scores, %": 25.746799431009958,
+    "lowest 10%: blind, %": 60.333333333333336
+   },
+   "v5": {
+    "blind %": 23.400000000000002,
+    "auc best score": 81.95898080580413,
+    "auc gap 1-10": 77.82944539907116,
+    "blind spots in the lowest 10% of the scores, %": 24.92877492877493,
+    "lowest 10%: blind, %": 58.333333333333336
+   }
+  },
+  "milvus": {
+   "v1": {
+    "blind %": 24.46666666666667,
+    "auc best score": 79.16030359947187,
+    "auc gap 1-10": 77.29548400595463,
+    "blind spots in the lowest 10% of the scores, %": 23.160762942779293,
+    "lowest 10%: blind, %": 56.666666666666664
+   },
+   "v5": {
+    "blind %": 27.200000000000003,
+    "auc best score": 79.87760809451986,
+    "auc gap 1-10": 78.3670960371328,
+    "blind spots in the lowest 10% of the scores, %": 22.54901960784314,
+    "lowest 10%: blind, %": 61.33333333333333
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "blind %": 37.9,
+    "auc best score": 84.27178150069562,
+    "auc gap 1-10": 79.39176605384398,
+    "blind spots in the lowest 10% of the scores, %": 21.196130167106418,
+    "lowest 10%: blind, %": 80.33333333333333
+   },
+   "v5": {
+    "blind %": 36.733333333333334,
+    "auc best score": 83.96506782380536,
+    "auc gap 1-10": 78.7610513693849,
+    "blind spots in the lowest 10% of the scores, %": 21.687840290381125,
+    "lowest 10%: blind, %": 79.66666666666666
+   },
+   "v6": {
+    "blind %": 35.6,
+    "auc best score": 83.06275734524391,
+    "auc gap 1-10": 79.15118233419406,
+    "blind spots in the lowest 10% of the scores, %": 21.06741573033708,
+    "lowest 10%: blind, %": 75.0
+   }
+  }
+ },
+ "marco|marco": {
+  "qdrant": {
+   "v1": {
+    "blind %": 3.833333333333333,
+    "auc best score": 95.03187401100142,
+    "auc gap 1-10": 71.30464923517444,
+    "blind spots in the lowest 10% of the scores, %": 84.34782608695653,
+    "lowest 10%: blind, %": 32.33333333333333
+   },
+   "v5": {
+    "blind %": 3.4666666666666663,
+    "auc best score": 93.55676264343391,
+    "auc gap 1-10": 65.98059657883553,
+    "blind spots in the lowest 10% of the scores, %": 79.8076923076923,
+    "lowest 10%: blind, %": 27.666666666666668
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "blind %": 3.966666666666667,
+    "auc best score": 96.35484877741447,
+    "auc gap 1-10": 78.2063884213873,
+    "blind spots in the lowest 10% of the scores, %": 85.71428571428571,
+    "lowest 10%: blind, %": 34.0
+   },
+   "v5": {
+    "blind %": 4.333333333333334,
+    "auc best score": 96.00696864111498,
+    "auc gap 1-10": 76.76869471991424,
+    "blind spots in the lowest 10% of the scores, %": 85.38461538461539,
+    "lowest 10%: blind, %": 37.0
+   }
+  },
+  "chroma": {
+   "v1": {
+    "blind %": 6.3,
+    "auc best score": 95.9661496125388,
+    "auc gap 1-10": 76.46434359347913,
+    "blind spots in the lowest 10% of the scores, %": 79.36507936507937,
+    "lowest 10%: blind, %": 50.0
+   }
+  },
+  "milvus": {
+   "v1": {
+    "blind %": 6.0,
+    "auc best score": 94.22399527186761,
+    "auc gap 1-10": 72.73463356973994,
+    "blind spots in the lowest 10% of the scores, %": 70.0,
+    "lowest 10%: blind, %": 42.0
+   },
+   "v5": {
+    "blind %": 3.5333333333333337,
+    "auc best score": 91.46086242192696,
+    "auc gap 1-10": 70.21195446662581,
+    "blind spots in the lowest 10% of the scores, %": 66.98113207547169,
+    "lowest 10%: blind, %": 23.666666666666668
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "blind %": 12.0,
+    "auc best score": 96.61058501683502,
+    "auc gap 1-10": 78.82328493265993,
+    "blind spots in the lowest 10% of the scores, %": 65.55555555555556,
+    "lowest 10%: blind, %": 78.66666666666666
+   },
+   "v5": {
+    "blind %": 12.366666666666665,
+    "auc best score": 96.4879598178722,
+    "auc gap 1-10": 77.94371098231522,
+    "blind spots in the lowest 10% of the scores, %": 64.15094339622641,
+    "lowest 10%: blind, %": 79.33333333333333
+   }
+  }
+ },
+ "minilm|nq": {
+  "qdrant": {
+   "v1": {
+    "blind %": 0.9269988412514484,
+    "auc best score": 89.5093201754386,
+    "auc gap 1-10": 66.90515350877193,
+    "blind spots in the lowest 10% of the scores, %": 78.125,
+    "lowest 10%: blind, %": 7.225433526011561
+   },
+   "v5": {
+    "blind %": 0.8111239860950173,
+    "auc best score": 92.84149699599466,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 78.57142857142857,
+    "lowest 10%: blind, %": 6.358381502890173
+   }
+  },
+  "weaviate": {
+   "v5": {
+    "blind %": 0.8111239860950173,
+    "auc best score": 93.80528204272363,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 85.71428571428571,
+    "lowest 10%: blind, %": 6.9364161849710975
+   }
+  },
+  "chroma": {
+   "v5": {
+    "blind %": 1.593279258400927,
+    "auc best score": 97.74453394706559,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 96.36363636363636,
+    "lowest 10%: blind, %": 15.31791907514451
+   }
+  },
+  "milvus": {
+   "v1": {
+    "blind %": 1.2746234067207416,
+    "auc best score": 90.5669814340589,
+    "auc gap 1-10": 68.52259389671362,
+    "blind spots in the lowest 10% of the scores, %": 72.72727272727273,
+    "lowest 10%: blind, %": 9.248554913294797
+   },
+   "v5": {
+    "blind %": 2.6651216685979144,
+    "auc best score": 91.69675207039337,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 76.08695652173914,
+    "lowest 10%: blind, %": 20.23121387283237
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "blind %": 5.098493626882966,
+    "auc best score": 98.19251928626929,
+    "auc gap 1-10": 78.97293678543679,
+    "blind spots in the lowest 10% of the scores, %": 92.04545454545455,
+    "lowest 10%: blind, %": 46.82080924855491
+   },
+   "v5": {
+    "blind %": 4.8088064889918885,
+    "auc best score": 98.38654679582604,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 92.7710843373494,
+    "lowest 10%: blind, %": 44.50867052023121
+   }
+  }
+ },
+ "minilm|triviaqa": {
+  "qdrant": {
+   "v1": {
+    "blind %": 3.6666666666666665,
+    "auc best score": 90.87071406102548,
+    "auc gap 1-10": 79.88188109468386,
+    "blind spots in the lowest 10% of the scores, %": 64.54545454545455,
+    "lowest 10%: blind, %": 23.666666666666668
+   },
+   "v5": {
+    "blind %": 4.0,
+    "auc best score": 91.79253472222221,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 66.66666666666666,
+    "lowest 10%: blind, %": 26.666666666666668
+   }
+  },
+  "weaviate": {
+   "v5": {
+    "blind %": 4.433333333333334,
+    "auc best score": 93.38073121415327,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 74.43609022556392,
+    "lowest 10%: blind, %": 33.0
+   }
+  },
+  "chroma": {
+   "v5": {
+    "blind %": 6.0,
+    "auc best score": 92.73167848699764,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 69.44444444444444,
+    "lowest 10%: blind, %": 41.66666666666667
+   }
+  },
+  "milvus": {
+   "v1": {
+    "blind %": 4.633333333333333,
+    "auc best score": 87.98302148215018,
+    "auc gap 1-10": 75.01188144206759,
+    "blind spots in the lowest 10% of the scores, %": 56.11510791366906,
+    "lowest 10%: blind, %": 26.0
+   },
+   "v5": {
+    "blind %": 6.933333333333333,
+    "auc best score": 90.29274920101389,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 59.61538461538461,
+    "lowest 10%: blind, %": 41.333333333333336
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "blind %": 12.466666666666667,
+    "auc best score": 92.88358700123406,
+    "auc gap 1-10": 78.37319931088132,
+    "blind spots in the lowest 10% of the scores, %": 55.88235294117647,
+    "lowest 10%: blind, %": 69.66666666666667
+   },
+   "v5": {
+    "blind %": 12.533333333333333,
+    "auc best score": 93.24646471198754,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 55.053191489361694,
+    "lowest 10%: blind, %": 69.0
+   }
+  }
+ },
+ "minilm|popqa": {
+  "qdrant": {
+   "v1": {
+    "blind %": 7.033333333333333,
+    "auc best score": 84.5666540352332,
+    "auc gap 1-10": 68.88767483631531,
+    "blind spots in the lowest 10% of the scores, %": 45.497630331753555,
+    "lowest 10%: blind, %": 32.0
+   },
+   "v5": {
+    "blind %": 6.533333333333332,
+    "auc best score": 87.1748449736528,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 50.51020408163265,
+    "lowest 10%: blind, %": 33.0
+   }
+  },
+  "weaviate": {
+   "v5": {
+    "blind %": 6.7333333333333325,
+    "auc best score": 89.39518326385891,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 53.960396039603964,
+    "lowest 10%: blind, %": 36.333333333333336
+   }
+  },
+  "chroma": {
+   "v5": {
+    "blind %": 10.7,
+    "auc best score": 88.29479079816596,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 48.28660436137071,
+    "lowest 10%: blind, %": 51.66666666666667
+   }
+  },
+  "milvus": {
+   "v1": {
+    "blind %": 10.266666666666667,
+    "auc best score": 83.74295652341715,
+    "auc gap 1-10": 72.65925011095888,
+    "blind spots in the lowest 10% of the scores, %": 38.961038961038966,
+    "lowest 10%: blind, %": 40.0
+   },
+   "v5": {
+    "blind %": 12.533333333333333,
+    "auc best score": 84.23827111442657,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 38.56382978723404,
+    "lowest 10%: blind, %": 48.333333333333336
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "blind %": 24.0,
+    "auc best score": 89.66362085769981,
+    "auc gap 1-10": 72.51608187134502,
+    "blind spots in the lowest 10% of the scores, %": 36.388888888888886,
+    "lowest 10%: blind, %": 87.33333333333333
+   },
+   "v5": {
+    "blind %": 22.8,
+    "auc best score": 89.44846554353644,
+    "auc gap 1-10": NaN,
+    "blind spots in the lowest 10% of the scores, %": 36.11111111111111,
+    "lowest 10%: blind, %": 82.33333333333334
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "source": "GET /telemetry?details_level=6, Qdrant 1.16.2, fifth build, six cores",
+ "graphs": 3,
+ "segments": [
+  {
+   "segment_type": "plain",
+   "num_vectors": 468,
+   "num_indexed_vectors": 0,
+   "is_appendable": true
+  },
+  {
+   "segment_type": "indexed",
+   "num_vectors": 890320,
+   "num_indexed_vectors": 890320,
+   "is_appendable": false
+  },
+  {
+   "segment_type": "indexed",
+   "num_vectors": 979680,
+   "num_indexed_vectors": 979680,
+   "is_appendable": false
+  },
+  {
+   "segment_type": "indexed",
+   "num_vectors": 811000,
+   "num_indexed_vectors": 811000,
+   "is_appendable": false
+  }
+ ]
+}

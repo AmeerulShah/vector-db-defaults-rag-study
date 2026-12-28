@@ -1,0 +1,423 @@
+[
+ {
+  "q": "what degree is a crock pot on low",
+  "hits": 0,
+  "right": "Slow cooker",
+  "right_score": 0.705,
+  "got": "Academic degree",
+  "got_score": 0.629,
+  "others": [
+   "Academic degree",
+   "British undergraduate degree classification",
+   "Bachelor's degree",
+   "University of Missouri College of Agriculture, Food and Natural Resources",
+   "Qualification types in the United Kingdom"
+  ],
+  "gold": null,
+  "exact": null,
+  "default": null
+ },
+ {
+  "q": "who did the original spirit in the sky",
+  "hits": 0,
+  "right": "Spirit in the Sky",
+  "right_score": 0.77,
+  "got": "Spirit of St. Louis",
+  "got_score": 0.685,
+  "others": [
+   "Spirit of St. Louis",
+   "The Spirit of St. Louis (film)",
+   "Spirit of St. Louis",
+   "Thomas Paine",
+   "Richard Deacon (actor)"
+  ],
+  "gold": [
+   "Norman Greenbaum"
+  ],
+  "exact": "Norman Greenbaum",
+  "default": "Charles Lindbergh"
+ },
+ {
+  "q": "who plays the saint of killers on preacher",
+  "hits": 0,
+  "right": "Saint of Killers",
+  "right_score": 0.818,
+  "got": "The Preacher's Wife",
+  "got_score": 0.674,
+  "others": [
+   "The Preacher's Wife",
+   "Olivia Benson",
+   "True Detective (season 1)",
+   "Homicide: Life on the Street",
+   "A Million Ways to Die in the West"
+  ],
+  "gold": [
+   "Graham McTavish"
+  ],
+  "exact": "Graham McTavish",
+  "default": "Whitney Houston"
+ },
+ {
+  "q": "who was suite judy blue eyes written about",
+  "hits": 0,
+  "right": "Suite: Judy Blue Eyes",
+  "right_score": 0.795,
+  "got": "Eyes of Laura Mars",
+  "got_score": 0.636,
+  "others": [
+   "Eyes of Laura Mars",
+   "Eyes Wide Shut",
+   "I Wandered Lonely as a Cloud",
+   "Susanna Moodie",
+   "Eyes Wide Shut"
+  ],
+  "gold": [
+   "singer/songwriter Judy Collins",
+   "Judy Collins"
+  ],
+  "exact": "Judy Collins",
+  "default": "Susanna Moodie"
+ },
+ {
+  "q": "when was the problem of cfc's discovered",
+  "hits": 0,
+  "right": "Chlorofluorocarbon",
+  "right_score": 0.783,
+  "got": "Farm Credit System",
+  "got_score": 0.669,
+  "others": [
+   "Farm Credit System",
+   "Bretton Woods system",
+   "1933 Banking Act",
+   "History of central banking in the United States",
+   "Federal Deposit Insurance Corporation"
+  ],
+  "gold": [
+   "late 1970s",
+   "1974",
+   "1973",
+   "1970s"
+  ],
+  "exact": "1974",
+  "default": "1988"
+ },
+ {
+  "q": "who validated the civil rights movement by proclaiming we shall overcome",
+  "hits": 10,
+  "right": "We Shall Overcome",
+  "right_score": 0.793,
+  "got": "We Shall Overcome",
+  "got_score": 0.793,
+  "others": [
+   "We Shall Overcome",
+   "We Shall Overcome",
+   "We Shall Overcome",
+   "Highlander Research and Education Center",
+   "We Shall Overcome"
+  ],
+  "gold": [
+   "President Lyndon Johnson",
+   "Guy Carawan",
+   "Lucille Simmons"
+  ],
+  "exact": "President Lyndon Johnson",
+  "default": "President Lyndon Johnson"
+ },
+ {
+  "q": "what year did return of the mack come out",
+  "hits": 0,
+  "right": "Return of the Mack",
+  "right_score": 0.784,
+  "got": "Neither One of Us (Wants to Be the First to Say Goodbye)",
+  "got_score": 0.637,
+  "others": [
+   "Neither One of Us (Wants to Be the First to Say Goodbye)",
+   "Back to Black",
+   "The Great Gatsby (2013 film)",
+   "Disco",
+   "Return to Innocence"
+  ],
+  "gold": [
+   "18 March 1996",
+   "March 1996",
+   "1996"
+  ],
+  "exact": "1996",
+  "default": "1972"
+ },
+ {
+  "q": "where does kevins family go in home alone 2",
+  "hits": 0,
+  "right": "Home Alone 2: Lost in New York",
+  "right_score": 0.827,
+  "got": "Shameless (season 2)",
+  "got_score": 0.693,
+  "others": [
+   "Shameless (season 2)",
+   "Final Destination 2",
+   "A Place to Call Home (season 2)",
+   "List of Kenan & Kel episodes",
+   "Ethan Zobelle"
+  ],
+  "gold": [
+   "Florida"
+  ],
+  "exact": "Florida",
+  "default": "They go to Canada."
+ },
+ {
+  "q": "when are two events said to be independent",
+  "hits": 0,
+  "right": "Independence (probability theory)",
+  "right_score": 0.803,
+  "got": "Article Two of the United States Constitution",
+  "got_score": 0.7,
+  "others": [
+   "Article Two of the United States Constitution",
+   "Lame-duck session",
+   "Independence Day (Pakistan)",
+   "1776 (musical)",
+   "Independence Hall"
+  ],
+  "gold": null,
+  "exact": null,
+  "default": null
+ },
+ {
+  "q": "make it or break it who goes to the olympics",
+  "hits": 0,
+  "right": "Make It or Break It",
+  "right_score": 0.778,
+  "got": "Great Britain at the 2018 Winter Olympics",
+  "got_score": 0.693,
+  "others": [
+   "Great Britain at the 2018 Winter Olympics",
+   "Bids for Olympic Games",
+   "Sport in England",
+   "Winning streak (sports)",
+   "Winning streak (sports)"
+  ],
+  "gold": [
+   "Payson",
+   "Jordan",
+   "Lauren",
+   "Colleen",
+   "Kaylie"
+  ],
+  "exact": "Payson, Lauren, Kaylie, Jordan, and Colleen",
+  "default": "Great Britain"
+ },
+ {
+  "q": "when did cricket go to 6 ball overs",
+  "hits": 10,
+  "right": "History of cricket",
+  "right_score": 0.852,
+  "got": "History of cricket",
+  "got_score": 0.852,
+  "others": [
+   "History of cricket",
+   "Boundary (cricket)",
+   "Over (cricket)",
+   "History of cricket",
+   "Boundary (cricket)"
+  ],
+  "gold": [
+   "1979/80",
+   "Since 1979/80"
+  ],
+  "exact": "1979/80",
+  "default": "1979/80"
+ },
+ {
+  "q": "when did seattle slew win the triple crown",
+  "hits": 0,
+  "right": "Seattle Slew",
+  "right_score": 0.866,
+  "got": "Seattle",
+  "got_score": 0.697,
+  "others": [
+   "Seattle",
+   "Seattle Mariners",
+   "Western Hockey League",
+   "Seattle Seahawks",
+   "Seattle SuperSonics"
+  ],
+  "gold": [
+   "1977",
+   "in 1977"
+  ],
+  "exact": "1977",
+  "default": "2001"
+ },
+ {
+  "q": "when was kudzu introduced to the united states",
+  "hits": 0,
+  "right": "Kudzu in the United States",
+  "right_score": 0.825,
+  "got": "Bushido",
+  "got_score": 0.677,
+  "others": [
+   "Bushido",
+   "Buddhism in the United States",
+   "Music of immigrant communities in the United States",
+   "Buddhism in the United States",
+   "History of the United States (1918–45)"
+  ],
+  "gold": [
+   "1876",
+   "in 1876"
+  ],
+  "exact": "1876",
+  "default": "not mentioned"
+ },
+ {
+  "q": "who hosted they think it's all over",
+  "hits": 0,
+  "right": "They Think It's All Over (TV series)",
+  "right_score": 0.774,
+  "got": "Top of the Pops",
+  "got_score": 0.652,
+  "others": [
+   "Top of the Pops",
+   "Hey Hey It's Saturday",
+   "MTV",
+   "The View (talk show)",
+   "Kelly Ripa"
+  ],
+  "gold": [
+   "Nick Hancock",
+   "Des Lynam",
+   "comedian Nick Hancock",
+   "Lee Mack"
+  ],
+  "exact": "Lee Mack",
+  "default": "Not mentioned in the passages."
+ },
+ {
+  "q": "who wrote the text for jeanie with the light brown hair",
+  "hits": 0,
+  "right": "Jeanie with the Light Brown Hair",
+  "right_score": 0.821,
+  "got": "Meeting at Night",
+  "got_score": 0.69,
+  "others": [
+   "Meeting at Night",
+   "Meeting at Night",
+   "Ezra Pound",
+   "Ezra Pound",
+   "She Walks in Beauty"
+  ],
+  "gold": [
+   "Stephen Foster"
+  ],
+  "exact": "Stephen Foster",
+  "default": "Ezra Pound"
+ },
+ {
+  "q": "where did they film the book of eli",
+  "hits": 0,
+  "right": "The Book of Eli",
+  "right_score": 0.812,
+  "got": "Jesus of Nazareth (miniseries)",
+  "got_score": 0.696,
+  "others": [
+   "Jesus of Nazareth (miniseries)",
+   "American Pie Presents: The Book of Love",
+   "The Hunger Games: Mockingjay – Part 1",
+   "Beowulf & Grendel",
+   "Beowulf: Return to the Shieldlands"
+  ],
+  "gold": [
+   "New Mexico",
+   "in New Mexico"
+  ],
+  "exact": "New Mexico",
+  "default": "Not mentioned"
+ },
+ {
+  "q": "who sings blame it on the bossa nova",
+  "hits": 0,
+  "right": "Blame It on the Bossa Nova",
+  "right_score": 0.81,
+  "got": "Blame It on the Boogie",
+  "got_score": 0.676,
+  "others": [
+   "Blame It on the Boogie",
+   "Blame It on the Boogie",
+   "King of Pop (album)",
+   "Nobody's Fault but Mine",
+   "It Ain't My Fault (Brothers Osborne song)"
+  ],
+  "gold": [
+   "Eydie Gormé"
+  ],
+  "exact": "Eydie Gormé",
+  "default": "Mick Jackson, The Jacksons"
+ },
+ {
+  "q": "where was the outlaw of josey wales filmed",
+  "hits": 0,
+  "right": "The Outlaw Josey Wales",
+  "right_score": 0.802,
+  "got": "Outlaw King",
+  "got_score": 0.715,
+  "others": [
+   "Outlaw King",
+   "Morris: A Life with Bells On",
+   "The Gospel of John (film)",
+   "Clash of the Titans (2010 film)",
+   "Hacksaw Ridge"
+  ],
+  "gold": [
+   "Kanab, Utah",
+   "Lake Powell",
+   "Wyoming",
+   "Utah",
+   "Oroville, California",
+   "Arizona"
+  ],
+  "exact": "Lake Powell, Kanab, Utah",
+  "default": "London and parts of south west England"
+ },
+ {
+  "q": "who ordered the forbidden city to be built",
+  "hits": 0,
+  "right": "History of the Forbidden City",
+  "right_score": 0.77,
+  "got": "History of urban planning",
+  "got_score": 0.685,
+  "others": [
+   "History of urban planning",
+   "History of urban planning",
+   "History of the city",
+   "History of Brasília",
+   "City-state"
+  ],
+  "gold": [
+   "Zhu Di"
+  ],
+  "exact": "Yongle Emperor",
+  "default": "Not applicable"
+ },
+ {
+  "q": "where was the salvation army's christmas collection kettle first introduced",
+  "hits": 0,
+  "right": "Christmas Kettle",
+  "right_score": 0.835,
+  "got": "Christmas lights",
+  "got_score": 0.65,
+  "others": [
+   "Christmas lights",
+   "Christmas carol",
+   "Advent wreath",
+   "Gingerbread house",
+   "Christmas lights"
+  ],
+  "gold": [
+   "San Francisco",
+   "in San Francisco"
+  ],
+  "exact": "San Francisco",
+  "default": "Truro Cathedral, Cornwall"
+ }
+]

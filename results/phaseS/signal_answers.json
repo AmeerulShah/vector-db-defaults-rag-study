@@ -1,0 +1,47 @@
+{
+ "pgvector": {
+  "best": 86.0,
+  "mean10": 78.0,
+  "tenth": 68.0,
+  "spread": 42.0,
+  "std": 44.0,
+  "coherence": 4.0,
+  "second search disagrees": 76.0
+ },
+ "milvus": {
+  "best": 81.0,
+  "mean10": 78.0,
+  "tenth": 70.0,
+  "spread": 20.0,
+  "std": 26.0,
+  "coherence": -2.0,
+  "second search disagrees": 83.0
+ },
+ "chroma": {
+  "best": 92.0,
+  "mean10": 85.0,
+  "tenth": 73.0,
+  "spread": 63.0,
+  "std": 56.0,
+  "coherence": 7.0,
+  "second search disagrees": 78.0
+ },
+ "weaviate": {
+  "best": 92.0,
+  "mean10": 100.0,
+  "tenth": 90.0,
+  "spread": 60.0,
+  "std": 67.0,
+  "coherence": 0.0,
+  "second search disagrees": 72.0
+ },
+ "qdrant": {
+  "best": 88.0,
+  "mean10": 86.0,
+  "tenth": 68.0,
+  "spread": 39.0,
+  "std": 41.0,
+  "coherence": 0.0,
+  "second search disagrees": 96.0
+ }
+}

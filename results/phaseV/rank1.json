@@ -1,0 +1,182 @@
+{
+ "graph (white-box)": {
+  "models": [
+   "qwen25-3b",
+   "llama32-3b",
+   "phi4-mini"
+  ],
+  "recall": 0.868800695249131,
+  "closest passage lost %": 10.37079953650058,
+  "first five all lost %": 5.533024333719583,
+  "failures that lose the closest %": 80.6179775280899,
+  "answer loss": 5.158906134515891,
+  "share of the loss on questions that lose the closest %": 87.96561604584528,
+  "share of the loss on questions that lose the first five %": 58.45272206303726,
+  "loss per question: closest lost, failure with closest kept, near miss with closest kept, first five lost": [
+   47.15821812596007,
+   6.666666666666667,
+   1.82648401826484,
+   58.119658119658126
+  ],
+  "n: closest lost, failure with closest kept, first five lost": [
+   217,
+   50,
+   117
+  ]
+ },
+ "cluster": {
+  "models": [
+   "qwen25-3b",
+   "llama32-3b",
+   "phi4-mini"
+  ],
+  "recall": 0.8576187717265353,
+  "closest passage lost %": 9.096176129779836,
+  "first five all lost %": 1.100811123986095,
+  "failures that lose the closest %": 45.30386740331492,
+  "answer loss": 2.557280118255728,
+  "share of the loss on questions that lose the closest %": 66.47398843930638,
+  "share of the loss on questions that lose the first five %": 4.046242774566474,
+  "loss per question: closest lost, failure with closest kept, near miss with closest kept, first five lost": [
+   19.5578231292517,
+   3.081232492997199,
+   2.080566622399292,
+   10.606060606060606
+  ],
+  "n: closest lost, failure with closest kept, first five lost": [
+   196,
+   119,
+   22
+  ]
+ },
+ "pgvector": {
+  "models": [
+   "qwen25-3b",
+   "qwen25-7b",
+   "llama32-3b",
+   "phi4-mini"
+  ],
+  "recall": 0.9040556199304751,
+  "closest passage lost %": 8.487833140208574,
+  "first five all lost %": 4.9826187717265356,
+  "failures that lose the closest %": 85.71428571428571,
+  "answer loss": 3.6585365853658534,
+  "share of the loss on questions that lose the closest %": 97.87878787878788,
+  "share of the loss on questions that lose the first five %": 70.3030303030303,
+  "loss per question: closest lost, failure with closest kept, near miss with closest kept, first five lost": [
+   47.5,
+   2.6785714285714284,
+   0.2652519893899204,
+   59.79381443298969
+  ],
+  "n: closest lost, failure with closest kept, first five lost": [
+   170,
+   28,
+   97
+  ]
+ },
+ "milvus": {
+  "models": [
+   "qwen25-3b",
+   "qwen25-7b",
+   "llama32-3b",
+   "phi4-mini"
+  ],
+  "recall": 0.9277230590961761,
+  "closest passage lost %": 5.301274623406721,
+  "first five all lost %": 1.4194669756662803,
+  "failures that lose the closest %": 76.2589928057554,
+  "answer loss": 2.0953436807095343,
+  "share of the loss on questions that lose the closest %": 79.8941798941799,
+  "share of the loss on questions that lose the first five %": 42.857142857142854,
+  "loss per question: closest lost, failure with closest kept, near miss with closest kept, first five lost": [
+   37.37623762376238,
+   -2.631578947368421,
+   1.7421602787456445,
+   69.82758620689656
+  ],
+  "n: closest lost, failure with closest kept, first five lost": [
+   101,
+   19,
+   29
+  ]
+ },
+ "chroma": {
+  "models": [
+   "qwen25-3b",
+   "qwen25-7b",
+   "llama32-3b",
+   "phi4-mini"
+  ],
+  "recall": 0.9617612977983777,
+  "closest passage lost %": 3.0996523754345304,
+  "first five all lost %": 1.1297798377752026,
+  "failures that lose the closest %": 83.11688311688312,
+  "answer loss": 1.352549889135255,
+  "share of the loss on questions that lose the closest %": 95.90163934426229,
+  "share of the loss on questions that lose the first five %": 44.26229508196721,
+  "loss per question: closest lost, failure with closest kept, near miss with closest kept, first five lost": [
+   49.57627118644068,
+   -13.88888888888889,
+   0.9615384615384616,
+   67.5
+  ],
+  "n: closest lost, failure with closest kept, first five lost": [
+   59,
+   9,
+   20
+  ]
+ },
+ "weaviate": {
+  "models": [
+   "qwen25-3b",
+   "qwen25-7b",
+   "llama32-3b",
+   "phi4-mini"
+  ],
+  "recall": 0.9721031286210893,
+  "closest passage lost %": 1.998841251448436,
+  "first five all lost %": 0.4055619930475087,
+  "failures that lose the closest %": 86.48648648648648,
+  "answer loss": 0.7317073170731708,
+  "share of the loss on questions that lose the closest %": 92.42424242424242,
+  "share of the loss on questions that lose the first five %": 30.303030303030305,
+  "loss per question: closest lost, failure with closest kept, near miss with closest kept, first five lost": [
+   36.30952380952381,
+   50.0,
+   -0.09689922480620156,
+   71.42857142857143
+  ],
+  "n: closest lost, failure with closest kept, first five lost": [
+   42,
+   3,
+   7
+  ]
+ },
+ "qdrant": {
+  "models": [
+   "qwen25-3b",
+   "qwen25-7b",
+   "llama32-3b",
+   "phi4-mini"
+  ],
+  "recall": 0.9759849362688297,
+  "closest passage lost %": 1.6512166859791424,
+  "first five all lost %": 0.2607184241019699,
+  "failures that lose the closest %": 64.28571428571429,
+  "answer loss": 0.7649667405764966,
+  "share of the loss on questions that lose the closest %": 84.05797101449275,
+  "share of the loss on questions that lose the first five %": 21.73913043478261,
+  "loss per question: closest lost, failure with closest kept, near miss with closest kept, first five lost": [
+   43.93939393939394,
+   3.571428571428571,
+   1.0775862068965518,
+   75.0
+  ],
+  "n: closest lost, failure with closest kept, first five lost": [
+   33,
+   7,
+   5
+  ]
+ }
+}

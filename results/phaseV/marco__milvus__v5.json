@@ -1,0 +1,37 @@
+{
+ "engine": "milvus",
+ "emb": "marco",
+ "build": "v5",
+ "n_docs": 2681468,
+ "load_s": 638.0,
+ "index_info": "{'index_type': 'AUTOINDEX', 'metric_type': 'COSINE', 'field_name': 'vector', 'index_name': 'vector', 'total_rows': 2681468, 'indexed_rows': 2681468, 'pending_index_rows': 941000, 'state': 'Finished'}",
+ "lat_ms": {
+  "marco_D": {
+   "mean": 6.929,
+   "p50": 4.694,
+   "p95": 13.835,
+   "p99": 56.034
+  },
+  "marco_EQ": {
+   "mean": 8.303,
+   "p50": 7.961,
+   "p95": 11.021,
+   "p99": 14.625
+  },
+  "marco_U512": {
+   "mean": 28.441,
+   "p50": 22.849,
+   "p95": 35.516,
+   "p99": 168.956
+  },
+  "marco_MX": {
+   "mean": 7.173,
+   "p50": 6.353,
+   "p95": 10.256,
+   "p99": 19.078
+  }
+ },
+ "thr": {
+  "marco": 0.7399837374687195
+ }
+}

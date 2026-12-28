@@ -1,0 +1,1672 @@
+vm default    Running    aarch64    6       14GiB     100GiB    docker     
+== Sun Dec 27 08:25:31 PST 2026 minilm pgvector v1
+$VDB/code/../results/phaseV/minilm__pgvector__v1: load 370s
+nq D {'mean': 2.663, 'p50': 2.303, 'p95': 3.778, 'p99': 9.191}
+nq threshold (10% quantile of best score on the calibration half) 0.6254
+nq U128 {'mean': 6.108, 'p50': 5.226, 'p95': 11.154, 'p99': 18.197}
+nq U256 {'mean': 8.812, 'p50': 8.255, 'p95': 14.655, 'p99': 21.142}
+nq U512 {'mean': 13.784, 'p50': 12.877, 'p95': 21.389, 'p99': 34.245}
+nq G {'mean': 6.896, 'p50': 3.337, 'p95': 27.536, 'p99': 60.258, 'flagged%': 9.56}
+triviaqa D {'mean': 4.764, 'p50': 4.16, 'p95': 9.037, 'p99': 15.927}
+triviaqa threshold (10% quantile of best score on the calibration half) 0.5211
+triviaqa U128 {'mean': 6.343, 'p50': 5.822, 'p95': 10.674, 'p99': 16.545}
+triviaqa U256 {'mean': 11.536, 'p50': 10.224, 'p95': 20.895, 'p99': 34.084}
+triviaqa U512 {'mean': 19.846, 'p50': 17.304, 'p95': 37.358, 'p99': 65.734}
+triviaqa G {'mean': 4.065, 'p50': 2.234, 'p95': 19.815, 'p99': 24.734, 'flagged%': 10.1}
+popqa D {'mean': 4.189, 'p50': 3.48, 'p95': 8.66, 'p99': 14.029}
+popqa threshold (10% quantile of best score on the calibration half) 0.5065
+popqa U128 {'mean': 7.403, 'p50': 7.076, 'p95': 11.659, 'p99': 15.854}
+popqa U256 {'mean': 15.941, 'p50': 14.074, 'p95': 29.074, 'p99': 44.279}
+popqa U512 {'mean': 23.475, 'p50': 22.368, 'p95': 36.989, 'p99': 51.156}
+popqa G {'mean': 8.652, 'p50': 4.081, 'p95': 40.116, 'p99': 67.152, 'flagged%': 9.83}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/minilm__pgvector__v1
+vp Up 13 minutes
+disk 61 GB
+== Sun Dec 27 08:39:23 PST 2026 minilm qdrant v1
+$VDB/code/../results/phaseV/minilm__qdrant__v1: load 396s
+nq D {'mean': 3.054, 'p50': 2.541, 'p95': 5.382, 'p99': 9.522}
+nq threshold (10% quantile of best score on the calibration half) 0.6486
+nq U128 {'mean': 4.969, 'p50': 3.24, 'p95': 13.358, 'p99': 32.122}
+nq U256 {'mean': 4.232, 'p50': 3.935, 'p95': 5.466, 'p99': 10.219}
+nq EQ {'mean': 4.274, 'p50': 3.428, 'p95': 6.214, 'p99': 26.363}
+nq U512 {'mean': 5.379, 'p50': 5.157, 'p95': 7.668, 'p99': 9.872}
+nq G {'mean': 2.564, 'p50': 2.109, 'p95': 6.347, 'p99': 7.342, 'flagged%': 9.99}
+triviaqa D {'mean': 2.365, 'p50': 2.313, 'p95': 3.066, 'p99': 3.47}
+triviaqa threshold (10% quantile of best score on the calibration half) 0.5383
+triviaqa U128 {'mean': 2.593, 'p50': 2.519, 'p95': 3.35, 'p99': 3.902}
+triviaqa U256 {'mean': 3.272, 'p50': 3.203, 'p95': 4.255, 'p99': 4.631}
+triviaqa EQ {'mean': 2.92, 'p50': 2.775, 'p95': 3.944, 'p99': 5.764}
+triviaqa U512 {'mean': 5.046, 'p50': 4.941, 'p95': 6.749, 'p99': 8.317}
+triviaqa G {'mean': 2.814, 'p50': 2.256, 'p95': 7.173, 'p99': 8.682, 'flagged%': 9.97}
+popqa D {'mean': 2.38, 'p50': 2.265, 'p95': 3.183, 'p99': 3.474}
+popqa threshold (10% quantile of best score on the calibration half) 0.531
+popqa U128 {'mean': 2.699, 'p50': 2.581, 'p95': 3.51, 'p99': 3.862}
+popqa U256 {'mean': 3.837, 'p50': 3.664, 'p95': 5.05, 'p99': 6.763}
+popqa EQ {'mean': 2.933, 'p50': 2.819, 'p95': 3.935, 'p99': 4.416}
+popqa U512 {'mean': 5.457, 'p50': 5.493, 'p95': 6.579, 'p99': 7.141}
+popqa G {'mean': 3.033, 'p50': 2.357, 'p95': 7.524, 'p99': 9.084, 'flagged%': 10.93}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/minilm__qdrant__v1
+vq Up 10 minutes
+disk 66 GB
+== Sun Dec 27 08:49:40 PST 2026 minilm milvus v1
+$VDB/code/../results/phaseV/minilm__milvus__v1: load 613s
+nq D {'mean': 6.305, 'p50': 4.447, 'p95': 13.558, 'p99': 34.335}
+nq threshold (10% quantile of best score on the calibration half) 0.6468
+nq U128 {'mean': 12.197, 'p50': 9.598, 'p95': 17.954, 'p99': 75.531}
+nq U256 {'mean': 17.488, 'p50': 14.301, 'p95': 23.14, 'p99': 83.59}
+nq EQ {'mean': 8.148, 'p50': 7.549, 'p95': 10.835, 'p99': 17.975}
+nq U512 {'mean': 23.056, 'p50': 21.507, 'p95': 29.354, 'p99': 46.654}
+nq G {'mean': 8.535, 'p50': 4.44, 'p95': 29.852, 'p99': 54.314, 'flagged%': 9.82}
+triviaqa D {'mean': 7.486, 'p50': 4.835, 'p95': 19.439, 'p99': 46.332}
+triviaqa threshold (10% quantile of best score on the calibration half) 0.537
+triviaqa U128 {'mean': 9.562, 'p50': 8.554, 'p95': 13.044, 'p99': 26.908}
+triviaqa U256 {'mean': 14.962, 'p50': 12.691, 'p95': 19.796, 'p99': 59.928}
+triviaqa EQ {'mean': 10.092, 'p50': 6.593, 'p95': 19.1, 'p99': 76.945}
+triviaqa U512 {'mean': 18.566, 'p50': 17.053, 'p95': 23.518, 'p99': 33.267}
+triviaqa G {'mean': 6.94, 'p50': 3.97, 'p95': 26.008, 'p99': 35.277, 'flagged%': 9.8}
+popqa D {'mean': 5.028, 'p50': 4.199, 'p95': 8.093, 'p99': 18.985}
+popqa threshold (10% quantile of best score on the calibration half) 0.5286
+popqa U128 {'mean': 9.371, 'p50': 8.474, 'p95': 12.905, 'p99': 21.458}
+popqa U256 {'mean': 13.574, 'p50': 12.131, 'p95': 17.214, 'p99': 31.259}
+popqa EQ {'mean': 6.91, 'p50': 6.463, 'p95': 8.913, 'p99': 12.62}
+popqa U512 {'mean': 19.594, 'p50': 18.605, 'p95': 24.486, 'p99': 31.74}
+popqa G {'mean': 6.621, 'p50': 4.061, 'p95': 25.439, 'p99': 31.667, 'flagged%': 10.5}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/minilm__milvus__v1
+vm Up 21 minutes
+disk 50 GB
+PHASEV_DONE minilm pgvector qdrant milvus v1 Sun Dec 27 09:10:57 PST 2026
+vm default    Running    aarch64    6       10GiB     100GiB    docker     
+== Sun Dec 27 19:07:11 PST 2026 equal cost 2 minilm pgvector v5
+$VDB/code/../results/phaseV/minilm__pgvector__v5: load 1872s
+lists ready, threshold 0.6257
+first pass: default 2066, guard 1171, effort 110 993 searches/s
+try 0 {"default": 2058, "guard": 1151, "effort": 1165, "effort 512": 271, "mix": 1006} effort 90 mix 65 ratio 1.012
+EQUAL_COST_DONE pgvector {"default": 2058.151726131151, "guard": 1150.8451855288981, "effort": 1165.0308071088969, "effort 512": 271.49932618998815, "mix": 1005.7334834449913}
+GUARD_RUN_DONE timing
+vp Up 42 minutes
+disk 52 GB
+== Sun Dec 27 19:50:07 PST 2026 equal cost 2 minilm qdrant v5
+$VDB/code/../results/phaseV/minilm__qdrant__v5: load 503s
+lists ready, threshold 0.6486
+first pass: default 1608, guard 1065, effort 160 1016 searches/s
+try 0 {"default": 1858, "guard": 1458, "effort": 1540, "effort 512": 623, "mix": 1544} effort 152 mix 126 ratio 1.056
+try 1 {"default": 2135, "guard": 1607, "effort": 1544, "effort 512": 661, "mix": 1586} effort 169 mix 134 ratio 0.961
+EQUAL_COST_DONE qdrant {"default": 2134.678464201403, "guard": 1607.4215377262399, "effort": 1544.398850754966, "effort 512": 661.1549271395671, "mix": 1585.767772038107}
+GUARD_RUN_DONE timing
+vq Up 19 minutes
+disk 59 GB
+PHASEV_EQUAL2_DONE minilm pgvector qdrant v5 Sun Dec 27 20:10:11 PST 2026
+vm default    Running    aarch64    6       14GiB     100GiB    docker     
+== Sun Dec 27 20:10:46 PST 2026 equal cost 2 minilm milvus v5
+$VDB/code/../results/phaseV/minilm__milvus__v5: load 1223s
+lists ready, threshold 0.6436
+first pass: default 2460, guard 1460, effort 75 1353 searches/s
+try 0 {"default": 2376, "guard": 1464, "effort": 1562, "effort 512": 385, "mix": 1535} effort 65 mix 40 ratio 1.067
+try 1 {"default": 2420, "guard": 1454, "effort": 1429, "effort 512": 363, "mix": 1451} effort 75 mix 46 ratio 0.982
+EQUAL_COST_DONE milvus {"default": 2419.6335633758144, "guard": 1454.1556450170608, "effort": 1428.569504038619, "effort 512": 362.7919458111262, "mix": 1451.1584755379808}
+GUARD_RUN_DONE timing
+vm Up 33 minutes
+disk 43 GB
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+== Sun Dec 27 20:43:57 PST 2026 equal cost 2 minilm weaviate v5
+$VDB/code/../results/phaseV/minilm__weaviate__v5: load 940s
+lists ready, threshold 0.6477
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+first pass: default 1536, guard 906, effort 300 898 searches/s
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+try 0 {"default": 1733, "guard": 1181, "effort": 998, "effort 512": 658, "mix": 1169} effort 295 mix 198 ratio 0.845
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+try 1 {"default": 1559, "guard": 1089, "effort": 1316, "effort 512": 806, "mix": 1251} effort 224 mix 162 ratio 1.208
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+            Please make sure to close the connection using `client.close()`.
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+  self._target(*self._args, **self._kwargs)
+try 2 {"default": 1569, "guard": 1249, "effort": 903, "effort 512": 619, "mix": 901} effort 389 mix 244 ratio 0.723
+  np.savez_compressed(fn+".npz",**o); json.dump({"engine":eng,"emb":EMB,"build":tag,"n_docs":len(X),"threshold":thr,"tries":runs,"used":best},open(fn+".json","w"),indent=1); print("EQUAL_COST_DONE",eng,json.dumps(best["per_second"]),flush=True); os.path.exists("/tmp/timing_now") and os.remove("/tmp/timing_now"); os._exit(0)
+EQUAL_COST_DONE weaviate {"default": 1733.3840440806337, "guard": 1180.8601588010724, "effort": 998.0536250230833, "effort 512": 658.0321217160966, "mix": 1169.4790325083898}
+GUARD_RUN_DONE timing
+vw Up 42 minutes
+disk 63 GB
+PHASEV_EQUAL2_DONE minilm milvus weaviate v5 Sun Dec 27 21:26:02 PST 2026
+vm default    Running    aarch64    6       10GiB     100GiB    docker     
+== Sun Dec 27 21:26:17 PST 2026 equal cost 2 minilm chroma v5
+$VDB/code/../results/phaseV/minilm__chroma__v5: load 3202s
+lists ready, threshold 0.6429
+first pass: default 355, guard 183, effort 160 561 searches/s
+try 0 {"default": 459, "guard": 507, "effort": 428, "effort 512": 287, "mix": 485} effort 160 mix 130 ratio 0.845
+try 1 {"default": 495, "guard": 360, "effort": 544, "effort 512": 274, "mix": 571} effort 101 mix 100 ratio 1.509
+try 2 {"default": 528, "guard": 228, "effort": 340, "effort 512": 166, "mix": 406} effort 101 mix 100 ratio 1.495
+EQUAL_COST_DONE chroma {"default": 458.87507722249256, "guard": 506.57663204128147, "effort": 427.99939607050675, "effort 512": 287.3482885632596, "mix": 485.4848463166986}
+GUARD_RUN_DONE timing
+vc Up 51 seconds
+disk 58 GB
+PHASEV_EQUAL2_DONE minilm chroma v5 Sun Dec 27 22:55:56 PST 2026

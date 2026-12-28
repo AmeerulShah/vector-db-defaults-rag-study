@@ -1,0 +1,221 @@
+{
+ "white-box|nq": {
+  "recall shuffled, original": [
+   0.8712630359212051,
+   0.8695249130938587
+  ],
+  "complete misses % shuffled, original": [
+   3.7369640787949012,
+   3.679026651216686
+  ],
+  "failures % shuffled, original": [
+   10.168018539976826,
+   10.4480494399382
+  ],
+  "a failure in the original order also fails in the shuffled order %": 56.833142456227236,
+  "a failure in the original order fails again in another original-order build %": 56.74492628016633,
+  "a complete miss in the original order fails in the shuffled order %": 48.32142992046568
+ },
+ "white-box|triviaqa": {
+  "recall shuffled, original": [
+   0.7891,
+   0.7868222222222222
+  ],
+  "complete misses % shuffled, original": [
+   2.666666666666667,
+   2.777777777777778
+  ],
+  "failures % shuffled, original": [
+   18.033333333333335,
+   18.27777777777778
+  ],
+  "a failure in the original order also fails in the shuffled order %": 63.531574534117766,
+  "a failure in the original order fails again in another original-order build %": 64.9503007156289,
+  "a complete miss in the original order fails in the shuffled order %": 48.656723225688744
+ },
+ "white-box|popqa": {
+  "recall shuffled, original": [
+   0.5701333333333334,
+   0.5621222222222222
+  ],
+  "complete misses % shuffled, original": [
+   5.666666666666666,
+   6.222222222222222
+  ],
+  "failures % shuffled, original": [
+   45.7,
+   46.84444444444444
+  ],
+  "a failure in the original order also fails in the shuffled order %": 76.57129647189778,
+  "a failure in the original order fails again in another original-order build %": 77.13843655413922,
+  "a complete miss in the original order fails in the shuffled order %": 70.65879382055854
+ },
+ "mixed with other fields|white-box": {
+  "10": {
+   "failures left %": 4.634994206257242,
+   "share of repeated searches that are out-of-field %": 45.81589958158996,
+   "share of in-field questions repeated %": 7.502896871378911
+  },
+  "15": {
+   "failures left %": 3.7659327925840094,
+   "share of repeated searches that are out-of-field %": 52.932960893854755,
+   "share of in-field questions repeated %": 9.762456546929316
+  },
+  "20": {
+   "failures left %": 3.2444959443800694,
+   "share of repeated searches that are out-of-field %": 55.602094240837694,
+   "share of in-field questions repeated %": 12.282734646581691
+  },
+  "25": {
+   "failures left %": 2.8968713789107765,
+   "share of repeated searches that are out-of-field %": 55.0251256281407,
+   "share of in-field questions repeated %": 15.55619930475087
+  },
+  "30": {
+   "failures left %": 2.5202780996523755,
+   "share of repeated searches that are out-of-field %": 52.6536312849162,
+   "share of in-field questions repeated %": 19.640787949015063
+  },
+  "40": {
+   "failures left %": 2.1147161066048668,
+   "share of repeated searches that are out-of-field %": 48.611838658983764,
+   "share of in-field questions repeated %": 28.418308227114714
+  },
+  "in-field questions alone, 10%: failures left %": 3.679026651216686,
+  "yield per 5% band": [
+   77.3,
+   42.4,
+   18.9,
+   11.8,
+   6.7,
+   4.2,
+   2.9,
+   2.5,
+   1.3,
+   1.7,
+   1.3,
+   0.4,
+   1.7,
+   1.3,
+   1.3,
+   0.8,
+   0.0,
+   0.4,
+   0.8,
+   1.3
+  ],
+  "own share %": 25,
+  "own share: failures left %": 2.8968713789107765,
+  "own share: out-of-field share of repeated searches %": 55.0251256281407,
+  "out-of-field share of the stream %": 27.67651372302535,
+  "failures default %": 10.168018539976826
+ },
+ "pgvector|nq": {
+  "recall shuffled, original": [
+   0.9003186558516802,
+   0.9066483198146003
+  ],
+  "complete misses % shuffled, original": [
+   2.9837775202780996,
+   3.048957126303592
+  ],
+  "failures % shuffled, original": [
+   7.705677867902665,
+   7.669466975666281
+  ],
+  "a failure in the original order also fails in the shuffled order %": 49.837490579588994,
+  "original-order builds": 4
+ },
+ "pgvector|triviaqa": {
+  "recall shuffled, original": [
+   0.8211999999999999,
+   0.8261
+  ],
+  "complete misses % shuffled, original": [
+   1.9666666666666666,
+   1.866666666666667
+  ],
+  "failures % shuffled, original": [
+   14.933333333333335,
+   13.766666666666666
+  ],
+  "a failure in the original order also fails in the shuffled order %": 69.00726392251816,
+  "original-order builds": 1
+ },
+ "pgvector|popqa": {
+  "recall shuffled, original": [
+   0.6109,
+   0.6083000000000001
+  ],
+  "complete misses % shuffled, original": [
+   5.033333333333333,
+   5.1
+  ],
+  "failures % shuffled, original": [
+   39.233333333333334,
+   40.0
+  ],
+  "a failure in the original order also fails in the shuffled order %": 72.33333333333334,
+  "original-order builds": 1
+ },
+ "mixed with other fields|pgvector": {
+  "10": {
+   "failures left %": 3.273464658169177,
+   "share of repeated searches that are out-of-field %": 51.67364016736402,
+   "share of in-field questions repeated %": 6.691772885283894
+  },
+  "15": {
+   "failures left %": 2.578215527230591,
+   "share of repeated searches that are out-of-field %": 56.14525139664804,
+   "share of in-field questions repeated %": 9.096176129779836
+  },
+  "20": {
+   "failures left %": 2.172653534183082,
+   "share of repeated searches that are out-of-field %": 57.90575916230366,
+   "share of in-field questions repeated %": 11.645422943221321
+  },
+  "25": {
+   "failures left %": 1.94090382387022,
+   "share of repeated searches that are out-of-field %": 56.36515912897823,
+   "share of in-field questions repeated %": 15.092699884125144
+  },
+  "30": {
+   "failures left %": 1.7091541135573582,
+   "share of repeated searches that are out-of-field %": 53.9804469273743,
+   "share of in-field questions repeated %": 19.090382387022018
+  },
+  "40": {
+   "failures left %": 1.5353418308227114,
+   "share of repeated searches that are out-of-field %": 48.978522786799374,
+   "share of in-field questions repeated %": 28.215527230590965
+  },
+  "in-field questions alone, 10%: failures left %": 2.4333719582850524,
+  "yield per 5% band": [
+   70.2,
+   26.9,
+   13.9,
+   6.7,
+   3.8,
+   4.6,
+   0.4,
+   2.1,
+   1.7,
+   0.8,
+   1.3,
+   0.4,
+   1.3,
+   0.8,
+   0.4,
+   0.8,
+   0.8,
+   0.0,
+   0.8,
+   0.4
+  ],
+  "own share %": 20,
+  "own share: failures left %": 2.172653534183082,
+  "own share: out-of-field share of repeated searches %": 57.90575916230366,
+  "out-of-field share of the stream %": 27.67651372302535,
+  "failures default %": 7.705677867902665
+ }
+}

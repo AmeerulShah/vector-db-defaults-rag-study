@@ -1,0 +1,378 @@
+== 2026-12-27 09:11:17 qwen25-3b bge-small nq v1
+qwen25-3b bge-small nq nc accuracy 44.12% new 100 68 s
+ANSWERS_DONE qwen25-3b bge-small nq
+== 2026-12-27 09:12:34 llama32-3b bge-small nq v1
+llama32-3b bge-small nq nc accuracy 42.94% new 100 67 s
+ANSWERS_DONE llama32-3b bge-small nq
+== 2026-12-27 09:13:46 phi4-mini bge-small nq v1
+phi4-mini bge-small nq nc accuracy 39.41% new 100 75 s
+ANSWERS_DONE phi4-mini bge-small nq
+== 2026-12-27 09:15:07 qwen25-7b bge-small nq v1
+qwen25-7b bge-small nq nc accuracy 44.12% new 116 172 s
+qwen25-7b bge-small nq wbgraph accuracy 52.02% new 458 730 s
+qwen25-7b bge-small nq wbcluster accuracy 54.59% new 1073 1886 s
+ANSWERS_DONE qwen25-7b bge-small nq
+== 2026-12-27 09:46:42 llama32-3b bge-small triviaqa v5
+llama32-3b bge-small triviaqa exact accuracy 73.10% new 0 0 s
+llama32-3b bge-small triviaqa pgvector_D accuracy 68.20% new 107 80 s
+llama32-3b bge-small triviaqa pgvector_EQ accuracy 71.30% new 143 119 s
+llama32-3b bge-small triviaqa pgvector_U512 accuracy 72.70% new 150 126 s
+ANSWERS_DONE llama32-3b bge-small triviaqa
+== 2026-12-27 09:48:52 llama32-3b bge-small popqa v5
+llama32-3b bge-small popqa exact accuracy 46.85% new 0 1 s
+llama32-3b bge-small popqa pgvector_D accuracy 37.44% new 251 269 s
+llama32-3b bge-small popqa pgvector_EQ accuracy 41.84% new 363 378 s
+llama32-3b bge-small popqa pgvector_U512 accuracy 43.84% new 382 394 s
+ANSWERS_DONE llama32-3b bge-small popqa
+== 2026-12-27 09:56:23 llama32-3b bge-small triviaqa v5
+llama32-3b bge-small triviaqa qdrant_D accuracy 72.50% new 45 31 s
+llama32-3b bge-small triviaqa qdrant_EQ accuracy 72.60% new 53 37 s
+llama32-3b bge-small triviaqa qdrant_U512 accuracy 72.90% new 57 40 s
+ANSWERS_DONE llama32-3b bge-small triviaqa
+== 2026-12-27 09:57:08 llama32-3b bge-small popqa v5
+llama32-3b bge-small popqa qdrant_D accuracy 43.84% new 130 105 s
+llama32-3b bge-small popqa qdrant_EQ accuracy 44.44% new 162 136 s
+llama32-3b bge-small popqa qdrant_U512 accuracy 46.15% new 181 154 s
+ANSWERS_DONE llama32-3b bge-small popqa
+== 2026-12-27 10:00:36 qwen25-3b bge-small nq v1
+nothing to do qwen25-3b bge-small nq
+== 2026-12-27 10:00:43 llama32-3b bge-small nq v1
+nothing to do llama32-3b bge-small nq
+== 2026-12-27 10:00:50 phi4-mini bge-small nq v1
+nothing to do phi4-mini bge-small nq
+== 2026-12-27 10:01:00 qwen25-7b bge-small nq v1
+nothing to do qwen25-7b bge-small nq
+== 2026-12-27 10:01:08 llama32-3b bge-small triviaqa v5
+nothing to do llama32-3b bge-small triviaqa
+== 2026-12-27 10:01:12 llama32-3b bge-small popqa v5
+nothing to do llama32-3b bge-small popqa
+== 2026-12-27 10:02:52 qwen25-3b bge-small nq v1
+nothing to do qwen25-3b bge-small nq
+== 2026-12-27 10:03:00 llama32-3b bge-small nq v1
+nothing to do llama32-3b bge-small nq
+== 2026-12-27 10:03:07 phi4-mini bge-small nq v1
+nothing to do phi4-mini bge-small nq
+== 2026-12-27 10:03:17 qwen25-7b bge-small nq v1
+nothing to do qwen25-7b bge-small nq
+== 2026-12-27 10:03:25 llama32-3b bge-small triviaqa v5
+nothing to do llama32-3b bge-small triviaqa
+== 2026-12-27 10:03:29 llama32-3b bge-small popqa v5
+nothing to do llama32-3b bge-small popqa
+== 2026-12-27 10:03:37 qwen25-3b bge-small triviaqa v1
+qwen25-3b bge-small triviaqa exact accuracy 68.00% new 1000 808 s
+qwen25-3b bge-small triviaqa qdrant_D accuracy 67.20% new 1119 923 s
+qwen25-3b bge-small triviaqa qdrant_U512 accuracy 67.80% new 1126 929 s
+qwen25-3b bge-small triviaqa weaviate_D accuracy 67.20% new 1221 1018 s
+qwen25-3b bge-small triviaqa weaviate_U512 accuracy 67.70% new 1232 1029 s
+qwen25-3b bge-small triviaqa chroma_D accuracy 67.00% new 1325 1118 s
+qwen25-3b bge-small triviaqa chroma_U512 accuracy 67.90% new 1338 1130 s
+qwen25-3b bge-small triviaqa pgvector_D accuracy 63.40% new 1547 1329 s
+qwen25-3b bge-small triviaqa pgvector_U512 accuracy 67.70% new 1560 1343 s
+qwen25-3b bge-small triviaqa milvus_D accuracy 64.60% new 1788 1577 s
+qwen25-3b bge-small triviaqa milvus_U512 accuracy 68.00% new 1789 1579 s
+ANSWERS_DONE qwen25-3b bge-small triviaqa
+== 2026-12-27 10:29:59 qwen25-3b bge-small popqa v1
+11:11:33 yield mem=34%
+qwen25-3b bge-small popqa exact accuracy 46.15% new 984 902 s
+qwen25-3b bge-small popqa qdrant_D accuracy 46.15% new 1290 1167 s
+qwen25-3b bge-small popqa qdrant_U512 accuracy 46.35% new 1351 1216 s
+qwen25-3b bge-small popqa weaviate_D accuracy 44.64% new 1626 1449 s
+qwen25-3b bge-small popqa weaviate_U512 accuracy 45.25% new 1694 1501 s
+qwen25-3b bge-small popqa chroma_D accuracy 43.24% new 1948 1714 s
+qwen25-3b bge-small popqa chroma_U512 accuracy 44.64% new 2001 1758 s
+qwen25-3b bge-small popqa pgvector_D accuracy 40.84% new 2421 2156 s
+qwen25-3b bge-small popqa pgvector_U512 accuracy 45.35% new 2494 2223 s
+== 2026-12-27 14:00:39 qwen25-3b bge-small nq v1
+nothing to do qwen25-3b bge-small nq
+== 2026-12-27 14:00:46 llama32-3b bge-small nq v1
+nothing to do llama32-3b bge-small nq
+== 2026-12-27 14:00:54 phi4-mini bge-small nq v1
+nothing to do phi4-mini bge-small nq
+== 2026-12-27 14:01:04 qwen25-7b bge-small nq v1
+nothing to do qwen25-7b bge-small nq
+== 2026-12-27 14:01:11 qwen25-3b bge-small nq d32
+qwen25-3b bge-small nq exact accuracy 52.51% new 0 0 s
+qwen25-3b bge-small nq pgvector_D accuracy 51.26% new 21 17 s
+qwen25-3b bge-small nq pgvector_EQ accuracy 52.11% new 22 17 s
+qwen25-3b bge-small nq pgvector_MX accuracy 51.75% new 25 20 s
+qwen25-3b bge-small nq pgvector_U512 accuracy 52.51% new 25 20 s
+ANSWERS_DONE qwen25-3b bge-small nq
+== 2026-12-27 14:01:39 llama32-3b bge-small nq d32
+llama32-3b bge-small nq exact accuracy 57.16% new 0 0 s
+llama32-3b bge-small nq pgvector_D accuracy 56.01% new 21 16 s
+llama32-3b bge-small nq pgvector_EQ accuracy 56.67% new 22 17 s
+llama32-3b bge-small nq pgvector_MX accuracy 56.45% new 25 20 s
+llama32-3b bge-small nq pgvector_U512 accuracy 57.21% new 25 20 s
+ANSWERS_DONE llama32-3b bge-small nq
+== 2026-12-27 14:02:06 phi4-mini bge-small nq d32
+phi4-mini bge-small nq exact accuracy 55.79% new 0 0 s
+phi4-mini bge-small nq pgvector_D accuracy 54.77% new 21 19 s
+phi4-mini bge-small nq pgvector_EQ accuracy 55.39% new 22 19 s
+phi4-mini bge-small nq pgvector_MX accuracy 55.25% new 25 22 s
+phi4-mini bge-small nq pgvector_U512 accuracy 55.83% new 25 22 s
+ANSWERS_DONE phi4-mini bge-small nq
+== 2026-12-27 14:02:37 qwen25-7b bge-small nq d32
+qwen25-7b bge-small nq exact accuracy 57.12% new 0 0 s
+qwen25-7b bge-small nq pgvector_D accuracy 56.14% new 21 35 s
+qwen25-7b bge-small nq pgvector_EQ accuracy 56.76% new 22 36 s
+qwen25-7b bge-small nq pgvector_MX accuracy 56.59% new 25 41 s
+qwen25-7b bge-small nq pgvector_U512 accuracy 57.12% new 25 41 s
+ANSWERS_DONE qwen25-7b bge-small nq
+== 2026-12-27 14:03:25 qwen25-3b bge-small nq b16
+qwen25-3b bge-small nq exact accuracy 52.51% new 0 0 s
+qwen25-3b bge-small nq pgvector_D accuracy 48.74% new 52 40 s
+qwen25-3b bge-small nq pgvector_EQ accuracy 51.04% new 61 47 s
+qwen25-3b bge-small nq pgvector_MX accuracy 50.33% new 73 56 s
+qwen25-3b bge-small nq pgvector_U512 accuracy 52.11% new 74 57 s
+ANSWERS_DONE qwen25-3b bge-small nq
+== 2026-12-27 14:04:29 llama32-3b bge-small nq b16
+llama32-3b bge-small nq exact accuracy 57.16% new 0 0 s
+llama32-3b bge-small nq pgvector_D accuracy 53.22% new 52 39 s
+llama32-3b bge-small nq pgvector_EQ accuracy 55.39% new 61 46 s
+llama32-3b bge-small nq pgvector_MX accuracy 54.77% new 73 56 s
+llama32-3b bge-small nq pgvector_U512 accuracy 56.76% new 74 57 s
+ANSWERS_DONE llama32-3b bge-small nq
+== 2026-12-27 14:05:33 phi4-mini bge-small nq b16
+phi4-mini bge-small nq exact accuracy 55.79% new 0 0 s
+phi4-mini bge-small nq pgvector_D accuracy 51.80% new 52 43 s
+phi4-mini bge-small nq pgvector_EQ accuracy 54.19% new 61 50 s
+phi4-mini bge-small nq pgvector_MX accuracy 53.48% new 73 62 s
+phi4-mini bge-small nq pgvector_U512 accuracy 55.48% new 74 63 s
+ANSWERS_DONE phi4-mini bge-small nq
+== 2026-12-27 14:06:42 qwen25-7b bge-small nq b16
+qwen25-7b bge-small nq exact accuracy 57.12% new 0 0 s
+qwen25-7b bge-small nq pgvector_D accuracy 52.95% new 52 82 s
+qwen25-7b bge-small nq pgvector_EQ accuracy 55.70% new 62 97 s
+qwen25-7b bge-small nq pgvector_MX accuracy 54.90% new 74 118 s
+qwen25-7b bge-small nq pgvector_U512 accuracy 56.72% new 75 120 s
+ANSWERS_DONE qwen25-7b bge-small nq
+== 2026-12-27 14:08:47 llama32-3b bge-small triviaqa v6
+llama32-3b bge-small triviaqa exact accuracy 73.10% new 0 0 s
+llama32-3b bge-small triviaqa qdrant_D accuracy 71.90% new 52 37 s
+llama32-3b bge-small triviaqa qdrant_EQ accuracy 72.20% new 59 43 s
+llama32-3b bge-small triviaqa qdrant_MX accuracy 71.80% new 61 46 s
+llama32-3b bge-small triviaqa qdrant_U512 accuracy 72.90% new 64 48 s
+llama32-3b bge-small triviaqa pgvector_D accuracy 68.40% new 125 94 s
+llama32-3b bge-small triviaqa pgvector_EQ accuracy 72.00% new 141 110 s
+llama32-3b bge-small triviaqa pgvector_MX accuracy 71.30% new 153 119 s
+llama32-3b bge-small triviaqa pgvector_U512 accuracy 72.90% new 157 123 s
+ANSWERS_DONE llama32-3b bge-small triviaqa
+== 2026-12-27 14:10:53 llama32-3b bge-small triviaqa v5
+nothing to do llama32-3b bge-small triviaqa
+== 2026-12-27 14:10:57 llama32-3b bge-small popqa v6
+llama32-3b bge-small popqa exact accuracy 46.85% new 0 0 s
+llama32-3b bge-small popqa qdrant_D accuracy 43.04% new 124 124 s
+llama32-3b bge-small popqa qdrant_EQ accuracy 44.44% new 158 165 s
+llama32-3b bge-small popqa qdrant_MX accuracy 43.84% new 166 175 s
+llama32-3b bge-small popqa qdrant_U512 accuracy 46.05% new 182 194 s
+llama32-3b bge-small popqa pgvector_D accuracy 37.84% new 345 367 s
+llama32-3b bge-small popqa pgvector_EQ accuracy 41.84% new 411 450 s
+llama32-3b bge-small popqa pgvector_MX accuracy 41.04% new 462 508 s
+llama32-3b bge-small popqa pgvector_U512 accuracy 44.14% new 477 525 s
+ANSWERS_DONE llama32-3b bge-small popqa
+== 2026-12-27 14:19:48 llama32-3b bge-small popqa v5
+nothing to do llama32-3b bge-small popqa
+== 2026-12-27 14:19:52 llama32-3b bge-small nq v6
+llama32-3b bge-small nq exact accuracy 57.16% new 0 0 s
+llama32-3b bge-small nq qdrant_D accuracy 56.36% new 22 29 s
+llama32-3b bge-small nq qdrant_EQ accuracy 56.50% new 24 33 s
+llama32-3b bge-small nq qdrant_MX accuracy 56.41% new 24 33 s
+llama32-3b bge-small nq qdrant_U512 accuracy 56.98% new 24 33 s
+llama32-3b bge-small nq pgvector_D accuracy 53.17% new 75 95 s
+llama32-3b bge-small nq pgvector_EQ accuracy 55.34% new 81 110 s
+llama32-3b bge-small nq pgvector_MX accuracy 54.68% new 95 124 s
+llama32-3b bge-small nq pgvector_U512 accuracy 56.85% new 95 124 s
+ANSWERS_DONE llama32-3b bge-small nq
+== 2026-12-27 14:22:02 llama32-3b bge-small nq v5
+llama32-3b bge-small nq exact accuracy 57.16% new 0 0 s
+llama32-3b bge-small nq qdrant_D accuracy 56.45% new 20 21 s
+llama32-3b bge-small nq qdrant_EQ accuracy 56.67% new 23 23 s
+llama32-3b bge-small nq qdrant_U512 accuracy 57.16% new 23 23 s
+llama32-3b bge-small nq pgvector_D accuracy 53.30% new 69 78 s
+llama32-3b bge-small nq pgvector_EQ accuracy 55.48% new 78 89 s
+llama32-3b bge-small nq pgvector_U512 accuracy 56.81% new 79 90 s
+ANSWERS_DONE llama32-3b bge-small nq
+== 2026-12-27 14:23:43 qwen25-3b bge-small triviaqa v1
+nothing to do qwen25-3b bge-small triviaqa
+== 2026-12-27 14:23:47 qwen25-3b bge-small popqa v1
+qwen25-3b bge-small popqa milvus_D accuracy 44.04% new 169 117 s
+qwen25-3b bge-small popqa milvus_U512 accuracy 46.25% new 174 120 s
+ANSWERS_DONE qwen25-3b bge-small popqa
+== 2026-12-27 14:25:56 phi4-mini bge-small triviaqa v1
+phi4-mini bge-small triviaqa exact accuracy 73.40% new 1000 1233 s
+phi4-mini bge-small triviaqa qdrant_D accuracy 72.30% new 1119 1393 s
+phi4-mini bge-small triviaqa qdrant_U512 accuracy 72.90% new 1126 1402 s
+phi4-mini bge-small triviaqa weaviate_D accuracy 72.20% new 1221 1534 s
+phi4-mini bge-small triviaqa weaviate_U512 accuracy 72.80% new 1232 1549 s
+phi4-mini bge-small triviaqa chroma_D accuracy 71.60% new 1325 1678 s
+phi4-mini bge-small triviaqa chroma_U512 accuracy 72.60% new 1338 1701 s
+phi4-mini bge-small triviaqa pgvector_D accuracy 69.50% new 1547 1947 s
+phi4-mini bge-small triviaqa pgvector_U512 accuracy 72.80% new 1560 1969 s
+phi4-mini bge-small triviaqa milvus_D accuracy 71.10% new 1788 2278 s
+phi4-mini bge-small triviaqa milvus_U512 accuracy 73.20% new 1789 2280 s
+ANSWERS_DONE phi4-mini bge-small triviaqa
+== 2026-12-27 15:04:05 phi4-mini bge-small popqa v1
+phi4-mini bge-small popqa exact accuracy 55.06% new 984 1223 s
+phi4-mini bge-small popqa qdrant_D accuracy 52.95% new 1290 1600 s
+phi4-mini bge-small popqa qdrant_U512 accuracy 54.25% new 1351 1677 s
+phi4-mini bge-small popqa weaviate_D accuracy 51.25% new 1626 1967 s
+phi4-mini bge-small popqa weaviate_U512 accuracy 52.85% new 1694 2037 s
+phi4-mini bge-small popqa chroma_D accuracy 50.65% new 1948 2369 s
+phi4-mini bge-small popqa chroma_U512 accuracy 53.25% new 2001 2446 s
+phi4-mini bge-small popqa pgvector_D accuracy 47.25% new 2421 3043 s
+phi4-mini bge-small popqa pgvector_U512 accuracy 51.75% new 2494 3141 s
+phi4-mini bge-small popqa milvus_D accuracy 50.55% new 2869 3671 s
+phi4-mini bge-small popqa milvus_U512 accuracy 54.85% new 2874 3681 s
+ANSWERS_DONE phi4-mini bge-small popqa
+== 2026-12-27 16:05:39 qwen25-7b bge-small triviaqa v1
+16:54:17 yield mem=49%
+qwen25-7b bge-small triviaqa exact accuracy 75.30% new 1000 1815 s
+qwen25-7b bge-small triviaqa qdrant_D accuracy 74.60% new 1119 2038 s
+qwen25-7b bge-small triviaqa qdrant_U512 accuracy 75.30% new 1126 2050 s
+qwen25-7b bge-small triviaqa weaviate_D accuracy 74.30% new 1221 2226 s
+qwen25-7b bge-small triviaqa weaviate_U512 accuracy 75.20% new 1232 2251 s
+qwen25-7b bge-small triviaqa chroma_D accuracy 73.80% new 1325 2440 s
+qwen25-7b bge-small triviaqa chroma_U512 accuracy 75.00% new 1338 2465 s
+qwen25-7b bge-small triviaqa pgvector_D accuracy 70.60% new 1547 2830 s
+qwen25-7b bge-small triviaqa pgvector_U512 accuracy 75.10% new 1560 2854 s
+== 2026-12-27 19:01:18 qwen25-3b bge-small nq v1
+nothing to do qwen25-3b bge-small nq
+== 2026-12-27 19:01:25 llama32-3b bge-small nq v1
+nothing to do llama32-3b bge-small nq
+== 2026-12-27 19:06:52 phi4-mini bge-small nq v1
+nothing to do phi4-mini bge-small nq
+== 2026-12-27 19:07:02 qwen25-7b bge-small nq v1
+nothing to do qwen25-7b bge-small nq
+== 2026-12-27 19:07:09 qwen25-3b bge-small nq d32
+nothing to do qwen25-3b bge-small nq
+== 2026-12-27 19:07:17 llama32-3b bge-small nq d32
+nothing to do llama32-3b bge-small nq
+== 2026-12-27 19:07:24 phi4-mini bge-small nq d32
+nothing to do phi4-mini bge-small nq
+== 2026-12-27 19:07:34 qwen25-7b bge-small nq d32
+nothing to do qwen25-7b bge-small nq
+== 2026-12-27 19:07:41 qwen25-3b bge-small nq b16
+nothing to do qwen25-3b bge-small nq
+== 2026-12-27 19:07:49 llama32-3b bge-small nq b16
+nothing to do llama32-3b bge-small nq
+== 2026-12-27 19:07:56 phi4-mini bge-small nq b16
+nothing to do phi4-mini bge-small nq
+== 2026-12-27 19:10:07 qwen25-7b bge-small nq b16
+nothing to do qwen25-7b bge-small nq
+== 2026-12-27 19:10:14 llama32-3b bge-small triviaqa v6
+nothing to do llama32-3b bge-small triviaqa
+== 2026-12-27 19:10:18 llama32-3b bge-small triviaqa v5
+llama32-3b bge-small triviaqa weaviate_EQ accuracy 73.20% new 31 30 s
+llama32-3b bge-small triviaqa weaviate_MX accuracy 72.90% new 35 33 s
+llama32-3b bge-small triviaqa weaviate_U512 accuracy 73.20% new 35 33 s
+llama32-3b bge-small triviaqa chroma_D accuracy 71.70% new 72 72 s
+llama32-3b bge-small triviaqa chroma_EQ accuracy 72.00% new 77 76 s
+llama32-3b bge-small triviaqa chroma_MX accuracy 72.00% new 78 77 s
+llama32-3b bge-small triviaqa chroma_U512 accuracy 72.60% new 79 78 s
+llama32-3b bge-small triviaqa milvus_D accuracy 70.20% new 272 291 s
+llama32-3b bge-small triviaqa milvus_EQ accuracy 72.70% new 284 304 s
+llama32-3b bge-small triviaqa milvus_MX accuracy 71.90% new 307 329 s
+llama32-3b bge-small triviaqa milvus_U512 accuracy 73.10% new 307 329 s
+ANSWERS_DONE llama32-3b bge-small triviaqa
+== 2026-12-27 19:15:50 llama32-3b bge-small popqa v6
+nothing to do llama32-3b bge-small popqa
+== 2026-12-27 19:15:54 llama32-3b bge-small popqa v5
+llama32-3b bge-small popqa weaviate_EQ accuracy 43.14% new 92 107 s
+llama32-3b bge-small popqa weaviate_MX accuracy 43.04% new 100 119 s
+llama32-3b bge-small popqa weaviate_U512 accuracy 44.84% new 109 127 s
+llama32-3b bge-small popqa chroma_D accuracy 40.94% new 222 260 s
+llama32-3b bge-small popqa chroma_EQ accuracy 42.24% new 248 297 s
+llama32-3b bge-small popqa chroma_MX accuracy 41.84% new 257 306 s
+llama32-3b bge-small popqa chroma_U512 accuracy 44.24% new 272 322 s
+llama32-3b bge-small popqa milvus_D accuracy 40.64% new 589 676 s
+llama32-3b bge-small popqa milvus_EQ accuracy 45.55% new 631 721 s
+llama32-3b bge-small popqa milvus_MX accuracy 43.84% new 691 790 s
+llama32-3b bge-small popqa milvus_U512 accuracy 46.55% new 694 792 s
+ANSWERS_DONE llama32-3b bge-small popqa
+== 2026-12-27 19:29:13 llama32-3b bge-small nq v6
+nothing to do llama32-3b bge-small nq
+== 2026-12-27 19:29:17 llama32-3b bge-small nq v5
+llama32-3b bge-small nq weaviate_EQ accuracy 56.81% new 11 12 s
+llama32-3b bge-small nq weaviate_MX accuracy 56.76% new 12 13 s
+llama32-3b bge-small nq weaviate_U512 accuracy 57.03% new 13 14 s
+llama32-3b bge-small nq chroma_D accuracy 55.39% new 34 40 s
+llama32-3b bge-small nq chroma_EQ accuracy 56.10% new 35 42 s
+llama32-3b bge-small nq chroma_MX accuracy 55.79% new 37 44 s
+llama32-3b bge-small nq chroma_U512 accuracy 56.81% new 38 44 s
+llama32-3b bge-small nq milvus_D accuracy 54.63% new 182 193 s
+llama32-3b bge-small nq milvus_EQ accuracy 56.67% new 186 198 s
+llama32-3b bge-small nq milvus_MX accuracy 56.23% new 195 208 s
+llama32-3b bge-small nq milvus_U512 accuracy 57.12% new 195 208 s
+ANSWERS_DONE llama32-3b bge-small nq
+== 2026-12-27 19:32:55 qwen25-3b bge-small triviaqa v1
+nothing to do qwen25-3b bge-small triviaqa
+== 2026-12-27 19:32:59 qwen25-3b bge-small popqa v1
+nothing to do qwen25-3b bge-small popqa
+== 2026-12-27 19:33:07 phi4-mini bge-small triviaqa v1
+nothing to do phi4-mini bge-small triviaqa
+== 2026-12-27 19:33:11 phi4-mini bge-small popqa v1
+nothing to do phi4-mini bge-small popqa
+== 2026-12-27 19:33:21 qwen25-7b bge-small triviaqa v1
+qwen25-7b bge-small triviaqa milvus_D accuracy 73.10% new 228 1197 s
+qwen25-7b bge-small triviaqa milvus_U512 accuracy 75.40% new 229 1199 s
+ANSWERS_DONE qwen25-7b bge-small triviaqa
+== 2026-12-27 19:53:24 qwen25-7b bge-small popqa v1
+20:10:12 yield mem=49%
+== 2026-12-27 21:26:35 qwen25-7b bge-small popqa v1
+== 2026-12-28 01:08:10 qwen25-3b bge-small nq v1
+nothing to do qwen25-3b bge-small nq
+== 2026-12-28 01:08:17 llama32-3b bge-small nq v1
+nothing to do llama32-3b bge-small nq
+== 2026-12-28 01:08:24 phi4-mini bge-small nq v1
+nothing to do phi4-mini bge-small nq
+== 2026-12-28 01:08:35 qwen25-7b bge-small nq v1
+nothing to do qwen25-7b bge-small nq
+== 2026-12-28 01:08:42 qwen25-3b bge-small nq d32
+nothing to do qwen25-3b bge-small nq
+== 2026-12-28 01:08:49 llama32-3b bge-small nq d32
+nothing to do llama32-3b bge-small nq
+== 2026-12-28 01:09:00 phi4-mini bge-small nq d32
+nothing to do phi4-mini bge-small nq
+== 2026-12-28 01:09:10 qwen25-7b bge-small nq d32
+nothing to do qwen25-7b bge-small nq
+== 2026-12-28 01:09:17 qwen25-3b bge-small nq b16
+nothing to do qwen25-3b bge-small nq
+== 2026-12-28 01:09:24 llama32-3b bge-small nq b16
+nothing to do llama32-3b bge-small nq
+== 2026-12-28 01:09:32 phi4-mini bge-small nq b16
+nothing to do phi4-mini bge-small nq
+== 2026-12-28 01:09:39 qwen25-7b bge-small nq b16
+nothing to do qwen25-7b bge-small nq
+== 2026-12-28 01:09:46 llama32-3b bge-small triviaqa v6
+nothing to do llama32-3b bge-small triviaqa
+== 2026-12-28 01:09:50 llama32-3b bge-small triviaqa v5
+nothing to do llama32-3b bge-small triviaqa
+== 2026-12-28 01:09:54 llama32-3b bge-small popqa v6
+nothing to do llama32-3b bge-small popqa
+== 2026-12-28 01:09:58 llama32-3b bge-small popqa v5
+nothing to do llama32-3b bge-small popqa
+== 2026-12-28 01:10:02 llama32-3b bge-small nq v6
+nothing to do llama32-3b bge-small nq
+== 2026-12-28 01:10:07 llama32-3b bge-small nq v5
+nothing to do llama32-3b bge-small nq
+== 2026-12-28 01:10:14 qwen25-3b bge-small triviaqa v1
+nothing to do qwen25-3b bge-small triviaqa
+== 2026-12-28 01:10:18 qwen25-3b bge-small popqa v1
+nothing to do qwen25-3b bge-small popqa
+== 2026-12-28 01:10:25 phi4-mini bge-small triviaqa v1
+nothing to do phi4-mini bge-small triviaqa
+== 2026-12-28 01:10:29 phi4-mini bge-small popqa v1
+nothing to do phi4-mini bge-small popqa
+== 2026-12-28 01:10:40 qwen25-7b bge-small triviaqa v1
+nothing to do qwen25-7b bge-small triviaqa
+== 2026-12-28 01:10:44 qwen25-7b bge-small popqa v1
+01:24:17 yield mem=42%
+== 2026-12-28 03:02:09 qwen25-7b bge-small popqa v1
+03:02:29 yield mem=58%
+== 2026-12-28 04:30:46 qwen25-7b bge-small popqa v1
+qwen25-7b bge-small popqa pgvector_D accuracy 43.54% new 120 183 s
+qwen25-7b bge-small popqa pgvector_U512 accuracy 49.85% new 193 288 s
+qwen25-7b bge-small popqa milvus_D accuracy 47.85% new 568 1603 s
+qwen25-7b bge-small popqa milvus_U512 accuracy 51.35% new 573 1610 s
+ANSWERS_DONE qwen25-7b bge-small popqa
+PHASEA8_DONE Mon Dec 28 04:57:44 PST 2026

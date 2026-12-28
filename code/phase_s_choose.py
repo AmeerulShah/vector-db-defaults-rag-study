@@ -1,0 +1,33 @@
+"""Can a team choose the better repair without correct results? For a sample of questions, search with each repair (guard, uniform effort, mix; all at the same cost) and once with effort 512. A failure is exposed when the search with effort 512 finds a better best match (the metamorphic test). The repair with the fewest exposed failures is chosen
+and compared with the truth (exact search), on every product, question set and embedding model. With a sample of 1,000 questions the choice (and the threshold of the guard) comes from the sample and is judged on the remaining questions. The repeats of the guard are the search with effort 512 itself, so a failure that is left there is never exposed; the share of such failures is reported. -> results/phaseS/choose.json"""
+import json, os
+import numpy as np
+B=os.path.join(os.path.dirname(os.path.abspath(__file__)),".."); S=f"{B}/results/phaseS"; T=f"{B}/results/phaseT"; V=f"{B}/results/phaseV"; E=["qdrant","weaviate","chroma","milvus","pgvector"]; EPS=1e-6; XT={k:np.load(f"{T}/exact_{k}.npz") for k in ("bge-small","marco","minilm")}; o={}; SIZE=1000; REPS=2000
+miss=lambda I,J:~(I==J[:,:1]).any(1); low=lambda s,ref,q:s<np.quantile(ref,q)
+for em,q in (("bge-small","nq"),("marco","marco"),("bge-small","triviaqa"),("bge-small","popqa"),("minilm","nq"),("minilm","triviaqa"),("minilm","popqa")):
+    J=XT[em][f"{q}_I"][:,:10]
+    for e in E:
+        p=next((x for k in ("MX","EQ") for x in (f"{V}/{em}__{e}__{t}.npz" for t in ("v6","v5","v1")) if os.path.exists(x) and f"{q}_EQ_I" in np.load(x).files and (k=="EQ" or f"{q}_MX_I" in np.load(x).files or os.path.exists(x[:-4]+"mx.npz"))),None)
+        if not p: continue
+        z=np.load(p); mx=z if f"{q}_MX_I" in z.files else np.load(p[:-4]+"mx.npz") if os.path.exists(p[:-4]+"mx.npz") else None
+        s={k:z[f"{q}_{k}_S"][:,0].astype(float) for k in ("D","EQ","U512")}; b={k:miss(z[f"{q}_{k}_I"],J) for k in ("D","EQ","U512")}; cal=z[f"{q}_cal"]; h=s["U512"]; n=len(h)
+        if mx is not None: s["MX"]=mx[f"{q}_MX_S"][:,0].astype(float); b["MX"]=miss(mx[f"{q}_MX_I"],J)
+        x={k:h>s[k]+EPS for k in s if k!="U512"}      # exposed by the search with effort 512
+        true={"guard":np.where(low(s["D"],s["D"][cal],.10),b["U512"],b["D"]).mean(),"uniform":b["EQ"].mean()}|({"mix":np.where(low(s["MX"],s["MX"][cal],.05),b["U512"],b["MX"]).mean()} if mx is not None else {})
+        def exposed(i,c): r={"guard":(x["D"][i]&~low(s["D"][i],s["D"][c],.10)).mean(),"uniform":x["EQ"][i].mean()}; return r|({"mix":(x["MX"][i]&~low(s["MX"][i],s["MX"][c],.05)).mean()} if mx is not None else {})
+        def regret(ex,names): m=min(ex[k] for k in names); c=[k for k in names if ex[k]==m]; return 100*(np.mean([true[k] for k in c])-min(true[k] for k in names))
+        a=exposed(np.arange(n),np.where(cal)[0]); rng=np.random.default_rng(3); two,three=[],[]; hg,hu,h2,h3=[],[],[],[]; f_=low(s["D"],s["D"][cal],.10); hid={"guard: left after the repeat, never exposed":100*float((f_&b["U512"]).mean()),"uniform: left and not exposed":100*float((b["EQ"]&~x["EQ"]).mean())}
+        for _ in range(REPS):
+            i=rng.choice(n,SIZE,replace=False); ex=exposed(i,i); two.append(regret(ex,("guard","uniform"))); three.append(regret(ex,tuple(true)))
+            r_=np.ones(n,bool); r_[i]=False; t_={"guard":np.where(low(s["D"][r_],s["D"][i],.10),b["U512"][r_],b["D"][r_]).mean(),"uniform":b["EQ"][r_].mean()}|({"mix":np.where(low(s["MX"][r_],s["MX"][i],.05),b["U512"][r_],b["MX"][r_]).mean()} if mx is not None else {})      # judged on the other questions
+            def rg(names): m=min(ex[k] for k in names); c=[k for k in names if ex[k]==m]; return 100*(np.mean([t_[k] for k in c])-min(t_[k] for k in names))
+            h2.append(rg(("guard","uniform"))); h3.append(rg(tuple(t_))); m_=min(t_["guard"],t_["uniform"]); hg.append(100*(t_["guard"]-m_)); hu.append(100*(t_["uniform"]-m_))
+        o[f"{em}|{q}|{e}"]=r={"true blind spots %":{k:100*float(v) for k,v in true.items()},"exposed failures %":{k:100*float(v) for k,v in a.items()},"two repairs: regret with all questions, points":float(regret(a,("guard","uniform"))),"two repairs: regret with 1,000 questions, mean and 95% quantile":[float(np.mean(two)),float(np.percentile(two,95))],"three repairs: regret with all questions":float(regret(a,tuple(true))) if mx is not None else None,"three repairs: regret with 1,000 questions":[float(np.mean(three)),float(np.percentile(three,95))] if mx is not None else None,"held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform":[float(np.mean(v_)) for v_ in (h2,h3,hg,hu)],"not exposed %":hid}
+        print(f"{em:10s}{q:9s}{e:9s}",{k:round(v,2) for k,v in r["true blind spots %"].items()},"| exposed",{k:round(v,2) for k,v in r["exposed failures %"].items()},f"| two: all {r['two repairs: regret with all questions, points']:.2f}, sample {r['two repairs: regret with 1,000 questions, mean and 95% quantile'][0]:.3f}",f"| three: all {r['three repairs: regret with all questions']:.2f}, sample {r['three repairs: regret with 1,000 questions'][0]:.3f}" if mx is not None else "")
+json.dump(o,open(f"{S}/choose.json","w"),indent=1)
+for t,C in (("first model",[v for k,v in o.items() if not k.startswith("minilm")]),("second model",[v for k,v in o.items() if k.startswith("minilm")])):
+    if not C: continue
+    f=lambda g:[g(v) for v in C]; w=lambda k:f(lambda v:v["true blind spots %"][k]-min(v["true blind spots %"][j] for j in ("guard","uniform")))
+    print(t,len(C),"cases; choice by the test with all questions right in",sum(x==0 for x in f(lambda v:v["two repairs: regret with all questions, points"])),"| points above the better repair, mean and max: always guard %.2f %.2f, always uniform %.2f %.2f, choice with 1,000 questions %.3f %.3f"%(np.mean(w("guard")),max(w("guard")),np.mean(w("uniform")),max(w("uniform")),np.mean(f(lambda v:v["two repairs: regret with 1,000 questions, mean and 95% quantile"][0])),max(f(lambda v:v["two repairs: regret with 1,000 questions, mean and 95% quantile"][0]))))
+    H_=np.array([v["held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform"] for v in C]); print("   held out, mean and max over the cases: two repairs, three repairs, always guard, always uniform",H_.mean(0).round(3),H_.max(0).round(3)); print("   failures that the test cannot see, guard and uniform, largest",max(v["not exposed %"]["guard: left after the repeat, never exposed"] for v in C),max(v["not exposed %"]["uniform: left and not exposed"] for v in C))
+print("CHOOSE_DONE")

@@ -1,0 +1,51 @@
+{
+ "questions": 3452,
+ "median ms": 129.87351989746094,
+ "all questions: closest passage in the keyword result %": 51.76709154113557,
+ "all questions: closest ten found %": 28.997682502896872,
+ "qdrant": {
+  "blind spots whose closest passage the keyword search returns %": 54.18169603580577,
+  "95%": [
+   44.84491645929612,
+   63.46207865168538
+  ],
+  "complete misses with the closest passage in the keyword result %": 57.777777777777786,
+  "complete misses with any of the ten closest %": 92.5925925925926
+ },
+ "weaviate": {
+  "blind spots whose closest passage the keyword search returns %": 59.538681363543574,
+  "95%": [
+   48.850240577385726,
+   69.95315239073929
+  ],
+  "complete misses with the closest passage in the keyword result %": 48.53479853479853,
+  "complete misses with any of the ten closest %": 92.67399267399267
+ },
+ "chroma": {
+  "blind spots whose closest passage the keyword search returns %": 54.364103404929764,
+  "95%": [
+   46.25354178751506,
+   62.5
+  ],
+  "complete misses with the closest passage in the keyword result %": 47.73946360153257,
+  "complete misses with any of the ten closest %": 90.91954022988506
+ },
+ "milvus": {
+  "blind spots whose closest passage the keyword search returns %": 52.52664220109572,
+  "95%": [
+   47.01627486437613,
+   58.128097706186345
+  ],
+  "complete misses with the closest passage in the keyword result %": 49.47856759450962,
+  "complete misses with any of the ten closest %": 92.2513610919408
+ },
+ "pgvector": {
+  "blind spots whose closest passage the keyword search returns %": 56.6641347581438,
+  "95%": [
+   51.64808172177168,
+   61.680120326028515
+  ],
+  "complete misses with the closest passage in the keyword result %": 57.002655419298065,
+  "complete misses with any of the ten closest %": 89.33799209593433
+ }
+}

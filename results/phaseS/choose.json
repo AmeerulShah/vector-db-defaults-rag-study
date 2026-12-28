@@ -1,0 +1,1122 @@
+{
+ "bge-small|nq|qdrant": {
+  "true blind spots %": {
+   "guard": 0.6952491309385863,
+   "uniform": 1.477404403244496,
+   "mix": 0.6662804171494786
+  },
+  "exposed failures %": {
+   "guard": 0.3186558516801854,
+   "uniform": 1.1297798377752026,
+   "mix": 0.28968713789107764
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0009776940903823872,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.012804171494785615,
+   0.02896871378910773
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0013968189233278955,
+   0.04539151712887438,
+   0.0,
+   0.7740415986949428
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.3186558516801854,
+   "uniform: left and not exposed": 0.34762456546929316
+  }
+ },
+ "bge-small|nq|weaviate": {
+  "true blind spots %": {
+   "guard": 0.6662804171494786,
+   "uniform": 0.6662804171494786,
+   "mix": 0.4345307068366165
+  },
+  "exposed failures %": {
+   "guard": 0.34762456546929316,
+   "uniform": 0.34762456546929316,
+   "mix": 0.11587485515643105
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.02964465044418695,
+   0.1544998068752414
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.07174755301794454,
+   0.04617319195214791,
+   0.04579934747145187,
+   0.028996737357259376
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.2607184241019699,
+   "uniform: left and not exposed": 0.3186558516801854
+  }
+ },
+ "bge-small|nq|chroma": {
+  "true blind spots %": {
+   "guard": 0.8111239860950173,
+   "uniform": 1.8539976825028968,
+   "mix": 0.9269988412514484
+  },
+  "exposed failures %": {
+   "guard": 0.14484356894553882,
+   "uniform": 1.3035921205098495,
+   "mix": 0.2607184241019699
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.03380648899188879,
+   0.11587485515643109
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.04033442088091354,
+   0.0,
+   1.001488580750408
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.6373117033603708,
+   "uniform: left and not exposed": 0.5504055619930475
+  }
+ },
+ "bge-small|nq|milvus": {
+  "true blind spots %": {
+   "guard": 1.2746234067207416,
+   "uniform": 0.8980301274623407,
+   "mix": 0.6373117033603708
+  },
+  "exposed failures %": {
+   "guard": 1.2166859791425262,
+   "uniform": 0.8400926998841253,
+   "mix": 0.5793742757821553
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.055924101969872526,
+   0.37659327925840086
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.04305957898802627,
+   0.26071842410196994
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0931178629690049,
+   0.07186310494834149,
+   0.40053017944535074,
+   0.000734094616639478
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.057937427578215524,
+   "uniform: left and not exposed": 0.057937427578215524
+  }
+ },
+ "bge-small|nq|pgvector": {
+  "true blind spots %": {
+   "guard": 1.8829663962920047,
+   "uniform": 3.5052143684820396,
+   "mix": 2.0278099652375436
+  },
+  "exposed failures %": {
+   "guard": 1.1587485515643106,
+   "uniform": 2.8679026651216684,
+   "mix": 1.3035921205098495
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.05315758980301284,
+   0.14484356894553901
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.10201876019575858,
+   0.0,
+   1.501121533442088
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.6373117033603708,
+   "uniform: left and not exposed": 0.6373117033603708
+  }
+ },
+ "marco|marco|qdrant": {
+  "true blind spots %": {
+   "guard": 1.7000000000000002,
+   "uniform": 2.7,
+   "mix": 1.9
+  },
+  "exposed failures %": {
+   "guard": 0.5,
+   "uniform": 1.7000000000000002,
+   "mix": 0.7333333333333333
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.01335,
+   0.10000000000000009
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.026237500000000004,
+   0.0,
+   1.0239249999999998
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.9666666666666667,
+   "uniform: left and not exposed": 1.0
+  }
+ },
+ "marco|marco|weaviate": {
+  "true blind spots %": {
+   "guard": 1.9333333333333333,
+   "uniform": 2.0666666666666664,
+   "mix": 1.9
+  },
+  "exposed failures %": {
+   "guard": 0.5,
+   "uniform": 0.7666666666666666,
+   "mix": 0.46666666666666673
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.02106666666666665,
+   0.13333333333333322
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.027266666666666717,
+   0.10000000000000009
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0657,
+   0.1080375,
+   0.018625,
+   0.150825
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.2333333333333334,
+   "uniform: left and not exposed": 1.3
+  }
+ },
+ "marco|marco|chroma": {
+  "true blind spots %": {
+   "guard": 3.2,
+   "uniform": 4.766666666666667,
+   "mix": 3.6999999999999997
+  },
+  "exposed failures %": {
+   "guard": 0.9333333333333335,
+   "uniform": 2.833333333333333,
+   "mix": 1.4666666666666666
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.0022500000000000007,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.0037500000000000007,
+   0.0,
+   1.5700999999999998
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.866666666666667,
+   "uniform: left and not exposed": 1.9333333333333333
+  }
+ },
+ "marco|marco|milvus": {
+  "true blind spots %": {
+   "guard": 1.2,
+   "uniform": 0.5,
+   "mix": 0.46666666666666673
+  },
+  "exposed failures %": {
+   "guard": 1.2,
+   "uniform": 0.5,
+   "mix": 0.46666666666666673
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.01435,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.017030555555555545,
+   0.033333333333333305
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0205625,
+   0.09399166666666667,
+   0.6670000000000001,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.0,
+   "uniform: left and not exposed": 0.0
+  }
+ },
+ "marco|marco|pgvector": {
+  "true blind spots %": {
+   "guard": 6.266666666666667,
+   "uniform": 6.433333333333334,
+   "mix": 5.566666666666667
+  },
+  "exposed failures %": {
+   "guard": 3.7666666666666666,
+   "uniform": 4.766666666666667,
+   "mix": 3.166666666666667
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.009125000000000058,
+   0.08333333333333387
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.026424999999999973,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.18612500000000007,
+   0.04440000000000001,
+   0.16992500000000005,
+   0.27550000000000013
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.9,
+   "uniform: left and not exposed": 1.6666666666666667
+  }
+ },
+ "bge-small|triviaqa|qdrant": {
+  "true blind spots %": {
+   "guard": 2.8666666666666667,
+   "uniform": 3.0666666666666664,
+   "mix": 2.966666666666667
+  },
+  "exposed failures %": {
+   "guard": 1.9333333333333333,
+   "uniform": 2.2333333333333334,
+   "mix": 2.033333333333333
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.02849999999999999,
+   0.19999999999999984
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.04727500000000002,
+   0.19999999999999984
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.08717500000000002,
+   0.1415666666666667,
+   0.0107,
+   0.29902500000000004
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.5,
+   "uniform: left and not exposed": 0.8333333333333334
+  }
+ },
+ "bge-small|triviaqa|weaviate": {
+  "true blind spots %": {
+   "guard": 3.166666666666667,
+   "uniform": 2.033333333333333,
+   "mix": 2.3666666666666667
+  },
+  "exposed failures %": {
+   "guard": 2.0,
+   "uniform": 0.9333333333333335,
+   "mix": 1.2333333333333334
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.004533333333333336,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.050827777777777784,
+   0.33333333333333337
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0050375,
+   0.07291666666666666,
+   1.003975,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.8,
+   "uniform: left and not exposed": 1.0999999999999999
+  }
+ },
+ "bge-small|triviaqa|chroma": {
+  "true blind spots %": {
+   "guard": 4.766666666666667,
+   "uniform": 5.4,
+   "mix": 5.066666666666666
+  },
+  "exposed failures %": {
+   "guard": 2.9000000000000004,
+   "uniform": 3.9,
+   "mix": 3.266666666666666
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.002849999999999999,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.058108333333333234,
+   0.2999999999999996
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0067125,
+   0.09636250000000002,
+   0.0011999999999999984,
+   0.68915
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.0999999999999999,
+   "uniform: left and not exposed": 1.5
+  }
+ },
+ "bge-small|triviaqa|milvus": {
+  "true blind spots %": {
+   "guard": 6.866666666666667,
+   "uniform": 2.466666666666667,
+   "mix": 3.0
+  },
+  "exposed failures %": {
+   "guard": 6.6000000000000005,
+   "uniform": 2.2333333333333334,
+   "mix": 2.7666666666666666
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.078,
+   0.5333333333333332
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.1113375,
+   4.150625,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.16666666666666669,
+   "uniform: left and not exposed": 0.23333333333333336
+  }
+ },
+ "bge-small|triviaqa|pgvector": {
+  "true blind spots %": {
+   "guard": 10.066666666666666,
+   "uniform": 7.166666666666667,
+   "mix": 7.633333333333334
+  },
+  "exposed failures %": {
+   "guard": 8.066666666666666,
+   "uniform": 5.266666666666667,
+   "mix": 5.566666666666667
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.15925000000000006,
+   0.4666666666666666
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.2154875,
+   2.652875,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.1666666666666667,
+   "uniform: left and not exposed": 1.9
+  }
+ },
+ "bge-small|popqa|qdrant": {
+  "true blind spots %": {
+   "guard": 12.966666666666669,
+   "uniform": 11.066666666666666,
+   "mix": 12.066666666666666
+  },
+  "exposed failures %": {
+   "guard": 9.3,
+   "uniform": 7.3,
+   "mix": 8.4
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.0037500000000000038,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.005762499999999999,
+   1.8588750000000005,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.3,
+   "uniform: left and not exposed": 3.7666666666666666
+  }
+ },
+ "bge-small|popqa|weaviate": {
+  "true blind spots %": {
+   "guard": 13.266666666666666,
+   "uniform": 7.966666666666667,
+   "mix": 9.566666666666666
+  },
+  "exposed failures %": {
+   "guard": 8.833333333333334,
+   "uniform": 3.3000000000000003,
+   "mix": 4.866666666666666
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.0,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.0,
+   5.406800000000001,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.633333333333333,
+   "uniform: left and not exposed": 4.666666666666667
+  }
+ },
+ "bge-small|popqa|chroma": {
+  "true blind spots %": {
+   "guard": 19.633333333333333,
+   "uniform": 18.23333333333333,
+   "mix": 18.73333333333333
+  },
+  "exposed failures %": {
+   "guard": 12.2,
+   "uniform": 10.933333333333334,
+   "mix": 11.266666666666666
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.03885000000000004,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.09581666666666674,
+   0.5000000000000004
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.05583750000000003,
+   0.17314583333333344,
+   1.3858000000000008,
+   2.500000000000002e-05
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 2.1333333333333333,
+   "uniform: left and not exposed": 7.3
+  }
+ },
+ "bge-small|popqa|milvus": {
+  "true blind spots %": {
+   "guard": 21.5,
+   "uniform": 8.266666666666666,
+   "mix": 11.3
+  },
+  "exposed failures %": {
+   "guard": 20.7,
+   "uniform": 7.366666666666667,
+   "mix": 10.433333333333334
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.0,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.0,
+   13.294425,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.46666666666666673,
+   "uniform: left and not exposed": 0.8999999999999999
+  }
+ },
+ "bge-small|popqa|pgvector": {
+  "true blind spots %": {
+   "guard": 30.3,
+   "uniform": 21.566666666666666,
+   "mix": 23.433333333333334
+  },
+  "exposed failures %": {
+   "guard": 23.533333333333335,
+   "uniform": 14.466666666666667,
+   "mix": 16.366666666666667
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.0009333333333333332,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.0016,
+   8.766525,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 2.3666666666666667,
+   "uniform: left and not exposed": 7.1
+  }
+ },
+ "minilm|nq|qdrant": {
+  "true blind spots %": {
+   "guard": 0.34762456546929316,
+   "uniform": 0.5504055619930475,
+   "mix": 0.3186558516801854
+  },
+  "exposed failures %": {
+   "guard": 0.057937427578215524,
+   "uniform": 0.2607184241019699,
+   "mix": 0.028968713789107762
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.014955098493626884,
+   0.10139049826187718
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.01578794901506372,
+   0.08690614136732328
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.022542822185970635,
+   0.027423191952147905,
+   0.0,
+   0.2145187601957586
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.17381228273464658,
+   "uniform: left and not exposed": 0.28968713789107764
+  }
+ },
+ "minilm|nq|weaviate": {
+  "true blind spots %": {
+   "guard": 0.17381228273464658,
+   "uniform": 0.17381228273464658,
+   "mix": 0.17381228273464658
+  },
+  "exposed failures %": {
+   "guard": 0.08690614136732329,
+   "uniform": 0.057937427578215524,
+   "mix": 0.057937427578215524
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.0,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.032911908646003254,
+   0.035858482871125606,
+   0.017659053833605217,
+   0.017516313213703096
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.057937427578215524,
+   "uniform: left and not exposed": 0.11587485515643105
+  }
+ },
+ "minilm|nq|chroma": {
+  "true blind spots %": {
+   "guard": 0.20278099652375434,
+   "uniform": 0.9559675550405562,
+   "mix": 0.3186558516801854
+  },
+  "exposed failures %": {
+   "guard": 0.028968713789107762,
+   "uniform": 0.8111239860950173,
+   "mix": 0.11587485515643105
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.00018829663962920045,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.033864426419466964,
+   0.11587485515643105
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.000265089722675367,
+   0.0339620717781403,
+   0.0,
+   0.7519779771615008
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.14484356894553882,
+   "uniform: left and not exposed": 0.14484356894553882
+  }
+ },
+ "minilm|nq|milvus": {
+  "true blind spots %": {
+   "guard": 0.6662804171494786,
+   "uniform": 0.3765932792584009,
+   "mix": 0.14484356894553882
+  },
+  "exposed failures %": {
+   "guard": 0.6373117033603708,
+   "uniform": 0.34762456546929316,
+   "mix": 0.11587485515643105
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.04019409038238703,
+   0.28968713789107764
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.021378910776361528,
+   0.11587485515643105
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.06019575856443719,
+   0.03231035889070147,
+   0.2735929853181077,
+   0.000428221859706362
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.028968713789107762,
+   "uniform: left and not exposed": 0.028968713789107762
+  }
+ },
+ "minilm|nq|pgvector": {
+  "true blind spots %": {
+   "guard": 0.7242178447276941,
+   "uniform": 2.20162224797219,
+   "mix": 0.8400926998841253
+  },
+  "exposed failures %": {
+   "guard": 0.2607184241019699,
+   "uniform": 1.7091541135573582,
+   "mix": 0.34762456546929316
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.030127462340672106,
+   0.11587485515643109
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.04727773246329525,
+   0.0,
+   1.4889274061990214
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.3765932792584009,
+   "uniform: left and not exposed": 0.49246813441483195
+  }
+ },
+ "minilm|triviaqa|qdrant": {
+  "true blind spots %": {
+   "guard": 1.9,
+   "uniform": 2.4,
+   "mix": 1.9333333333333333
+  },
+  "exposed failures %": {
+   "guard": 0.9333333333333335,
+   "uniform": 1.5,
+   "mix": 0.9333333333333335
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.014749999999999997,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.016666666666666566,
+  "three repairs: regret with 1,000 questions": [
+   0.014302777777777796,
+   0.03333333333333348
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0250875,
+   0.09483333333333334,
+   0.00020000000000000017,
+   0.50955
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.5666666666666667,
+   "uniform: left and not exposed": 0.8999999999999999
+  }
+ },
+ "minilm|triviaqa|weaviate": {
+  "true blind spots %": {
+   "guard": 1.7999999999999998,
+   "uniform": 1.7666666666666668,
+   "mix": 1.5
+  },
+  "exposed failures %": {
+   "guard": 0.8999999999999999,
+   "uniform": 0.9333333333333335,
+   "mix": 0.6
+  },
+  "two repairs: regret with all questions, points": 0.03333333333333313,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.017558333333333224,
+   0.03333333333333313
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.043394444444444444,
+   0.29999999999999993
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.11727499999999999,
+   0.07040416666666668,
+   0.08225,
+   0.052074999999999996
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.6666666666666667,
+   "uniform: left and not exposed": 0.8333333333333334
+  }
+ },
+ "minilm|triviaqa|chroma": {
+  "true blind spots %": {
+   "guard": 2.933333333333333,
+   "uniform": 3.9,
+   "mix": 3.5000000000000004
+  },
+  "exposed failures %": {
+   "guard": 1.2333333333333334,
+   "uniform": 2.4,
+   "mix": 1.9
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.004591666666666667,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.016841666666666682,
+   0.0
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.007287500000000001,
+   0.022612500000000004,
+   2.500000000000002e-05,
+   0.9114500000000001
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.1666666666666667,
+   "uniform: left and not exposed": 1.5
+  }
+ },
+ "minilm|triviaqa|milvus": {
+  "true blind spots %": {
+   "guard": 2.666666666666667,
+   "uniform": 1.4333333333333333,
+   "mix": 1.0999999999999999
+  },
+  "exposed failures %": {
+   "guard": 2.566666666666667,
+   "uniform": 1.3666666666666667,
+   "mix": 1.0333333333333332
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.00185,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.04716666666666667,
+   0.33333333333333337
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0028125,
+   0.0801625,
+   1.33325,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.0,
+   "uniform: left and not exposed": 0.06666666666666667
+  }
+ },
+ "minilm|triviaqa|pgvector": {
+  "true blind spots %": {
+   "guard": 6.866666666666667,
+   "uniform": 7.3,
+   "mix": 6.233333333333333
+  },
+  "exposed failures %": {
+   "guard": 4.766666666666667,
+   "uniform": 5.5,
+   "mix": 4.233333333333333
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.05784999999999993,
+   0.4333333333333328
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.11065833333333341,
+   0.6333333333333336
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.16863749999999994,
+   0.1439625,
+   0.07682499999999998,
+   0.4141249999999998
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.3666666666666667,
+   "uniform: left and not exposed": 1.7999999999999998
+  }
+ },
+ "minilm|popqa|qdrant": {
+  "true blind spots %": {
+   "guard": 4.266666666666667,
+   "uniform": 4.066666666666666,
+   "mix": 4.233333333333333
+  },
+  "exposed failures %": {
+   "guard": 2.5,
+   "uniform": 2.4,
+   "mix": 2.466666666666667
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.08205000000000007,
+   0.20000000000000018
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.10720833333333346,
+   0.20000000000000018
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.1901875,
+   0.2364333333333333,
+   0.24145,
+   0.0339
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.0,
+   "uniform: left and not exposed": 1.6666666666666667
+  }
+ },
+ "minilm|popqa|weaviate": {
+  "true blind spots %": {
+   "guard": 4.3,
+   "uniform": 2.9000000000000004,
+   "mix": 3.2
+  },
+  "exposed failures %": {
+   "guard": 2.433333333333333,
+   "uniform": 1.0,
+   "mix": 1.3
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.03982499999999997,
+   0.29999999999999993
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.0645875,
+   1.3880500000000002,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.2,
+   "uniform: left and not exposed": 1.9
+  }
+ },
+ "minilm|popqa|chroma": {
+  "true blind spots %": {
+   "guard": 7.033333333333333,
+   "uniform": 7.766666666666666,
+   "mix": 7.466666666666668
+  },
+  "exposed failures %": {
+   "guard": 4.133333333333333,
+   "uniform": 5.166666666666667,
+   "mix": 4.633333333333333
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.010449999999999996,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.08751666666666688,
+   0.4333333333333342
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.021650000000000006,
+   0.11392083333333329,
+   0.002425000000000002,
+   0.7660999999999999
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.5,
+   "uniform: left and not exposed": 2.6
+  }
+ },
+ "minilm|popqa|milvus": {
+  "true blind spots %": {
+   "guard": 7.733333333333333,
+   "uniform": 2.7333333333333334,
+   "mix": 3.266666666666666
+  },
+  "exposed failures %": {
+   "guard": 7.6,
+   "uniform": 2.6333333333333333,
+   "mix": 3.1333333333333333
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.0,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.056133333333333285,
+   0.5333333333333329
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.0,
+   0.09365000000000001,
+   5.06825,
+   0.0
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 0.1,
+   "uniform: left and not exposed": 0.1
+  }
+ },
+ "minilm|popqa|pgvector": {
+  "true blind spots %": {
+   "guard": 16.266666666666666,
+   "uniform": 13.900000000000002,
+   "mix": 14.799999999999999
+  },
+  "exposed failures %": {
+   "guard": 12.733333333333333,
+   "uniform": 10.766666666666666,
+   "mix": 11.333333333333332
+  },
+  "two repairs: regret with all questions, points": 0.0,
+  "two repairs: regret with 1,000 questions, mean and 95% quantile": [
+   0.036091666666666626,
+   0.0
+  ],
+  "three repairs: regret with all questions": 0.0,
+  "three repairs: regret with 1,000 questions": [
+   0.15181944444444417,
+   0.899999999999998
+  ],
+  "held out: chosen on 1,000 questions, judged on the others: two repairs, three repairs, always guard, always uniform": [
+   0.04178749999999999,
+   0.22539166666666652,
+   2.0394249999999996,
+   0.00037500000000000033
+  ],
+  "not exposed %": {
+   "guard: left after the repeat, never exposed": 1.3666666666666667,
+   "uniform: left and not exposed": 3.1333333333333333
+  }
+ }
+}

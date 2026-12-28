@@ -1,0 +1,10 @@
+300000|0 {'closest lost %': 9.700000000000001, 'complete miss %': 0.4, 'recall': 0.8861666666666667, 's': 25.1}
+300000|1 {'closest lost %': 10.299999999999999, 'complete miss %': 0.26666666666666666, 'recall': 0.8881, 's': 17.3}
+300000|2 {'closest lost %': 10.433333333333334, 'complete miss %': 0.4, 'recall': 0.8849333333333333, 's': 26.8}
+100000|0 {'closest lost %': 7.9, 'complete miss %': 0.0, 'recall': 0.9075, 's': 8.6}
+100000|1 {'closest lost %': 7.466666666666668, 'complete miss %': 0.0, 'recall': 0.9074666666666668, 's': 7.8}
+100000|2 {'closest lost %': 6.966666666666667, 'complete miss %': 0.1, 'recall': 0.9074666666666668, 's': 6.4}
+1000000|0 {'closest lost %': 11.5, 'complete miss %': 1.1666666666666667, 'recall': 0.8728666666666667, 's': 64.2}
+1000000|1 {'closest lost %': 12.266666666666666, 'complete miss %': 1.5666666666666667, 'recall': 0.8648999999999999, 's': 65.6}
+1000000|2 {'closest lost %': 11.866666666666667, 'complete miss %': 1.3666666666666667, 'recall': 0.8699333333333333, 's': 68.4}
+GROWTH_MARCO_DONE

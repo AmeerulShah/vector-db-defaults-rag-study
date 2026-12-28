@@ -1,0 +1,31 @@
+{
+ "name": "marco_M16_efc64_b0",
+ "build_s": 329,
+ "threads": 6,
+ "ndis_per_q": {
+  "marco_ef10": 351.3,
+  "marco_ef20": 487.0,
+  "marco_ef40": 724.0,
+  "marco_ef64": 989.9,
+  "marco_ef100": 1374.9,
+  "marco_ef128": 1663.3,
+  "marco_ef256": 2943.7,
+  "marco_ef512": 5357.2,
+  "marco_ef1024": 9886.8,
+  "marco_ef2048": 18264.9
+ },
+ "ms_per_q_1thread_equiv": {
+  "marco_ef10": 0.111,
+  "marco_ef20": 0.108,
+  "marco_ef40": 0.182,
+  "marco_ef64": 0.26,
+  "marco_ef100": 0.416,
+  "marco_ef128": 1.684,
+  "marco_ef256": 1.451,
+  "marco_ef512": 1.372,
+  "marco_ef1024": 5.398,
+  "marco_ef2048": 9.296
+ },
+ "entry_point": 2642856,
+ "max_level": 5
+}

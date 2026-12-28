@@ -1,0 +1,424 @@
+{
+ "n": 3452,
+ "median P1, P6, E1, E6": [
+  1.0,
+  6.0,
+  1.0,
+  6.0
+ ],
+ "same build": {
+  "20": {
+   "failures observed %": 16.685979142526072,
+   "predicted by pocket %": 14.62920046349942,
+   "agreement pocket %": 97.88528389339514,
+   "failures found by pocket %": 87.5,
+   "predicted failures that fail %": 99.8019801980198,
+   "predicted by worst rank %": 26.361529548088065,
+   "agreement worst rank %": 90.32444959443801
+  },
+  "40": {
+   "failures observed %": 10.515643105446118,
+   "predicted by pocket %": 9.096176129779836,
+   "agreement pocket %": 98.58053302433372,
+   "failures found by pocket %": 86.50137741046832,
+   "predicted failures that fail %": 100.0,
+   "predicted by worst rank %": 24.420625724217846,
+   "agreement worst rank %": 86.09501738122827
+  },
+  "64": {
+   "failures observed %": 7.879490150637311,
+   "predicted by pocket %": 6.749710312862109,
+   "agreement pocket %": 98.8702201622248,
+   "failures found by pocket %": 85.66176470588235,
+   "predicted failures that fail %": 100.0,
+   "predicted by worst rank %": 22.219003476245653,
+   "agreement worst rank %": 85.66048667439165
+  },
+  "100": {
+   "failures observed %": 5.677867902665121,
+   "predicted by pocket %": 4.8957126303592124,
+   "agreement pocket %": 99.2178447276941,
+   "failures found by pocket %": 86.22448979591837,
+   "predicted failures that fail %": 100.0,
+   "predicted by worst rank %": 19.29316338354577,
+   "agreement worst rank %": 86.38470451911935
+  },
+  "128": {
+   "failures observed %": 4.577056778679027,
+   "predicted by pocket %": 4.02665121668598,
+   "agreement pocket %": 99.44959443800695,
+   "failures found by pocket %": 87.9746835443038,
+   "predicted failures that fail %": 100.0,
+   "predicted by worst rank %": 17.526071842410197,
+   "agreement worst rank %": 87.05098493626883
+  },
+  "256": {
+   "failures observed %": 2.3754345307068365,
+   "predicted by pocket %": 2.20162224797219,
+   "agreement pocket %": 99.82618771726536,
+   "failures found by pocket %": 92.6829268292683,
+   "predicted failures that fail %": 100.0,
+   "predicted by worst rank %": 12.253765932792584,
+   "agreement worst rank %": 90.12166859791425
+  },
+  "512": {
+   "failures observed %": 1.2456546929316339,
+   "predicted by pocket %": 1.1877172653534183,
+   "agreement pocket %": 99.94206257242179,
+   "failures found by pocket %": 95.34883720930233,
+   "predicted failures that fail %": 100.0,
+   "predicted by worst rank %": 7.502896871378911,
+   "agreement worst rank %": 93.74275782155273
+  },
+  "1024": {
+   "failures observed %": 0.6952491309385863,
+   "predicted by pocket %": 0.6952491309385863,
+   "agreement pocket %": 100.0,
+   "failures found by pocket %": 100.0,
+   "predicted failures that fail %": 100.0,
+   "predicted by worst rank %": 4.02665121668598,
+   "agreement worst rank %": 96.6685979142526
+  }
+ },
+ "transfer": {
+  "white-box build 0": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     3.0
+    ],
+    "11-20": [
+     411,
+     16.1
+    ],
+    "21-40": [
+     191,
+     19.9
+    ],
+    "41-80": [
+     111,
+     36.0
+    ],
+    "81-160": [
+     88,
+     51.1
+    ],
+    "161-320": [
+     46,
+     69.6
+    ],
+    "321-10000000": [
+     69,
+     85.5
+    ]
+   },
+   "auc pocket": 0.830558368173504,
+   "auc 'failed in this build'": 0.7624045524489736,
+   "auc worst rank": 0.8273293013094097,
+   "among questions that failed in this build: auc pocket for failing again": 0.6664402593393023
+  },
+  "white-box build 2": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     2.9
+    ],
+    "11-20": [
+     411,
+     14.8
+    ],
+    "21-40": [
+     191,
+     21.5
+    ],
+    "41-80": [
+     111,
+     46.8
+    ],
+    "81-160": [
+     88,
+     55.7
+    ],
+    "161-320": [
+     46,
+     76.1
+    ],
+    "321-10000000": [
+     69,
+     73.9
+    ]
+   },
+   "auc pocket": 0.8375534086561486,
+   "auc 'failed in this build'": 0.7675694524336333,
+   "auc worst rank": 0.830314534734912,
+   "among questions that failed in this build: auc pocket for failing again": 0.622703986005248
+  },
+  "white-box, random order": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     2.6
+    ],
+    "11-20": [
+     411,
+     13.6
+    ],
+    "21-40": [
+     191,
+     22.0
+    ],
+    "41-80": [
+     111,
+     47.7
+    ],
+    "81-160": [
+     88,
+     60.2
+    ],
+    "161-320": [
+     46,
+     63.0
+    ],
+    "321-10000000": [
+     69,
+     73.9
+    ]
+   },
+   "auc pocket": 0.8447918188324509,
+   "auc 'failed in this build'": 0.7760615774159793,
+   "auc worst rank": 0.8316299952868802,
+   "among questions that failed in this build: auc pocket for failing again": 0.6173609378897481
+  },
+  "pgvector": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     2.2
+    ],
+    "11-20": [
+     411,
+     9.6
+    ],
+    "21-40": [
+     191,
+     18.3
+    ],
+    "41-80": [
+     111,
+     33.6
+    ],
+    "81-160": [
+     88,
+     39.8
+    ],
+    "161-320": [
+     46,
+     50.7
+    ],
+    "321-10000000": [
+     69,
+     53.1
+    ]
+   },
+   "auc pocket": 0.8250872552633912,
+   "auc 'failed in this build'": 0.7526719165653667,
+   "auc worst rank": 0.8195474412622508,
+   "among questions that failed in this build: auc pocket for failing again": 0.5889408762733203
+  },
+  "milvus": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     1.2
+    ],
+    "11-20": [
+     411,
+     6.1
+    ],
+    "21-40": [
+     191,
+     10.8
+    ],
+    "41-80": [
+     111,
+     14.7
+    ],
+    "81-160": [
+     88,
+     25.0
+    ],
+    "161-320": [
+     46,
+     29.0
+    ],
+    "321-10000000": [
+     69,
+     37.7
+    ]
+   },
+   "auc pocket": 0.822350300425683,
+   "auc 'failed in this build'": 0.7514761440944651,
+   "auc worst rank": 0.8216833554913667,
+   "among questions that failed in this build: auc pocket for failing again": 0.6170164492974785
+  },
+  "chroma": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     0.3
+    ],
+    "11-20": [
+     411,
+     2.4
+    ],
+    "21-40": [
+     191,
+     5.4
+    ],
+    "41-80": [
+     111,
+     4.8
+    ],
+    "81-160": [
+     88,
+     17.4
+    ],
+    "161-320": [
+     46,
+     26.1
+    ],
+    "321-10000000": [
+     69,
+     34.8
+    ]
+   },
+   "auc pocket": 0.8931080204621562,
+   "auc 'failed in this build'": 0.8552989785610551,
+   "auc worst rank": 0.8835514210671299,
+   "among questions that failed in this build: auc pocket for failing again": 0.6577760326191705
+  },
+  "weaviate": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     0.1
+    ],
+    "11-20": [
+     411,
+     0.6
+    ],
+    "21-40": [
+     191,
+     1.9
+    ],
+    "41-80": [
+     111,
+     1.8
+    ],
+    "81-160": [
+     88,
+     5.7
+    ],
+    "161-320": [
+     46,
+     8.7
+    ],
+    "321-10000000": [
+     69,
+     25.1
+    ]
+   },
+   "auc pocket": 0.9025064374318198,
+   "auc 'failed in this build'": 0.8514713143329994,
+   "auc worst rank": 0.8990447885729913,
+   "among questions that failed in this build: auc pocket for failing again": 0.7729243847479242
+  },
+  "qdrant": {
+   "failure % by pocket size P6": {
+    "1-10": [
+     2536,
+     0.2
+    ],
+    "11-20": [
+     411,
+     1.3
+    ],
+    "21-40": [
+     191,
+     2.6
+    ],
+    "41-80": [
+     111,
+     3.9
+    ],
+    "81-160": [
+     88,
+     3.4
+    ],
+    "161-320": [
+     46,
+     5.8
+    ],
+    "321-10000000": [
+     69,
+     17.4
+    ]
+   },
+   "auc pocket": 0.8677903542670581,
+   "auc 'failed in this build'": 0.7938842307533752,
+   "auc worst rank": 0.8705952799936668,
+   "among questions that failed in this build: auc pocket for failing again": 0.6769476296333671
+  }
+ },
+ "repair in pgvector": {
+  "n": 273,
+  "spearman pocket vs effort that repairs": 0.3085519626013322,
+  "spearman worst rank": 0.3279599549482767,
+  "128": {
+   "repaired observed %": 68.13186813186813,
+   "predicted %": 73.62637362637363,
+   "agreement %": 71.06227106227107,
+   "always repaired: agreement %": 68.13186813186813,
+   "repaired % if pocket fits / does not fit": [
+    76.61691542288557,
+    44.44444444444444
+   ],
+   "n fits / not": [
+    201,
+    72
+   ]
+  },
+  "256": {
+   "repaired observed %": 85.71428571428571,
+   "predicted %": 83.15018315018315,
+   "agreement %": 81.31868131868131,
+   "always repaired: agreement %": 85.71428571428571,
+   "repaired % if pocket fits / does not fit": [
+    90.30837004405286,
+    63.04347826086957
+   ],
+   "n fits / not": [
+    227,
+    46
+   ]
+  },
+  "512": {
+   "repaired observed %": 93.77289377289377,
+   "predicted %": 90.84249084249085,
+   "agreement %": 90.47619047619048,
+   "always repaired: agreement %": 93.77289377289377,
+   "repaired % if pocket fits / does not fit": [
+    96.37096774193549,
+    68.0
+   ],
+   "n fits / not": [
+    248,
+    25
+   ]
+  },
+  "complete misses only": {
+   "n": 113,
+   "spearman pocket (first right passage) vs effort": 0.22838177268023613
+  }
+ }
+}

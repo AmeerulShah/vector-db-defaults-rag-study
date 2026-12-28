@@ -1,0 +1,16 @@
+{
+ "engine": "pgvector",
+ "default": {
+  "queries": 3452,
+  "average recall": 0.9064889918887602,
+  "failures": 0.0776361529548088,
+  "complete misses": 0.030417149478563152
+ },
+ "with guard.py": {
+  "average recall": 0.9596755504055621,
+  "failures": 0.01853997682502897,
+  "complete misses": 0.0014484356894553883
+ },
+ "repeated": 0.09733487833140209,
+ "yield": 0.6041666666666666
+}

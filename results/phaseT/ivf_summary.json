@@ -1,0 +1,357 @@
+{
+ "bge-small|nq": {
+  "probes": 24,
+  "recall graph": 0.8688006952491308,
+  "recall cluster": 0.8576187717265353,
+  "complete miss % graph, cluster": [
+   3.8528389339513325,
+   0.4055619930475087
+  ],
+  "failure % graph, cluster": [
+   10.312862108922364,
+   10.486674391657012
+  ],
+  "distance computations graph, cluster": [
+   821.7,
+   42076.1
+  ],
+  "graph failures failing again in a rebuilt graph %": 57.58426966292135,
+  "graph failures failing in cluster index %": 38.48314606741573,
+  "cluster failures failing in graph %": 37.84530386740331,
+  "graph complete misses that are failures in cluster index %": 43.609022556390975,
+  "graph complete misses that are complete misses in cluster index %": 3.7593984962406015,
+  "cluster failures failing again in a rebuilt cluster index %": 67.12707182320442,
+  "sweep: probes -> recall, zero %, fail %": {
+   "1": [
+    0.397,
+    20.08,
+    66.77
+   ],
+   "2": [
+    0.524,
+    9.76,
+    52.09
+   ],
+   "4": [
+    0.644,
+    3.94,
+    36.82
+   ],
+   "8": [
+    0.738,
+    1.65,
+    25.06
+   ],
+   "12": [
+    0.787,
+    0.93,
+    18.86
+   ],
+   "16": [
+    0.819,
+    0.61,
+    14.98
+   ],
+   "24": [
+    0.858,
+    0.41,
+    10.49
+   ],
+   "32": [
+    0.884,
+    0.2,
+    7.59
+   ],
+   "40": [
+    0.903,
+    0.14,
+    6.05
+   ],
+   "64": [
+    0.935,
+    0.06,
+    3.45
+   ],
+   "128": [
+    0.967,
+    0.0,
+    1.04
+   ],
+   "256": [
+    0.987,
+    0.0,
+    0.17
+   ]
+  },
+  "failures left (n, complete, recall): one graph": [
+   356,
+   133,
+   0.8688
+  ],
+  "two graphs merged": [
+   188,
+   42,
+   0.9247
+  ],
+  "graph + cluster merged": [
+   118,
+   5,
+   0.948
+  ],
+  "graph with effort 80-100 instead": [
+   187,
+   44,
+   0.9235
+  ],
+  "expected failures left if independent (graph+cluster)": 37.33256083429895
+ },
+ "bge-small|triviaqa": {
+  "probes": 12,
+  "recall graph": 0.7822666666666667,
+  "recall cluster": 0.7938666666666666,
+  "complete miss % graph, cluster": [
+   3.033333333333333,
+   0.36666666666666664
+  ],
+  "failure % graph, cluster": [
+   18.8,
+   15.366666666666667
+  ],
+  "distance computations graph, cluster": [
+   875.7,
+   20282.2
+  ],
+  "graph failures failing again in a rebuilt graph %": 63.47517730496454,
+  "graph failures failing in cluster index %": 37.94326241134752,
+  "cluster failures failing in graph %": 46.420824295010846,
+  "graph complete misses that are failures in cluster index %": 46.15384615384615,
+  "graph complete misses that are complete misses in cluster index %": 3.296703296703297,
+  "cluster failures failing again in a rebuilt cluster index %": 59.436008676789584,
+  "sweep: probes -> recall, zero %, fail %": {
+   "1": [
+    0.365,
+    17.57,
+    71.03
+   ],
+   "2": [
+    0.499,
+    8.07,
+    55.73
+   ],
+   "4": [
+    0.627,
+    2.6,
+    38.07
+   ],
+   "8": [
+    0.742,
+    0.6,
+    21.7
+   ],
+   "12": [
+    0.794,
+    0.37,
+    15.37
+   ],
+   "16": [
+    0.826,
+    0.2,
+    11.83
+   ],
+   "24": [
+    0.866,
+    0.07,
+    6.8
+   ],
+   "32": [
+    0.893,
+    0.0,
+    4.73
+   ],
+   "40": [
+    0.908,
+    0.0,
+    3.47
+   ],
+   "64": [
+    0.94,
+    0.0,
+    1.57
+   ],
+   "128": [
+    0.97,
+    0.0,
+    0.5
+   ],
+   "256": [
+    0.989,
+    0.0,
+    0.13
+   ]
+  },
+  "failures left (n, complete, recall): one graph": [
+   564,
+   91,
+   0.7823
+  ],
+  "two graphs merged": [
+   276,
+   28,
+   0.8651
+  ],
+  "graph + cluster merged": [
+   151,
+   3,
+   0.9117
+  ],
+  "graph with effort 80-100 instead": [
+   250,
+   18,
+   0.8748
+  ],
+  "expected failures left if independent (graph+cluster)": 86.668
+ },
+ "bge-small|popqa": {
+  "probes": 8,
+  "recall graph": 0.5598,
+  "recall cluster": 0.5429,
+  "complete miss % graph, cluster": [
+   6.6000000000000005,
+   2.6
+  ],
+  "failure % graph, cluster": [
+   46.833333333333336,
+   50.3
+  ],
+  "distance computations graph, cluster": [
+   1000.2,
+   13359.3
+  ],
+  "graph failures failing again in a rebuilt graph %": 77.36654804270464,
+  "graph failures failing in cluster index %": 67.40213523131673,
+  "cluster failures failing in graph %": 62.756792577866136,
+  "graph complete misses that are failures in cluster index %": 77.27272727272727,
+  "graph complete misses that are complete misses in cluster index %": 15.151515151515152,
+  "cluster failures failing again in a rebuilt cluster index %": 77.46852220013254,
+  "sweep: probes -> recall, zero %, fail %": {
+   "1": [
+    0.198,
+    32.1,
+    91.27
+   ],
+   "2": [
+    0.296,
+    16.8,
+    83.37
+   ],
+   "4": [
+    0.415,
+    7.17,
+    69.87
+   ],
+   "8": [
+    0.543,
+    2.6,
+    50.3
+   ],
+   "12": [
+    0.612,
+    1.53,
+    38.6
+   ],
+   "16": [
+    0.655,
+    0.8,
+    31.97
+   ],
+   "24": [
+    0.715,
+    0.53,
+    22.9
+   ],
+   "32": [
+    0.758,
+    0.27,
+    16.67
+   ],
+   "40": [
+    0.79,
+    0.07,
+    12.7
+   ],
+   "64": [
+    0.851,
+    0.07,
+    6.43
+   ],
+   "128": [
+    0.922,
+    0.0,
+    1.87
+   ],
+   "256": [
+    0.968,
+    0.0,
+    0.5
+   ]
+  },
+  "failures left (n, complete, recall): one graph": [
+   1405,
+   198,
+   0.5598
+  ],
+  "two graphs merged": [
+   892,
+   76,
+   0.6812
+  ],
+  "graph + cluster merged": [
+   713,
+   30,
+   0.7259
+  ],
+  "graph with effort 80-100 instead": [
+   776,
+   51,
+   0.7016
+  ],
+  "expected failures left if independent (graph+cluster)": 706.7149999999999
+ },
+ "products": {
+  "qdrant": {
+   "failures": 45,
+   "also fail in cluster index %": 66.66666666666666,
+   "left after merging with cluster index": 20,
+   "complete misses": 5,
+   "complete misses also failing in cluster index %": 80.0
+  },
+  "weaviate": {
+   "failures": 38,
+   "also fail in cluster index %": 57.89473684210527,
+   "left after merging with cluster index": 16,
+   "complete misses": 12,
+   "complete misses also failing in cluster index %": 50.0
+  },
+  "chroma": {
+   "failures": 82,
+   "also fail in cluster index %": 51.21951219512195,
+   "left after merging with cluster index": 37,
+   "complete misses": 30,
+   "complete misses also failing in cluster index %": 60.0
+  },
+  "pgvector": {
+   "failures": 269,
+   "also fail in cluster index %": 34.572490706319705,
+   "left after merging with cluster index": 81,
+   "complete misses": 107,
+   "complete misses also failing in cluster index %": 41.1214953271028
+  },
+  "milvus": {
+   "failures": 140,
+   "also fail in cluster index %": 49.28571428571429,
+   "left after merging with cluster index": 48,
+   "complete misses": 14,
+   "complete misses also failing in cluster index %": 92.85714285714286
+  }
+ }
+}

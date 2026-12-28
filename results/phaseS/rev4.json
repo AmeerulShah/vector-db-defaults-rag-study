@@ -1,0 +1,2088 @@
+{
+ "A": {
+  "qdrant": {
+   "closest lost": {
+    "%": 1.94,
+    "by build %": [
+     2.06,
+     1.94,
+     1.83
+    ],
+    "% of the questions with answers": 1.79,
+    "share of the loss %": 95.4,
+    "95% interval": [
+     79.4,
+     119.8
+    ],
+    "loss per question": 38.2,
+    "exact -> default, % correct": [
+     55.4,
+     17.0
+    ]
+   },
+   "failure": {
+    "%": 1.05,
+    "by build %": [
+     1.3,
+     1.07,
+     0.78
+    ],
+    "% of the questions with answers": 0.99,
+    "share of the loss %": 43.3,
+    "95% interval": [
+     24.6,
+     64.8
+    ],
+    "loss per question": 31.3,
+    "exact -> default, % correct": [
+     56.9,
+     25.6
+    ]
+   },
+   "complete miss": {
+    "%": 0.18,
+    "by build %": [
+     0.14,
+     0.26,
+     0.14
+    ],
+    "% of the questions with answers": 0.19,
+    "share of the loss %": 18.0,
+    "95% interval": [
+     7.0,
+     34.6
+    ],
+    "loss per question": 67.3
+   },
+   "loss, points": 0.72,
+   "loss by build": [
+    0.72,
+    0.71,
+    0.72
+   ],
+   "loss per question that keeps the closest": 0.03,
+   "recall by build": [
+    0.974,
+    0.974,
+    0.976
+   ],
+   "failure and closest kept, loss per question": -8.3,
+   "failure and closest kept, %": 0.3
+  },
+  "weaviate": {
+   "closest lost": {
+    "%": 1.98,
+    "by build %": [
+     1.88,
+     2.06,
+     2.0
+    ],
+    "% of the questions with answers": 1.66,
+    "share of the loss %": 87.0,
+    "95% interval": [
+     68.7,
+     110.8
+    ],
+    "loss per question": 42.0,
+    "exact -> default, % correct": [
+     56.6,
+     14.4
+    ]
+   },
+   "failure": {
+    "%": 1.11,
+    "by build %": [
+     1.1,
+     1.16,
+     1.07
+    ],
+    "% of the questions with answers": 0.89,
+    "share of the loss %": 56.5,
+    "95% interval": [
+     36.6,
+     79.9
+    ],
+    "loss per question": 50.8,
+    "exact -> default, % correct": [
+     62.0,
+     11.2
+    ]
+   },
+   "complete miss": {
+    "%": 0.31,
+    "by build %": [
+     0.35,
+     0.38,
+     0.2
+    ],
+    "% of the questions with answers": 0.22,
+    "share of the loss %": 19.0,
+    "95% interval": [
+     5.2,
+     37.0
+    ],
+    "loss per question": 68.3
+   },
+   "loss, points": 0.8,
+   "loss by build": [
+    0.85,
+    0.72,
+    0.82
+   ],
+   "loss per question that keeps the closest": 0.11,
+   "recall by build": [
+    0.972,
+    0.972,
+    0.973
+   ],
+   "failure and closest kept, loss per question": 14.3,
+   "failure and closest kept, %": 0.14
+  },
+  "chroma": {
+   "closest lost": {
+    "%": 3.23,
+    "by build %": [
+     3.1,
+     3.3,
+     3.3
+    ],
+    "% of the questions with answers": 2.75,
+    "share of the loss %": 98.7,
+    "95% interval": [
+     89.0,
+     109.9
+    ],
+    "loss per question": 52.2,
+    "exact -> default, % correct": [
+     60.3,
+     8.2
+    ]
+   },
+   "failure": {
+    "%": 2.45,
+    "by build %": [
+     2.38,
+     2.46,
+     2.52
+    ],
+    "% of the questions with answers": 1.98,
+    "share of the loss %": 76.6,
+    "95% interval": [
+     63.0,
+     90.4
+    ],
+    "loss per question": 56.2,
+    "exact -> default, % correct": [
+     66.0,
+     9.7
+    ]
+   },
+   "complete miss": {
+    "%": 0.85,
+    "by build %": [
+     0.87,
+     0.84,
+     0.84
+    ],
+    "% of the questions with answers": 0.78,
+    "share of the loss %": 39.9,
+    "95% interval": [
+     26.3,
+     55.1
+    ],
+    "loss per question": 74.1
+   },
+   "loss, points": 1.45,
+   "loss by build": [
+    1.43,
+    1.51,
+    1.42
+   ],
+   "loss per question that keeps the closest": 0.02,
+   "recall by build": [
+    0.961,
+    0.961,
+    0.96
+   ],
+   "failure and closest kept, loss per question": -4.2,
+   "failure and closest kept, %": 0.31
+  },
+  "milvus": {
+   "closest lost": {
+    "%": 5.48,
+    "by build %": [
+     4.9,
+     5.97,
+     5.59
+    ],
+    "% of the questions with answers": 4.67,
+    "share of the loss %": 84.4,
+    "95% interval": [
+     74.0,
+     95.8
+    ],
+    "loss per question": 42.4,
+    "exact -> default, % correct": [
+     56.4,
+     14.1
+    ]
+   },
+   "failure": {
+    "%": 4.42,
+    "by build %": [
+     4.06,
+     4.78,
+     4.43
+    ],
+    "% of the questions with answers": 3.87,
+    "share of the loss %": 71.5,
+    "95% interval": [
+     61.0,
+     82.4
+    ],
+    "loss per question": 43.3,
+    "exact -> default, % correct": [
+     62.2,
+     18.8
+    ]
+   },
+   "complete miss": {
+    "%": 0.62,
+    "by build %": [
+     0.41,
+     0.78,
+     0.67
+    ],
+    "% of the questions with answers": 0.59,
+    "share of the loss %": 15.1,
+    "95% interval": [
+     8.6,
+     22.7
+    ],
+    "loss per question": 60.0
+   },
+   "loss, points": 2.35,
+   "loss by build": [
+    2.11,
+    2.57,
+    2.36
+   ],
+   "loss per question that keeps the closest": 0.38,
+   "recall by build": [
+    0.93,
+    0.922,
+    0.925
+   ],
+   "failure and closest kept, loss per question": 11.7,
+   "failure and closest kept, %": 1.08
+  },
+  "pgvector": {
+   "closest lost": {
+    "%": 8.56,
+    "by build %": [
+     8.81,
+     8.55,
+     8.31
+    ],
+    "% of the questions with answers": 7.98,
+    "share of the loss %": 98.4,
+    "95% interval": [
+     92.3,
+     105.0
+    ],
+    "loss per question": 49.8,
+    "exact -> default, % correct": [
+     56.6,
+     6.8
+    ]
+   },
+   "failure": {
+    "%": 7.59,
+    "by build %": [
+     7.79,
+     7.88,
+     7.1
+    ],
+    "% of the questions with answers": 6.95,
+    "share of the loss %": 83.5,
+    "95% interval": [
+     75.6,
+     91.4
+    ],
+    "loss per question": 48.6,
+    "exact -> default, % correct": [
+     57.1,
+     8.7
+    ]
+   },
+   "complete miss": {
+    "%": 2.97,
+    "by build %": [
+     3.1,
+     3.3,
+     2.52
+    ],
+    "% of the questions with answers": 2.96,
+    "share of the loss %": 44.8,
+    "95% interval": [
+     36.1,
+     53.9
+    ],
+    "loss per question": 61.2
+   },
+   "loss, points": 4.04,
+   "loss by build": [
+    4.49,
+    3.97,
+    3.67
+   ],
+   "loss per question that keeps the closest": 0.07,
+   "recall by build": [
+    0.906,
+    0.906,
+    0.911
+   ],
+   "failure and closest kept, loss per question": 0.0,
+   "failure and closest kept, %": 1.01
+  }
+ },
+ "B": {
+  "closest lost": {
+   "matrix": {
+    "qdrant": {
+     "qdrant": 39.3,
+     "weaviate": 42.4,
+     "chroma": 53.0,
+     "milvus": 53.9,
+     "pgvector": 73.5,
+     "white-box": 79.4
+    },
+    "weaviate": {
+     "qdrant": 41.5,
+     "weaviate": 69.3,
+     "chroma": 66.1,
+     "milvus": 54.0,
+     "pgvector": 79.7,
+     "white-box": 79.9
+    },
+    "chroma": {
+     "qdrant": 31.8,
+     "weaviate": 40.4,
+     "chroma": 67.5,
+     "milvus": 45.1,
+     "pgvector": 78.0,
+     "white-box": 76.2
+    },
+    "milvus": {
+     "qdrant": 19.1,
+     "weaviate": 19.4,
+     "chroma": 26.5,
+     "milvus": 41.1,
+     "pgvector": 47.0,
+     "white-box": 51.5
+    },
+    "pgvector": {
+     "qdrant": 16.7,
+     "weaviate": 18.5,
+     "chroma": 29.5,
+     "milvus": 30.2,
+     "pgvector": 69.1,
+     "white-box": 55.0
+    },
+    "white-box": {
+     "qdrant": 14.5,
+     "weaviate": 14.9,
+     "chroma": 23.2,
+     "milvus": 26.7,
+     "pgvector": 44.3,
+     "white-box": 53.6
+    }
+   },
+   "base": {
+    "qdrant": 1.94,
+    "weaviate": 1.98,
+    "chroma": 3.23,
+    "milvus": 5.48,
+    "pgvector": 8.56,
+    "white-box": 10.62
+   },
+   "interval of the diagonal": {
+    "qdrant": [
+     31.6,
+     46.5
+    ],
+    "weaviate": [
+     62.0,
+     75.8
+    ],
+    "chroma": [
+     61.8,
+     72.6
+    ],
+    "milvus": [
+     36.3,
+     45.5
+    ],
+    "pgvector": [
+     65.6,
+     72.4
+    ]
+   }
+  },
+  "failure": {
+   "matrix": {
+    "qdrant": {
+     "qdrant": 31.6,
+     "weaviate": 34.2,
+     "chroma": 46.5,
+     "milvus": 53.6,
+     "pgvector": 67.0,
+     "white-box": 75.2
+    },
+    "weaviate": {
+     "qdrant": 31.6,
+     "weaviate": 58.3,
+     "chroma": 63.2,
+     "milvus": 55.1,
+     "pgvector": 77.2,
+     "white-box": 79.4
+    },
+    "chroma": {
+     "qdrant": 19.7,
+     "weaviate": 28.6,
+     "chroma": 59.5,
+     "milvus": 46.8,
+     "pgvector": 74.8,
+     "white-box": 78.1
+    },
+    "milvus": {
+     "qdrant": 12.7,
+     "weaviate": 13.8,
+     "chroma": 25.9,
+     "milvus": 45.1,
+     "pgvector": 50.0,
+     "white-box": 59.7
+    },
+    "pgvector": {
+     "qdrant": 9.2,
+     "weaviate": 11.3,
+     "chroma": 24.2,
+     "milvus": 29.2,
+     "pgvector": 65.9,
+     "white-box": 58.2
+    },
+    "white-box": {
+     "qdrant": 7.5,
+     "weaviate": 8.4,
+     "chroma": 18.3,
+     "milvus": 25.3,
+     "pgvector": 42.3,
+     "white-box": 56.7
+    }
+   },
+   "base": {
+    "qdrant": 1.05,
+    "weaviate": 1.11,
+    "chroma": 2.45,
+    "milvus": 4.42,
+    "pgvector": 7.59,
+    "white-box": 10.45
+   },
+   "interval of the diagonal": {
+    "qdrant": [
+     20.0,
+     39.8
+    ],
+    "weaviate": [
+     46.4,
+     67.9
+    ],
+    "chroma": [
+     52.3,
+     66.0
+    ],
+    "milvus": [
+     39.4,
+     50.2
+    ],
+    "pgvector": [
+     61.8,
+     69.5
+    ]
+   }
+  }
+ },
+ "C": {
+  "graph": {
+   "recall": 0.869,
+   "closest lost %": 10.37,
+   "first five all lost %": 5.53,
+   "of the questions that lose the closest: also lose the second, all of the first five %": [
+    76.0,
+    53.4
+   ]
+  },
+  "cluster": {
+   "recall": 0.858,
+   "closest lost %": 9.1,
+   "first five all lost %": 1.1,
+   "of the questions that lose the closest: also lose the second, all of the first five %": [
+    41.1,
+    12.1
+   ]
+  },
+  "qdrant": {
+   "of the questions that lose the closest: also lose the second, all of the first five %": [
+    49.3,
+    15.5
+   ],
+   "mean number of the ten lost when the closest is lost": 4.4
+  },
+  "weaviate": {
+   "of the questions that lose the closest: also lose the second, all of the first five %": [
+    63.1,
+    29.2
+   ],
+   "mean number of the ten lost when the closest is lost": 5.3
+  },
+  "chroma": {
+   "of the questions that lose the closest: also lose the second, all of the first five %": [
+    70.1,
+    43.0
+   ],
+   "mean number of the ten lost when the closest is lost": 6.3
+  },
+  "milvus": {
+   "of the questions that lose the closest: also lose the second, all of the first five %": [
+    54.4,
+    21.9
+   ],
+   "mean number of the ten lost when the closest is lost": 5.2
+  },
+  "pgvector": {
+   "of the questions that lose the closest: also lose the second, all of the first five %": [
+    79.3,
+    53.6
+   ],
+   "mean number of the ten lost when the closest is lost": 7.2
+  }
+ },
+ "D": {
+  "full": [
+   8.56,
+   7.59,
+   2.97
+  ],
+  "rand300k": [
+   8.2,
+   5.33,
+   0.41
+  ],
+  "pages300k": [
+   9.7,
+   6.43,
+   0.55
+  ],
+  "ratio closest lost full / samples [95%]": [
+   0.96,
+   0.86,
+   1.06
+  ]
+ },
+ "F": {
+  "qdrant": {
+   "closest lost": {
+    "pocket size": 85.61,
+    "tenth score": 86.57,
+    "first score": 82.88,
+    "best returned score": 94.77
+   },
+   "failure": {
+    "pocket size": 89.54,
+    "tenth score": 84.78,
+    "first score": 73.98,
+    "best returned score": 88.52
+   }
+  },
+  "weaviate": {
+   "closest lost": {
+    "pocket size": 85.38,
+    "tenth score": 86.82,
+    "first score": 82.7,
+    "best returned score": 95.11
+   },
+   "failure": {
+    "pocket size": 90.15,
+    "tenth score": 86.84,
+    "first score": 77.02,
+    "best returned score": 92.31
+   }
+  },
+  "chroma": {
+   "closest lost": {
+    "pocket size": 84.1,
+    "tenth score": 84.38,
+    "first score": 80.83,
+    "best returned score": 97.67
+   },
+   "failure": {
+    "pocket size": 89.23,
+    "tenth score": 84.9,
+    "first score": 74.74,
+    "best returned score": 93.92
+   }
+  },
+  "milvus": {
+   "closest lost": {
+    "pocket size": 77.61,
+    "tenth score": 81.44,
+    "first score": 79.14,
+    "best returned score": 94.03
+   },
+   "failure": {
+    "pocket size": 83.92,
+    "tenth score": 86.51,
+    "first score": 78.52,
+    "best returned score": 92.01
+   }
+  },
+  "pgvector": {
+   "closest lost": {
+    "pocket size": 79.24,
+    "tenth score": 81.36,
+    "first score": 74.48,
+    "best returned score": 97.49
+   },
+   "failure": {
+    "pocket size": 83.5,
+    "tenth score": 82.17,
+    "first score": 72.64,
+    "best returned score": 95.31
+   }
+  },
+  "white-box": {
+   "closest lost": {
+    "pocket size": 79.39,
+    "tenth score": 80.8,
+    "first score": 74.13
+   },
+   "failure": {
+    "pocket size": 84.12,
+    "tenth score": 82.9,
+    "first score": 70.93
+   }
+  }
+ },
+ "G": {
+  "qdrant": {
+   "fourth build D, G, U512 [closest lost, failure, complete miss]": [
+    [
+     1.65,
+     0.81,
+     0.17
+    ],
+    [
+     0.67,
+     0.41,
+     0.0
+    ],
+    [
+     0.43,
+     0.14,
+     0.0
+    ]
+   ],
+   "fifth build D, G, EQ, U512": [
+    [
+     1.8,
+     1.04,
+     0.2
+    ],
+    [
+     0.41,
+     0.35,
+     0.0
+    ],
+    [
+     1.01,
+     0.49,
+     0.17
+    ],
+    [
+     0.29,
+     0.12,
+     0.0
+    ]
+   ],
+   "closest lost only with the guard, only with more effort, p": [
+    4,
+    25,
+    0.00010371580719947815
+   ]
+  },
+  "weaviate": {
+   "fourth build D, G, U512 [closest lost, failure, complete miss]": [
+    [
+     2.0,
+     1.07,
+     0.23
+    ],
+    [
+     0.64,
+     0.35,
+     0.0
+    ],
+    [
+     0.46,
+     0.17,
+     0.0
+    ]
+   ],
+   "fifth build D, G, EQ, U512": [
+    [
+     2.11,
+     0.96,
+     0.29
+    ],
+    [
+     0.78,
+     0.29,
+     0.0
+    ],
+    [
+     0.72,
+     0.23,
+     0.03
+    ],
+    [
+     0.38,
+     0.14,
+     0.0
+    ]
+   ],
+   "closest lost only with the guard, only with more effort, p": [
+    13,
+    11,
+    0.8388197422027588
+   ]
+  },
+  "chroma": {
+   "fourth build D, G, U512 [closest lost, failure, complete miss]": [
+    [
+     3.1,
+     2.23,
+     0.81
+    ],
+    [
+     0.75,
+     0.41,
+     0.03
+    ],
+    [
+     0.41,
+     0.23,
+     0.03
+    ]
+   ],
+   "fifth build D, G, EQ, U512": [
+    [
+     3.16,
+     2.26,
+     0.87
+    ],
+    [
+     0.55,
+     0.43,
+     0.0
+    ],
+    [
+     1.71,
+     1.36,
+     0.38
+    ],
+    [
+     0.41,
+     0.29,
+     0.0
+    ]
+   ],
+   "closest lost only with the guard, only with more effort, p": [
+    3,
+    43,
+    4.6219383875722997e-10
+   ]
+  },
+  "milvus": {
+   "fourth build D, G, U512 [closest lost, failure, complete miss]": [
+    [
+     5.3,
+     4.03,
+     0.72
+    ],
+    [
+     1.68,
+     1.13,
+     0.0
+    ],
+    [
+     0.17,
+     0.06,
+     0.0
+    ]
+   ],
+   "fifth build D, G, EQ, U512": [
+    [
+     6.0,
+     5.39,
+     0.75
+    ],
+    [
+     1.59,
+     1.3,
+     0.0
+    ],
+    [
+     0.9,
+     0.67,
+     0.12
+    ],
+    [
+     0.03,
+     0.0,
+     0.0
+    ]
+   ],
+   "closest lost only with the guard, only with more effort, p": [
+    50,
+    26,
+    0.007905180027859778
+   ]
+  },
+  "pgvector": {
+   "fourth build D, G, U512 [closest lost, failure, complete miss]": [
+    [
+     8.49,
+     7.91,
+     3.27
+    ],
+    [
+     1.85,
+     1.74,
+     0.14
+    ],
+    [
+     0.58,
+     0.49,
+     0.0
+    ]
+   ],
+   "fifth build D, G, EQ, U512": [
+    [
+     8.43,
+     7.68,
+     3.24
+    ],
+    [
+     1.85,
+     1.54,
+     0.06
+    ],
+    [
+     3.39,
+     2.61,
+     0.72
+    ],
+    [
+     0.55,
+     0.43,
+     0.0
+    ]
+   ],
+   "closest lost only with the guard, only with more effort, p": [
+    31,
+    84,
+    8.02856176220707e-07
+   ]
+  }
+ },
+ "H": {
+  "bge-small|nq|qdrant": {
+   "closest lost, failure, complete miss %": [
+    1.65,
+    0.81,
+    0.17
+   ],
+   "chosen half": [
+    [
+     12.8,
+     27.9,
+     11.6
+    ],
+    [
+     0.0,
+     0.0,
+     1.1
+    ],
+    [
+     0.0,
+     2.3,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "other half": [
+    [
+     2.3,
+     9.3,
+     2.3
+    ],
+    [
+     0.0,
+     2.3,
+     0.0
+    ],
+    [
+     4.7,
+     3.5,
+     4.7
+    ],
+    [
+     2.3,
+     3.5,
+     2.3
+    ],
+    [
+     1.1,
+     1.1,
+     1.1
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 4.8
+  },
+  "bge-small|nq|weaviate": {
+   "closest lost, failure, complete miss %": [
+    2.0,
+    1.07,
+    0.23
+   ],
+   "chosen half": [
+    [
+     12.8,
+     30.2,
+     14.0
+    ],
+    [
+     1.1,
+     4.6,
+     1.1
+    ],
+    [
+     0.0,
+     0.0,
+     1.2
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.1,
+     0.0,
+     1.1
+    ]
+   ],
+   "other half": [
+    [
+     9.3,
+     18.6,
+     11.6
+    ],
+    [
+     1.1,
+     2.3,
+     1.1
+    ],
+    [
+     2.3,
+     4.7,
+     2.3
+    ],
+    [
+     0.0,
+     1.2,
+     0.0
+    ],
+    [
+     1.1,
+     2.3,
+     1.1
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.0
+  },
+  "bge-small|nq|chroma": {
+   "closest lost, failure, complete miss %": [
+    3.1,
+    2.23,
+    0.81
+   ],
+   "chosen half": [
+    [
+     27.9,
+     38.4,
+     30.2
+    ],
+    [
+     0.0,
+     1.1,
+     0.0
+    ],
+    [
+     1.2,
+     2.3,
+     1.2
+    ],
+    [
+     0.0,
+     1.2,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "other half": [
+    [
+     29.1,
+     38.4,
+     32.6
+    ],
+    [
+     8.0,
+     12.6,
+     8.0
+    ],
+    [
+     3.5,
+     7.0,
+     3.5
+    ],
+    [
+     0.0,
+     1.2,
+     0.0
+    ],
+    [
+     0.0,
+     3.4,
+     0.0
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.9
+  },
+  "bge-small|nq|milvus": {
+   "closest lost, failure, complete miss %": [
+    5.3,
+    4.03,
+    0.72
+   ],
+   "chosen half": [
+    [
+     54.7,
+     66.3,
+     55.8
+    ],
+    [
+     10.3,
+     10.3,
+     10.3
+    ],
+    [
+     3.5,
+     9.3,
+     3.5
+    ],
+    [
+     1.2,
+     8.1,
+     1.2
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "other half": [
+    [
+     38.4,
+     47.7,
+     39.5
+    ],
+    [
+     9.2,
+     20.7,
+     9.2
+    ],
+    [
+     5.8,
+     9.3,
+     5.8
+    ],
+    [
+     3.5,
+     9.3,
+     3.5
+    ],
+    [
+     3.4,
+     4.6,
+     3.4
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.7
+  },
+  "bge-small|nq|pgvector": {
+   "closest lost, failure, complete miss %": [
+    8.49,
+    7.91,
+    3.27
+   ],
+   "chosen half": [
+    [
+     82.6,
+     83.7,
+     82.6
+    ],
+    [
+     36.8,
+     44.8,
+     37.9
+    ],
+    [
+     7.0,
+     8.1,
+     8.1
+    ],
+    [
+     2.3,
+     5.8,
+     2.3
+    ],
+    [
+     1.1,
+     2.3,
+     1.1
+    ]
+   ],
+   "other half": [
+    [
+     86.0,
+     87.2,
+     82.6
+    ],
+    [
+     40.2,
+     51.7,
+     43.7
+    ],
+    [
+     15.1,
+     18.6,
+     15.1
+    ],
+    [
+     4.7,
+     11.6,
+     5.8
+    ],
+    [
+     0.0,
+     3.4,
+     0.0
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.4
+  },
+  "bge-small|triviaqa|qdrant": {
+   "closest lost, failure, complete miss %": [
+    4.47,
+    1.57,
+    0.0
+   ],
+   "chosen half": [
+    [
+     6.7,
+     29.3,
+     9.3
+    ],
+    [
+     0.0,
+     5.3,
+     1.3
+    ],
+    [
+     4.0,
+     9.3,
+     4.0
+    ],
+    [
+     0.0,
+     4.0,
+     0.0
+    ],
+    [
+     1.3,
+     2.7,
+     1.3
+    ]
+   ],
+   "other half": [
+    [
+     9.3,
+     22.7,
+     17.3
+    ],
+    [
+     5.3,
+     13.3,
+     6.7
+    ],
+    [
+     0.0,
+     6.7,
+     0.0
+    ],
+    [
+     1.3,
+     6.7,
+     1.3
+    ],
+    [
+     1.3,
+     4.0,
+     1.3
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 4.0
+  },
+  "bge-small|triviaqa|weaviate": {
+   "closest lost, failure, complete miss %": [
+    4.97,
+    2.57,
+    0.03
+   ],
+   "chosen half": [
+    [
+     9.3,
+     29.3,
+     14.7
+    ],
+    [
+     6.7,
+     13.3,
+     8.0
+    ],
+    [
+     5.3,
+     16.0,
+     9.3
+    ],
+    [
+     1.3,
+     5.3,
+     2.7
+    ],
+    [
+     2.7,
+     5.3,
+     2.7
+    ]
+   ],
+   "other half": [
+    [
+     16.0,
+     29.3,
+     22.7
+    ],
+    [
+     5.3,
+     13.3,
+     6.7
+    ],
+    [
+     8.0,
+     10.7,
+     10.7
+    ],
+    [
+     2.7,
+     8.0,
+     2.7
+    ],
+    [
+     1.3,
+     4.0,
+     1.3
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 4.4
+  },
+  "bge-small|triviaqa|chroma": {
+   "closest lost, failure, complete miss %": [
+    7.43,
+    5.1,
+    0.33
+   ],
+   "chosen half": [
+    [
+     26.7,
+     48.0,
+     34.7
+    ],
+    [
+     8.0,
+     21.3,
+     16.0
+    ],
+    [
+     5.3,
+     17.3,
+     10.7
+    ],
+    [
+     9.3,
+     6.7,
+     12.0
+    ],
+    [
+     5.3,
+     10.7,
+     6.7
+    ]
+   ],
+   "other half": [
+    [
+     25.3,
+     37.3,
+     30.7
+    ],
+    [
+     10.7,
+     26.7,
+     17.3
+    ],
+    [
+     8.0,
+     12.0,
+     17.3
+    ],
+    [
+     1.3,
+     12.0,
+     2.7
+    ],
+    [
+     2.7,
+     8.0,
+     12.0
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 4.0
+  },
+  "bge-small|triviaqa|milvus": {
+   "closest lost, failure, complete miss %": [
+    11.33,
+    8.0,
+    0.13
+   ],
+   "chosen half": [
+    [
+     49.3,
+     64.0,
+     49.3
+    ],
+    [
+     37.3,
+     42.7,
+     37.3
+    ],
+    [
+     16.0,
+     25.3,
+     16.0
+    ],
+    [
+     16.0,
+     21.3,
+     16.0
+    ],
+    [
+     5.3,
+     20.0,
+     5.3
+    ]
+   ],
+   "other half": [
+    [
+     34.7,
+     44.0,
+     34.7
+    ],
+    [
+     20.0,
+     29.3,
+     20.0
+    ],
+    [
+     29.3,
+     32.0,
+     30.7
+    ],
+    [
+     13.3,
+     29.3,
+     13.3
+    ],
+    [
+     14.7,
+     20.0,
+     14.7
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 3.5
+  },
+  "bge-small|triviaqa|pgvector": {
+   "closest lost, failure, complete miss %": [
+    14.5,
+    13.77,
+    1.87
+   ],
+   "chosen half": [
+    [
+     65.3,
+     68.0,
+     65.3
+    ],
+    [
+     33.3,
+     37.3,
+     41.3
+    ],
+    [
+     38.7,
+     42.7,
+     40.0
+    ],
+    [
+     25.3,
+     28.0,
+     30.7
+    ],
+    [
+     17.3,
+     14.7,
+     24.0
+    ]
+   ],
+   "other half": [
+    [
+     76.0,
+     68.0,
+     76.0
+    ],
+    [
+     34.7,
+     44.0,
+     37.3
+    ],
+    [
+     30.7,
+     37.3,
+     37.3
+    ],
+    [
+     33.3,
+     29.3,
+     37.3
+    ],
+    [
+     17.3,
+     22.7,
+     20.0
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 3.8
+  },
+  "bge-small|popqa|qdrant": {
+   "closest lost, failure, complete miss %": [
+    14.63,
+    7.77,
+    0.2
+   ],
+   "chosen half": [
+    [
+     6.7,
+     24.0,
+     20.0
+    ],
+    [
+     1.3,
+     24.0,
+     8.0
+    ],
+    [
+     10.7,
+     22.7,
+     13.3
+    ],
+    [
+     1.3,
+     16.0,
+     8.0
+    ],
+    [
+     5.3,
+     14.7,
+     5.3
+    ]
+   ],
+   "other half": [
+    [
+     13.3,
+     33.3,
+     28.0
+    ],
+    [
+     9.3,
+     22.7,
+     13.3
+    ],
+    [
+     14.7,
+     33.3,
+     18.7
+    ],
+    [
+     10.7,
+     18.7,
+     17.3
+    ],
+    [
+     10.7,
+     22.7,
+     22.7
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.3
+  },
+  "bge-small|popqa|weaviate": {
+   "closest lost, failure, complete miss %": [
+    16.07,
+    10.97,
+    0.57
+   ],
+   "chosen half": [
+    [
+     24.0,
+     34.7,
+     29.3
+    ],
+    [
+     14.7,
+     33.3,
+     22.7
+    ],
+    [
+     16.0,
+     29.3,
+     18.7
+    ],
+    [
+     14.7,
+     29.3,
+     18.7
+    ],
+    [
+     6.7,
+     16.0,
+     9.3
+    ]
+   ],
+   "other half": [
+    [
+     26.7,
+     44.0,
+     40.0
+    ],
+    [
+     13.3,
+     28.0,
+     28.0
+    ],
+    [
+     17.3,
+     25.3,
+     21.3
+    ],
+    [
+     5.3,
+     20.0,
+     16.0
+    ],
+    [
+     13.3,
+     28.0,
+     20.0
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.3
+  },
+  "bge-small|popqa|chroma": {
+   "closest lost, failure, complete miss %": [
+    23.43,
+    20.83,
+    1.3
+   ],
+   "chosen half": [
+    [
+     41.3,
+     44.0,
+     54.7
+    ],
+    [
+     33.3,
+     48.0,
+     42.7
+    ],
+    [
+     26.7,
+     37.3,
+     26.7
+    ],
+    [
+     25.3,
+     30.7,
+     30.7
+    ],
+    [
+     17.3,
+     24.0,
+     21.3
+    ]
+   ],
+   "other half": [
+    [
+     41.3,
+     57.3,
+     54.7
+    ],
+    [
+     34.7,
+     41.3,
+     41.3
+    ],
+    [
+     25.3,
+     33.3,
+     40.0
+    ],
+    [
+     20.0,
+     36.0,
+     32.0
+    ],
+    [
+     25.3,
+     36.0,
+     37.3
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.7
+  },
+  "bge-small|popqa|milvus": {
+   "closest lost, failure, complete miss %": [
+    24.47,
+    23.27,
+    0.5
+   ],
+   "chosen half": [
+    [
+     61.3,
+     64.0,
+     61.3
+    ],
+    [
+     46.7,
+     53.3,
+     50.7
+    ],
+    [
+     38.7,
+     42.7,
+     38.7
+    ],
+    [
+     26.7,
+     45.3,
+     28.0
+    ],
+    [
+     29.3,
+     30.7,
+     29.3
+    ]
+   ],
+   "other half": [
+    [
+     65.3,
+     58.7,
+     68.0
+    ],
+    [
+     60.0,
+     57.3,
+     58.7
+    ],
+    [
+     37.3,
+     41.3,
+     38.7
+    ],
+    [
+     38.7,
+     53.3,
+     41.3
+    ],
+    [
+     40.0,
+     42.7,
+     40.0
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.2
+  },
+  "bge-small|popqa|pgvector": {
+   "closest lost, failure, complete miss %": [
+    37.9,
+    40.0,
+    5.1
+   ],
+   "chosen half": [
+    [
+     78.7,
+     77.3,
+     69.3
+    ],
+    [
+     72.0,
+     70.7,
+     69.3
+    ],
+    [
+     61.3,
+     58.7,
+     61.3
+    ],
+    [
+     48.0,
+     57.3,
+     45.3
+    ],
+    [
+     57.3,
+     56.0,
+     61.3
+    ]
+   ],
+   "other half": [
+    [
+     80.0,
+     76.0,
+     81.3
+    ],
+    [
+     74.7,
+     76.0,
+     73.3
+    ],
+    [
+     65.3,
+     64.0,
+     64.0
+    ],
+    [
+     49.3,
+     61.3,
+     58.7
+    ],
+    [
+     56.0,
+     58.7,
+     69.3
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.3
+  },
+  "marco|marco|qdrant": {
+   "closest lost, failure, complete miss %": [
+    3.83,
+    2.23,
+    0.1
+   ],
+   "chosen half": [
+    [
+     17.3,
+     41.3,
+     28.0
+    ],
+    [
+     4.0,
+     14.7,
+     4.0
+    ],
+    [
+     1.3,
+     6.7,
+     4.0
+    ],
+    [
+     1.3,
+     0.0,
+     2.7
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "other half": [
+    [
+     9.3,
+     26.7,
+     17.3
+    ],
+    [
+     4.0,
+     12.0,
+     6.7
+    ],
+    [
+     1.3,
+     2.7,
+     0.0
+    ],
+    [
+     1.3,
+     2.7,
+     4.0
+    ],
+    [
+     0.0,
+     1.3,
+     0.0
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 5.2
+  },
+  "marco|marco|weaviate": {
+   "closest lost, failure, complete miss %": [
+    3.97,
+    2.63,
+    0.23
+   ],
+   "chosen half": [
+    [
+     22.7,
+     42.7,
+     29.3
+    ],
+    [
+     4.0,
+     12.0,
+     6.7
+    ],
+    [
+     1.3,
+     2.7,
+     1.3
+    ],
+    [
+     1.3,
+     1.3,
+     1.3
+    ],
+    [
+     2.7,
+     2.7,
+     2.7
+    ]
+   ],
+   "other half": [
+    [
+     16.0,
+     30.7,
+     18.7
+    ],
+    [
+     5.3,
+     10.7,
+     6.7
+    ],
+    [
+     4.0,
+     4.0,
+     4.0
+    ],
+    [
+     1.3,
+     1.3,
+     2.7
+    ],
+    [
+     0.0,
+     1.3,
+     1.3
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 6.1
+  },
+  "marco|marco|milvus": {
+   "closest lost, failure, complete miss %": [
+    6.0,
+    5.5,
+    0.13
+   ],
+   "chosen half": [
+    [
+     48.0,
+     61.3,
+     52.0
+    ],
+    [
+     9.3,
+     18.7,
+     10.7
+    ],
+    [
+     12.0,
+     18.7,
+     12.0
+    ],
+    [
+     6.7,
+     12.0,
+     6.7
+    ],
+    [
+     8.0,
+     4.0,
+     8.0
+    ]
+   ],
+   "other half": [
+    [
+     48.0,
+     60.0,
+     48.0
+    ],
+    [
+     17.3,
+     24.0,
+     18.7
+    ],
+    [
+     10.7,
+     10.7,
+     10.7
+    ],
+    [
+     5.3,
+     5.3,
+     5.3
+    ],
+    [
+     2.7,
+     2.7,
+     2.7
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 6.1
+  },
+  "marco|marco|pgvector": {
+   "closest lost, failure, complete miss %": [
+    12.0,
+    10.53,
+    2.53
+   ],
+   "chosen half": [
+    [
+     78.7,
+     82.7,
+     81.3
+    ],
+    [
+     54.7,
+     73.3,
+     60.0
+    ],
+    [
+     25.3,
+     36.0,
+     25.3
+    ],
+    [
+     13.3,
+     24.0,
+     13.3
+    ],
+    [
+     4.0,
+     12.0,
+     5.3
+    ]
+   ],
+   "other half": [
+    [
+     73.3,
+     74.7,
+     65.3
+    ],
+    [
+     40.0,
+     49.3,
+     41.3
+    ],
+    [
+     16.0,
+     30.7,
+     22.7
+    ],
+    [
+     10.7,
+     13.3,
+     10.7
+    ],
+    [
+     5.3,
+     6.7,
+     6.7
+    ]
+   ],
+   "repeated in the other half at the threshold of 5%": 3.5
+  }
+ }
+}

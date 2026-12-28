@@ -1,0 +1,48 @@
+vm default    Running    aarch64    6       9GiB      100GiB    docker     
+== Sat Dec 26 17:07:42 PST 2026 bge-small qdrant v1
+$VDB/code/../results/phaseV/bge-small__qdrant__v1: load 349s
+nq D {'mean': 2.162, 'p50': 2.127, 'p95': 2.507, 'p99': 3.609}
+nq threshold (10% quantile of best score on the calibration half) 0.7466
+nq U128 {'mean': 2.346, 'p50': 2.319, 'p95': 2.732, 'p99': 2.956}
+nq U256 {'mean': 3.421, 'p50': 3.314, 'p95': 4.602, 'p99': 6.134}
+nq U512 {'mean': 10.276, 'p50': 7.079, 'p95': 26.314, 'p99': 54.427}
+nq G {'mean': 5.024, 'p50': 3.359, 'p95': 11.811, 'p99': 26.647, 'flagged%': 10.6}
+triviaqa D {'mean': 3.819, 'p50': 3.32, 'p95': 6.506, 'p99': 12.515}
+triviaqa threshold (10% quantile of best score on the calibration half) 0.645
+triviaqa U128 {'mean': 4.696, 'p50': 3.959, 'p95': 8.311, 'p99': 14.328}
+triviaqa U256 {'mean': 6.598, 'p50': 5.291, 'p95': 13.631, 'p99': 26.387}
+triviaqa U512 {'mean': 8.322, 'p50': 6.683, 'p95': 15.027, 'p99': 38.097}
+triviaqa G {'mean': 4.773, 'p50': 3.355, 'p95': 11.113, 'p99': 20.131, 'flagged%': 9.6}
+popqa D {'mean': 4.041, 'p50': 3.423, 'p95': 7.063, 'p99': 12.57}
+popqa threshold (10% quantile of best score on the calibration half) 0.6297
+popqa U128 {'mean': 4.078, 'p50': 3.593, 'p95': 7.082, 'p99': 11.882}
+popqa U256 {'mean': 6.441, 'p50': 5.243, 'p95': 12.16, 'p99': 24.964}
+popqa U512 {'mean': 9.366, 'p50': 7.628, 'p95': 18.789, 'p99': 31.078}
+popqa G {'mean': 5.003, 'p50': 3.609, 'p95': 12.312, 'p99': 20.368, 'flagged%': 10.4}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/bge-small__qdrant__v1
+vq Up 10 minutes
+disk 83 GB
+== Sat Dec 26 17:18:02 PST 2026 bge-small pgvector v1
+$VDB/code/../results/phaseV/bge-small__pgvector__v1: load 2502s
+nq D {'mean': 3.933, 'p50': 3.812, 'p95': 5.699, 'p99': 7.044}
+nq threshold (10% quantile of best score on the calibration half) 0.7271
+nq U128 {'mean': 6.038, 'p50': 5.86, 'p95': 8.505, 'p99': 10.511}
+nq U256 {'mean': 11.214, 'p50': 10.397, 'p95': 16.52, 'p99': 25.603}
+nq U512 {'mean': 21.228, 'p50': 19.06, 'p95': 35.796, 'p99': 65.445}
+nq G {'mean': 5.196, 'p50': 2.684, 'p95': 24.543, 'p99': 32.122, 'flagged%': 10.34}
+triviaqa D {'mean': 3.432, 'p50': 3.28, 'p95': 5.334, 'p99': 6.702}
+triviaqa threshold (10% quantile of best score on the calibration half) 0.6355
+triviaqa U128 {'mean': 8.141, 'p50': 7.38, 'p95': 13.032, 'p99': 28.542}
+triviaqa U256 {'mean': 11.281, 'p50': 10.839, 'p95': 16.042, 'p99': 24.082}
+triviaqa U512 {'mean': 19.537, 'p50': 18.512, 'p95': 27.306, 'p99': 51.239}
+triviaqa G {'mean': 5.578, 'p50': 2.885, 'p95': 25.313, 'p99': 38.656, 'flagged%': 9.4}
+popqa D {'mean': 2.631, 'p50': 2.535, 'p95': 4.043, 'p99': 5.182}
+popqa threshold (10% quantile of best score on the calibration half) 0.6183
+popqa U128 {'mean': 6.202, 'p50': 6.198, 'p95': 8.204, 'p99': 9.309}
+popqa U256 {'mean': 11.974, 'p50': 11.238, 'p95': 18.108, 'p99': 31.714}
+popqa U512 {'mean': 20.785, 'p50': 20.049, 'p95': 29.679, 'p99': 42.152}
+popqa G {'mean': 4.629, 'p50': 2.501, 'p95': 23.116, 'p99': 26.803, 'flagged%': 10.5}
+GUARD_RUN_DONE $VDB/code/../results/phaseV/bge-small__pgvector__v1
+vp Up 57 minutes
+disk 80 GB
+PHASEV_DONE bge-small qdrant pgvector v1 Sat Dec 26 18:15:41 PST 2026

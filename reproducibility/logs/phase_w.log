@@ -1,0 +1,32 @@
+== 2026-12-26 18:15:51 phase_t_haystack.py bge-small nq
+near100|1000000|2 31.8 s {40: {'recall': 0.9258, 'zero%': 1.362, 'fail%': 4.896, 'near%': 22.42, 'perfect%': 72.68}, 100: {'recall': 0.9592, 'zero%': 0.579, 'fail%': 2.144, 'near%': 15.99, 'perfect%': 81.87}}
+near100|1600000|2 50.1 s {40: {'recall': 0.907, 'zero%': 2.202, 'fail%': 6.518, 'near%': 25.03, 'perfect%': 68.45}, 100: {'recall': 0.9473, 'zero%': 0.782, 'fail%': 3.389, 'near%': 17.76, 'perfect%': 78.85}}
+HAYSTACK_DONE
+== 2026-12-26 18:20:19 phase_t_ivf.py bge-small 0
+triviaqa swept 64 s
+popqa swept 87 s
+IVF_DONE $VDB/code/../results/phaseT/ivf_bge-small_L1638_b0.npz
+== 2026-12-26 18:21:52 phase_t_ivf.py bge-small 1
+triviaqa swept 69 s
+popqa swept 91 s
+IVF_DONE $VDB/code/../results/phaseT/ivf_bge-small_L1638_b1.npz
+== 2026-12-26 18:23:33 phase_t_mech.py bge-small 32 200 0
+triviaqa swept
+popqa swept
+MECH_DONE bge-small_M32_efc200_b0 {'nq_ef10': 640.1, 'nq_ef20': 919.6, 'nq_ef40': 1449.8, 'nq_ef64': 2064.0, 'nq_ef100': 2960.5, 'nq_ef128': 3640.5, 'nq_ef256': 6590.8, 'nq_ef512': 11973.8, 'nq_ef1024': 21579.7, 'nq_ef2048': 38400.8, 'triviaqa_ef10': 680.0, 'triviaqa_ef20': 989.1, 'triviaqa_ef40': 1556.9, 'triviaqa_ef64': 2204.3, 'triviaqa_ef100': 3147.5, 'triviaqa_ef128': 3863.0, 'triviaqa_ef256': 6961.5, 'triviaqa_ef512': 12623.7, 'triviaqa_ef1024': 22764.3, 'triviaqa_ef2048': 40712.1, 'popqa_ef10': 755.3, 'popqa_ef20': 1131.4, 'popqa_ef40': 1796.9, 'popqa_ef64': 2563.9, 'popqa_ef100': 3681.1, 'popqa_ef128': 4527.2, 'popqa_ef256': 8198.7, 'popqa_ef512': 14904.4, 'popqa_ef1024': 26834.1, 'popqa_ef2048': 47590.3}
+== 2026-12-26 18:34:48 phase_t_scale.py bge-small
+1000000|2|16|64 31.1 s {40: {'recall': 0.8658, 'zero%': 1.883, 'le50%': 10.487, 'ndis_per_q': 852}, 100: {'recall': 0.924, 'zero%': 0.521, 'le50%': 4.577, 'ndis_per_q': 1661}, 512: {'recall': 0.9719, 'zero%': 0.029, 'le50%': 0.898, 'ndis_per_q': 6409}}
+1000000|2|16|100 50.3 s {40: {'recall': 0.8887, 'zero%': 1.304, 'le50%': 8.169, 'ndis_per_q': 928}, 100: {'recall': 0.9424, 'zero%': 0.261, 'le50%': 3.418, 'ndis_per_q': 1842}, 512: {'recall': 0.9811, 'zero%': 0.0, 'le50%': 0.463, 'ndis_per_q': 7175}}
+SCALE_DONE
+== 2026-12-26 18:37:57 engines bge-small weaviate milvus chroma 14
+== 2026-12-26 18:48:23 phase_t_haystack.py bge-small nq
+HAYSTACK_DONE
+== 2026-12-26 18:48:27 phase_t_ivf.py bge-small 0
+exists $VDB/code/../results/phaseT/ivf_bge-small_L1638_b0.npz
+== 2026-12-26 18:48:27 phase_t_ivf.py bge-small 1
+exists $VDB/code/../results/phaseT/ivf_bge-small_L1638_b1.npz
+== 2026-12-26 18:48:27 phase_t_mech.py bge-small 32 200 0
+exists $VDB/code/../results/phaseT/run_bge-small_M32_efc200_b0.npz
+== 2026-12-26 18:48:27 phase_t_scale.py bge-small
+SCALE_DONE
+== 2026-12-26 18:48:27 engines bge-small weaviate milvus chroma 14

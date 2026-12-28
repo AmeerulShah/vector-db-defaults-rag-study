@@ -1,0 +1,82 @@
+Section 4.4  786,741 pairs of searches with less and with effort 512: the second has a worse best passage in 0
+Table 5      bge-small nq qdrant: average recall 0.97, default 2.1, guard 0.7, uniform effort 1.5, 512 0.4; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small nq weaviate: average recall 0.97, default 2.0, guard 0.7, uniform effort 0.7, 512 0.3; chosen on 1,000, judged on the others: 0.08 points behind the better repair
+Table 5      bge-small nq chroma: average recall 0.96, default 3.1, guard 0.8, uniform effort 1.9, 512 0.7; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small nq milvus: average recall 0.92, default 5.6, guard 1.3, uniform effort 0.9, 512 0.1; chosen on 1,000, judged on the others: 0.09 points behind the better repair
+Table 5      bge-small nq pgvector: average recall 0.91, default 7.9, guard 1.9, uniform effort 3.5, 512 0.8; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      marco marco qdrant: average recall 0.95, default 3.5, guard 1.7, uniform effort 2.7, 512 1.2; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      marco marco weaviate: average recall 0.96, default 4.3, guard 1.9, uniform effort 2.1, 512 1.4; chosen on 1,000, judged on the others: 0.07 points behind the better repair
+Table 5      marco marco chroma: average recall 0.93, default 6.3, guard 3.2, uniform effort 4.8, 512 2.3; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      marco marco milvus: average recall 0.94, default 3.5, guard 1.2, uniform effort 0.5, 512 0.0; chosen on 1,000, judged on the others: 0.02 points behind the better repair
+Table 5      marco marco pgvector: average recall 0.87, default 12.4, guard 6.3, uniform effort 6.4, 512 2.6; chosen on 1,000, judged on the others: 0.19 points behind the better repair
+Table 5      bge-small triviaqa qdrant: average recall 0.94, default 4.8, guard 2.9, uniform effort 3.1, 512 0.9; 2058 answerable questions: default 3.5, guard 2.4, uniform effort 2.2; chosen on 1,000, judged on the others: 0.07 points behind the better repair
+Table 5      bge-small triviaqa weaviate: average recall 0.93, default 5.2, guard 3.2, uniform effort 2.0, 512 1.2; 2058 answerable questions: default 3.2, guard 1.9, uniform effort 1.3; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small triviaqa chroma: average recall 0.90, default 7.4, guard 4.8, uniform effort 5.4, 512 1.9; 2058 answerable questions: default 4.9, guard 3.4, uniform effort 3.3; chosen on 1,000, judged on the others: 0.02 points behind the better repair
+Table 5      bge-small triviaqa milvus: average recall 0.86, default 11.2, guard 6.9, uniform effort 2.5, 512 0.3; 2058 answerable questions: default 8.4, guard 5.8, uniform effort 1.6; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small triviaqa pgvector: average recall 0.82, default 15.2, guard 10.1, uniform effort 7.2, 512 2.2; 2058 answerable questions: default 11.7, guard 8.4, uniform effort 5.1; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small popqa qdrant: average recall 0.84, default 15.6, guard 13.0, uniform effort 11.1, 512 4.2; 999 answerable questions: default 12.1, guard 9.6, uniform effort 8.2; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small popqa weaviate: average recall 0.82, default 16.1, guard 13.3, uniform effort 8.0, 512 5.1; 999 answerable questions: default 12.6, guard 9.8, uniform effort 6.2; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small popqa chroma: average recall 0.75, default 23.4, guard 19.6, uniform effort 18.2, 512 8.7; 999 answerable questions: default 17.2, guard 14.0, uniform effort 12.8; chosen on 1,000, judged on the others: 0.07 points behind the better repair
+Table 5      bge-small popqa milvus: average recall 0.70, default 27.2, guard 21.5, uniform effort 8.3, 512 1.1; 999 answerable questions: default 19.8, guard 15.8, uniform effort 5.0; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      bge-small popqa pgvector: average recall 0.61, default 35.6, guard 30.3, uniform effort 21.6, 512 9.2; 999 answerable questions: default 28.0, guard 22.8, uniform effort 16.0; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      minilm nq qdrant: average recall 0.99, default 0.8, guard 0.3, uniform effort 0.6, 512 0.3; chosen on 1,000, judged on the others: 0.03 points behind the better repair
+Table 5      minilm nq weaviate: average recall 0.99, default 0.8, guard 0.2, uniform effort 0.2, 512 0.1; chosen on 1,000, judged on the others: 0.03 points behind the better repair
+Table 5      minilm nq chroma: average recall 0.98, default 1.6, guard 0.2, uniform effort 1.0, 512 0.2; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      minilm nq milvus: average recall 0.97, default 2.7, guard 0.7, uniform effort 0.4, 512 0.0; chosen on 1,000, judged on the others: 0.05 points behind the better repair
+Table 5      minilm nq pgvector: average recall 0.94, default 4.8, guard 0.7, uniform effort 2.2, 512 0.5; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      minilm triviaqa qdrant: average recall 0.96, default 4.0, guard 1.9, uniform effort 2.4, 512 1.0; chosen on 1,000, judged on the others: 0.03 points behind the better repair
+Table 5      minilm triviaqa weaviate: average recall 0.95, default 4.4, guard 1.8, uniform effort 1.8, 512 0.9; chosen on 1,000, judged on the others: 0.12 points behind the better repair
+Table 5      minilm triviaqa chroma: average recall 0.93, default 6.0, guard 2.9, uniform effort 3.9, 512 1.7; chosen on 1,000, judged on the others: 0.01 points behind the better repair
+Table 5      minilm triviaqa milvus: average recall 0.91, default 6.9, guard 2.7, uniform effort 1.4, 512 0.1; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      minilm triviaqa pgvector: average recall 0.85, default 12.5, guard 6.9, uniform effort 7.3, 512 2.2; chosen on 1,000, judged on the others: 0.16 points behind the better repair
+Table 5      minilm popqa qdrant: average recall 0.92, default 6.5, guard 4.3, uniform effort 4.1, 512 1.8; chosen on 1,000, judged on the others: 0.18 points behind the better repair
+Table 5      minilm popqa weaviate: average recall 0.92, default 6.7, guard 4.3, uniform effort 2.9, 512 2.0; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      minilm popqa chroma: average recall 0.87, default 10.7, guard 7.0, uniform effort 7.8, 512 3.1; chosen on 1,000, judged on the others: 0.01 points behind the better repair
+Table 5      minilm popqa milvus: average recall 0.84, default 12.5, guard 7.7, uniform effort 2.7, 512 0.1; chosen on 1,000, judged on the others: 0.00 points behind the better repair
+Table 5      minilm popqa pgvector: average recall 0.75, default 22.8, guard 16.3, uniform effort 13.9, 512 4.1; chosen on 1,000, judged on the others: 0.02 points behind the better repair
+Section 4.5  first embedding model, 20 cases, points behind the better repair, mean (largest): choice on 1,000 questions 0.03 (0.19), always the guard 2.0 (13.3), always the uniform effort 0.4 (1.6)
+Section 4.5  second embedding model, 15 cases, points behind the better repair, mean (largest): choice on 1,000 questions 0.04 (0.18), always the guard 0.7 (5.1), always the uniform effort 0.3 (1.5)
+Section 4.5  PopQA in pgvector, 21% repeated: guard 26.2%, uniform effort of about the same cost 17.9% (repeat at its measured cost), 19.9% (repeat at the cost of one search with effort 512)
+Section 4.5  PopQA in pgvector, 41% repeated: guard 17.5%, uniform effort of about the same cost 12.9% (repeat at its measured cost), 14.4% (repeat at the cost of one search with effort 512)
+Section 4.1  170 blind spots, % correct: returned passages 8, no passages 13
+Section 4.2  pgvector, random order: 8.1% blind spots, 48% of the old ones return
+Section 4.4  pgvector, one client: exact search 1.8 s, effort 512 17 ms (medians)
+Section 4.4  pgvector b16: default 8.1% at 1764/s, guard 1.9% at 839/s, uniform effort 3.7% at 888/s
+Section 4.4  pgvector d32: default 2.7% at 987/s, guard 0.4% at 501/s, uniform effort 1.1% at 503/s
+Section 4.4  denser graph at the rate of the guard on the default graph: 2.4%
+Section 4.4  smallest gap between first and tenth score instead of the lowest score: 5.1% blind spots left
+Section 4.4  questions from other fields: 28% of all searches, 52% of the repeated ones; blind spots of the NQ questions 8.1% -> 3.4%
+Section 4.1  pgvector's blind spots with a labeled passage: exact search 72%, pgvector 6%
+Section 4.3  tenth passage less similar for a blind spot / blind spots shared with the cluster index: qdrant 87% / 55%, weaviate 87% / 49%, chroma 84% / 47%, milvus 81% / 38%, pgvector 81% / 33%; cluster index, any question 9.1%
+Section 4.3  questions for which two or more products lose all ten: 62
+Section 4.3  answer loss of pgvector from the pattern of missing passages: full collection 4.3 (measured 4.0), samples 3.5, ratio 0.81
+Section 4.3  blind spots of pgvector, full collection: median best score 0.69, median rank of the best passage returned 6
+Section 4.3  blind spots of pgvector, samples: median best score 0.66, median rank of the best passage returned 2
+Section 4.3  list needed to reach the closest passage, median: blind spots 96, other questions 1; samples of 300,000: 110
+Section 4.5  NQ with the filter of the other sets (2072 questions): net loss in blind spots 95%, 87%, 99%, 83%, 98%; closest returned, another of the first five missing 2.2 points (n=1857)
+Section 4.5  PopQA, 20% repeated with effort 256: qdrant 11.4%, weaviate 12.4%, chroma 19.1%, milvus 14.8%, pgvector 28.3%
+Section 4.5  effort added at the cost of the guard: qdrant +63, weaviate +206, chroma +57, milvus +64, pgvector +75
+Section 4.5  nq, Llama 3.2 3B, mean of 5 products: answer loss default 2.0, guard 0.4, uniform effort 0.9
+Section 4.5  triviaqa, Llama 3.2 3B, mean of 5 products: answer loss default 2.2, guard 1.5, uniform effort 0.7
+Section 4.5  popqa, Llama 3.2 3B, mean of 5 products: answer loss default 5.9, guard 5.3, uniform effort 3.4
+Section 3.5  rate of the uniform effort / rate of the guard, 20 cases: chroma nq 1.06, chroma triviaqa 1.04, chroma popqa 1.03, milvus nq 0.98, milvus triviaqa 0.91, milvus popqa 0.94, pgvector nq 0.97, pgvector triviaqa 0.85, pgvector popqa 0.95, qdrant nq 0.95, qdrant triviaqa 0.99, qdrant popqa 0.99, weaviate nq 0.72, weaviate triviaqa 0.69, weaviate popqa 0.67, chroma marco 1.09, milvus marco 0.97, pgvector marco 1.00, qdrant marco 1.01, weaviate marco 0.75; largest difference 33%
+Section 4.2  bge-small nq, blind spots that return in another build: qdrant 45% (6 builds), weaviate 70% (4 builds), chroma 63% (4 builds), milvus 41% (4 builds), pgvector 68% (6 builds)
+Section 4.2  marco marco, blind spots that return in another build: qdrant 53% (3 builds), weaviate 85% (3 builds), chroma 81% (2 builds), milvus 40% (3 builds), pgvector 75% (3 builds)
+Section 4.2  bge-small triviaqa, blind spots that return in another build: qdrant 51% (5 builds), weaviate 77% (3 builds), chroma 71% (3 builds), milvus 48% (3 builds), pgvector 75% (5 builds)
+Section 4.2  bge-small popqa, blind spots that return in another build: qdrant 60% (5 builds), weaviate 82% (3 builds), chroma 76% (3 builds), milvus 55% (3 builds), pgvector 80% (5 builds)
+Section 4.2  minilm nq, blind spots that return in another build: qdrant 23% (2 builds), milvus 30% (2 builds), pgvector 46% (2 builds)
+Section 4.2  minilm triviaqa, blind spots that return in another build: qdrant 44% (2 builds), milvus 34% (2 builds), pgvector 65% (2 builds)
+Section 4.2  minilm popqa, blind spots that return in another build: qdrant 49% (2 builds), milvus 41% (2 builds), pgvector 71% (2 builds)
+Section 4.2  other question sets, first model: 40% to 85% return (15 cases)
+Section 4.2  second model: 23% to 71% return (9 cases)
+Section 4.3  list needed in one build, median: questions that fail in another build 35, the others 1; more than 40 needed 47% and 5%
+Section 4.4  complete misses that the second search exposes: 583 of 591 (99%)
+Section 4.1  no passages against the returned ones: 4.3 points [-0.3, 8.7]
+Section 4.3  MS MARCO, white-box index, complete misses: samples of 300,000 0.4%, full collection 3.2%
+Section 4.3  MS MARCO, pgvector, complete misses: samples 0.2%, full collection 2.6% (3 builds)
+Section 4.3  white-box index, blind spots with effort 40 that are still lost: effort 128 45%, effort 512 17%
+Section 4.5  Weaviate, nq: guard 0.7%, uniform effort 203 0.9% (only one of them wrong: 10 and 18, p=0.18)
+Section 4.5  Weaviate, marco: guard 1.9%, uniform effort 203 2.7% (only one of them wrong: 10 and 33, p=0.00061)
+Section 4.5  Weaviate, triviaqa: guard 3.2%, uniform effort 203 2.9% (only one of them wrong: 33 and 26, p=0.43)
+Section 4.5  Weaviate, popqa: guard 13.3%, uniform effort 203 10.1% (only one of them wrong: 132 and 38, p=2.3e-13)
+CHECK2_DONE

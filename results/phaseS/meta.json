@@ -1,0 +1,928 @@
+{
+ "bge-small|nq": {
+  "qdrant": {
+   "v1": {
+    "U128": {
+     "exposed %": 21.052631578947366,
+     "false alarms": 0,
+     "alarms": 12
+    },
+    "U256": {
+     "exposed %": 61.40350877192983,
+     "false alarms": 0,
+     "alarms": 35
+    },
+    "U512": {
+     "exposed %": 75.43859649122807,
+     "false alarms": 0,
+     "alarms": 43
+    },
+    "blind": 57
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 89.39393939393939,
+     "false alarms": 0,
+     "alarms": 59
+    },
+    "blind": 66
+   },
+   "v6": {
+    "U512": {
+     "exposed %": 83.33333333333334,
+     "false alarms": 0,
+     "alarms": 60
+    },
+    "blind": 72
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "U128": {
+     "exposed %": 31.88405797101449,
+     "false alarms": 0,
+     "alarms": 22
+    },
+    "U256": {
+     "exposed %": 66.66666666666666,
+     "false alarms": 0,
+     "alarms": 46
+    },
+    "U512": {
+     "exposed %": 84.05797101449275,
+     "false alarms": 0,
+     "alarms": 58
+    },
+    "blind": 69
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 85.71428571428571,
+     "false alarms": 0,
+     "alarms": 60
+    },
+    "blind": 70
+   }
+  },
+  "chroma": {
+   "v1": {
+    "U128": {
+     "exposed %": 20.5607476635514,
+     "false alarms": 0,
+     "alarms": 22
+    },
+    "U256": {
+     "exposed %": 67.28971962616822,
+     "false alarms": 0,
+     "alarms": 72
+    },
+    "U512": {
+     "exposed %": 86.91588785046729,
+     "false alarms": 0,
+     "alarms": 93
+    },
+    "blind": 107
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 83.33333333333334,
+     "false alarms": 0,
+     "alarms": 90
+    },
+    "blind": 108
+   }
+  },
+  "milvus": {
+   "v1": {
+    "U128": {
+     "exposed %": 92.89617486338798,
+     "false alarms": 0,
+     "alarms": 170
+    },
+    "U256": {
+     "exposed %": 94.53551912568307,
+     "false alarms": 0,
+     "alarms": 173
+    },
+    "U512": {
+     "exposed %": 97.26775956284153,
+     "false alarms": 0,
+     "alarms": 178
+    },
+    "blind": 183
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 98.97435897435898,
+     "false alarms": 0,
+     "alarms": 193
+    },
+    "blind": 195
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "U128": {
+     "exposed %": 72.6962457337884,
+     "false alarms": 0,
+     "alarms": 213
+    },
+    "U256": {
+     "exposed %": 88.05460750853243,
+     "false alarms": 0,
+     "alarms": 258
+    },
+    "U512": {
+     "exposed %": 95.22184300341297,
+     "false alarms": 0,
+     "alarms": 279
+    },
+    "blind": 293
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 94.26523297491039,
+     "false alarms": 0,
+     "alarms": 263
+    },
+    "blind": 279
+   },
+   "v6": {
+    "U512": {
+     "exposed %": 93.35793357933579,
+     "false alarms": 0,
+     "alarms": 253
+    },
+    "blind": 271
+   }
+  }
+ },
+ "bge-small|triviaqa": {
+  "qdrant": {
+   "v1": {
+    "U128": {
+     "exposed %": 21.641791044776117,
+     "false alarms": 0,
+     "alarms": 29
+    },
+    "U256": {
+     "exposed %": 54.47761194029851,
+     "false alarms": 0,
+     "alarms": 73
+    },
+    "U512": {
+     "exposed %": 74.6268656716418,
+     "false alarms": 0,
+     "alarms": 100
+    },
+    "blind": 134
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 77.77777777777779,
+     "false alarms": 0,
+     "alarms": 112
+    },
+    "blind": 144
+   },
+   "v6": {
+    "U512": {
+     "exposed %": 84.72222222222221,
+     "false alarms": 0,
+     "alarms": 122
+    },
+    "blind": 144
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "U128": {
+     "exposed %": 22.818791946308725,
+     "false alarms": 0,
+     "alarms": 34
+    },
+    "U256": {
+     "exposed %": 61.07382550335571,
+     "false alarms": 0,
+     "alarms": 91
+    },
+    "U512": {
+     "exposed %": 81.20805369127517,
+     "false alarms": 0,
+     "alarms": 121
+    },
+    "blind": 149
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 84.07643312101911,
+     "false alarms": 0,
+     "alarms": 132
+    },
+    "blind": 157
+   }
+  },
+  "chroma": {
+   "v1": {
+    "U128": {
+     "exposed %": 23.318385650224215,
+     "false alarms": 0,
+     "alarms": 52
+    },
+    "U256": {
+     "exposed %": 57.847533632286996,
+     "false alarms": 0,
+     "alarms": 129
+    },
+    "U512": {
+     "exposed %": 78.9237668161435,
+     "false alarms": 0,
+     "alarms": 176
+    },
+    "blind": 223
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 81.53153153153153,
+     "false alarms": 0,
+     "alarms": 181
+    },
+    "blind": 222
+   }
+  },
+  "milvus": {
+   "v1": {
+    "U128": {
+     "exposed %": 91.17647058823529,
+     "false alarms": 0,
+     "alarms": 310
+    },
+    "U256": {
+     "exposed %": 96.17647058823529,
+     "false alarms": 0,
+     "alarms": 327
+    },
+    "U512": {
+     "exposed %": 97.94117647058823,
+     "false alarms": 0,
+     "alarms": 333
+    },
+    "blind": 340
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 98.2089552238806,
+     "false alarms": 0,
+     "alarms": 329
+    },
+    "blind": 335
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "U128": {
+     "exposed %": 67.1264367816092,
+     "false alarms": 0,
+     "alarms": 292
+    },
+    "U256": {
+     "exposed %": 79.3103448275862,
+     "false alarms": 0,
+     "alarms": 345
+    },
+    "U512": {
+     "exposed %": 89.42528735632183,
+     "false alarms": 0,
+     "alarms": 389
+    },
+    "blind": 435
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 90.06342494714588,
+     "false alarms": 0,
+     "alarms": 426
+    },
+    "blind": 473
+   },
+   "v6": {
+    "U512": {
+     "exposed %": 91.20879120879121,
+     "false alarms": 0,
+     "alarms": 415
+    },
+    "blind": 455
+   }
+  }
+ },
+ "bge-small|popqa": {
+  "qdrant": {
+   "v1": {
+    "U128": {
+     "exposed %": 20.956719817767656,
+     "false alarms": 0,
+     "alarms": 92
+    },
+    "U256": {
+     "exposed %": 56.947608200455576,
+     "false alarms": 0,
+     "alarms": 250
+    },
+    "U512": {
+     "exposed %": 76.5375854214123,
+     "false alarms": 0,
+     "alarms": 336
+    },
+    "blind": 439
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 75.7918552036199,
+     "false alarms": 0,
+     "alarms": 335
+    },
+    "blind": 442
+   },
+   "v6": {
+    "U512": {
+     "exposed %": 78.84615384615384,
+     "false alarms": 0,
+     "alarms": 369
+    },
+    "blind": 468
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "U128": {
+     "exposed %": 20.33195020746888,
+     "false alarms": 0,
+     "alarms": 98
+    },
+    "U256": {
+     "exposed %": 52.9045643153527,
+     "false alarms": 0,
+     "alarms": 255
+    },
+    "U512": {
+     "exposed %": 74.27385892116183,
+     "false alarms": 0,
+     "alarms": 358
+    },
+    "blind": 482
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 77.27272727272727,
+     "false alarms": 0,
+     "alarms": 374
+    },
+    "blind": 484
+   }
+  },
+  "chroma": {
+   "v1": {
+    "U128": {
+     "exposed %": 15.931721194879088,
+     "false alarms": 0,
+     "alarms": 112
+    },
+    "U256": {
+     "exposed %": 49.644381223328594,
+     "false alarms": 0,
+     "alarms": 349
+    },
+    "U512": {
+     "exposed %": 72.97297297297297,
+     "false alarms": 0,
+     "alarms": 513
+    },
+    "blind": 703
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 71.93732193732194,
+     "false alarms": 0,
+     "alarms": 505
+    },
+    "blind": 702
+   }
+  },
+  "milvus": {
+   "v1": {
+    "U128": {
+     "exposed %": 91.28065395095368,
+     "false alarms": 0,
+     "alarms": 670
+    },
+    "U256": {
+     "exposed %": 96.04904632152589,
+     "false alarms": 0,
+     "alarms": 705
+    },
+    "U512": {
+     "exposed %": 98.36512261580381,
+     "false alarms": 0,
+     "alarms": 722
+    },
+    "blind": 734
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 97.79411764705883,
+     "false alarms": 0,
+     "alarms": 798
+    },
+    "blind": 816
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "U128": {
+     "exposed %": 59.894459102902374,
+     "false alarms": 0,
+     "alarms": 681
+    },
+    "U256": {
+     "exposed %": 76.69305189094108,
+     "false alarms": 0,
+     "alarms": 872
+    },
+    "U512": {
+     "exposed %": 86.54353562005277,
+     "false alarms": 0,
+     "alarms": 984
+    },
+    "blind": 1137
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 84.84573502722324,
+     "false alarms": 0,
+     "alarms": 935
+    },
+    "blind": 1102
+   },
+   "v6": {
+    "U512": {
+     "exposed %": 85.48689138576779,
+     "false alarms": 0,
+     "alarms": 913
+    },
+    "blind": 1068
+   }
+  }
+ },
+ "marco|marco": {
+  "qdrant": {
+   "v1": {
+    "U128": {
+     "exposed %": 17.391304347826086,
+     "false alarms": 0,
+     "alarms": 20
+    },
+    "U256": {
+     "exposed %": 57.391304347826086,
+     "false alarms": 0,
+     "alarms": 66
+    },
+    "U512": {
+     "exposed %": 74.78260869565217,
+     "false alarms": 0,
+     "alarms": 86
+    },
+    "blind": 115
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 72.11538461538461,
+     "false alarms": 0,
+     "alarms": 75
+    },
+    "blind": 104
+   }
+  },
+  "weaviate": {
+   "v1": {
+    "U128": {
+     "exposed %": 18.487394957983195,
+     "false alarms": 0,
+     "alarms": 22
+    },
+    "U256": {
+     "exposed %": 51.26050420168067,
+     "false alarms": 0,
+     "alarms": 61
+    },
+    "U512": {
+     "exposed %": 70.58823529411765,
+     "false alarms": 0,
+     "alarms": 84
+    },
+    "blind": 119
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 74.61538461538461,
+     "false alarms": 0,
+     "alarms": 97
+    },
+    "blind": 130
+   }
+  },
+  "chroma": {
+   "v1": {
+    "U128": {
+     "exposed %": 21.164021164021165,
+     "false alarms": 0,
+     "alarms": 40
+    },
+    "U256": {
+     "exposed %": 53.96825396825397,
+     "false alarms": 0,
+     "alarms": 102
+    },
+    "U512": {
+     "exposed %": 72.4867724867725,
+     "false alarms": 0,
+     "alarms": 137
+    },
+    "blind": 189
+   }
+  },
+  "milvus": {
+   "v1": {
+    "U128": {
+     "exposed %": 94.44444444444444,
+     "false alarms": 0,
+     "alarms": 170
+    },
+    "U256": {
+     "exposed %": 97.22222222222221,
+     "false alarms": 0,
+     "alarms": 175
+    },
+    "U512": {
+     "exposed %": 98.33333333333333,
+     "false alarms": 0,
+     "alarms": 177
+    },
+    "blind": 180
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 100.0,
+     "false alarms": 0,
+     "alarms": 106
+    },
+    "blind": 106
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "U128": {
+     "exposed %": 66.38888888888889,
+     "false alarms": 0,
+     "alarms": 239
+    },
+    "U256": {
+     "exposed %": 79.16666666666666,
+     "false alarms": 0,
+     "alarms": 285
+    },
+    "U512": {
+     "exposed %": 87.22222222222223,
+     "false alarms": 0,
+     "alarms": 314
+    },
+    "blind": 360
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 89.4878706199461,
+     "false alarms": 0,
+     "alarms": 332
+    },
+    "blind": 371
+   }
+  }
+ },
+ "minilm|nq": {
+  "qdrant": {
+   "v1": {
+    "U128": {
+     "exposed %": 31.25,
+     "false alarms": 0,
+     "alarms": 10
+    },
+    "U256": {
+     "exposed %": 71.875,
+     "false alarms": 0,
+     "alarms": 23
+    },
+    "U512": {
+     "exposed %": 78.125,
+     "false alarms": 0,
+     "alarms": 25
+    },
+    "blind": 32
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 71.42857142857143,
+     "false alarms": 0,
+     "alarms": 20
+    },
+    "blind": 28
+   }
+  },
+  "weaviate": {
+   "v5": {
+    "U512": {
+     "exposed %": 89.28571428571429,
+     "false alarms": 0,
+     "alarms": 25
+    },
+    "blind": 28
+   }
+  },
+  "chroma": {
+   "v5": {
+    "U512": {
+     "exposed %": 92.72727272727272,
+     "false alarms": 0,
+     "alarms": 51
+    },
+    "blind": 55
+   }
+  },
+  "milvus": {
+   "v1": {
+    "U128": {
+     "exposed %": 93.18181818181817,
+     "false alarms": 0,
+     "alarms": 41
+    },
+    "U256": {
+     "exposed %": 97.72727272727273,
+     "false alarms": 0,
+     "alarms": 43
+    },
+    "U512": {
+     "exposed %": 100.0,
+     "false alarms": 0,
+     "alarms": 44
+    },
+    "blind": 44
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 98.91304347826086,
+     "false alarms": 0,
+     "alarms": 91
+    },
+    "blind": 92
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "U128": {
+     "exposed %": 74.43181818181817,
+     "false alarms": 0,
+     "alarms": 131
+    },
+    "U256": {
+     "exposed %": 85.79545454545455,
+     "false alarms": 0,
+     "alarms": 151
+    },
+    "U512": {
+     "exposed %": 90.3409090909091,
+     "false alarms": 0,
+     "alarms": 159
+    },
+    "blind": 176
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 92.16867469879519,
+     "false alarms": 0,
+     "alarms": 153
+    },
+    "blind": 166
+   }
+  }
+ },
+ "minilm|triviaqa": {
+  "qdrant": {
+   "v1": {
+    "U128": {
+     "exposed %": 23.636363636363637,
+     "false alarms": 0,
+     "alarms": 26
+    },
+    "U256": {
+     "exposed %": 60.0,
+     "false alarms": 0,
+     "alarms": 66
+    },
+    "U512": {
+     "exposed %": 76.36363636363637,
+     "false alarms": 0,
+     "alarms": 84
+    },
+    "blind": 110
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 79.16666666666666,
+     "false alarms": 0,
+     "alarms": 95
+    },
+    "blind": 120
+   }
+  },
+  "weaviate": {
+   "v5": {
+    "U512": {
+     "exposed %": 86.46616541353383,
+     "false alarms": 0,
+     "alarms": 115
+    },
+    "blind": 133
+   }
+  },
+  "chroma": {
+   "v5": {
+    "U512": {
+     "exposed %": 76.11111111111111,
+     "false alarms": 0,
+     "alarms": 137
+    },
+    "blind": 180
+   }
+  },
+  "milvus": {
+   "v1": {
+    "U128": {
+     "exposed %": 90.64748201438849,
+     "false alarms": 0,
+     "alarms": 126
+    },
+    "U256": {
+     "exposed %": 95.68345323741008,
+     "false alarms": 0,
+     "alarms": 133
+    },
+    "U512": {
+     "exposed %": 97.84172661870504,
+     "false alarms": 0,
+     "alarms": 136
+    },
+    "blind": 139
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 98.5576923076923,
+     "false alarms": 0,
+     "alarms": 205
+    },
+    "blind": 208
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "U128": {
+     "exposed %": 60.962566844919785,
+     "false alarms": 0,
+     "alarms": 228
+    },
+    "U256": {
+     "exposed %": 76.7379679144385,
+     "false alarms": 0,
+     "alarms": 287
+    },
+    "U512": {
+     "exposed %": 86.63101604278076,
+     "false alarms": 0,
+     "alarms": 324
+    },
+    "blind": 374
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 86.96808510638297,
+     "false alarms": 0,
+     "alarms": 327
+    },
+    "blind": 376
+   }
+  }
+ },
+ "minilm|popqa": {
+  "qdrant": {
+   "v1": {
+    "U128": {
+     "exposed %": 22.274881516587676,
+     "false alarms": 0,
+     "alarms": 47
+    },
+    "U256": {
+     "exposed %": 66.35071090047393,
+     "false alarms": 0,
+     "alarms": 140
+    },
+    "U512": {
+     "exposed %": 84.83412322274881,
+     "false alarms": 0,
+     "alarms": 179
+    },
+    "blind": 211
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 77.04081632653062,
+     "false alarms": 0,
+     "alarms": 151
+    },
+    "blind": 196
+   }
+  },
+  "weaviate": {
+   "v5": {
+    "U512": {
+     "exposed %": 77.22772277227723,
+     "false alarms": 0,
+     "alarms": 156
+    },
+    "blind": 202
+   }
+  },
+  "chroma": {
+   "v5": {
+    "U512": {
+     "exposed %": 78.50467289719626,
+     "false alarms": 0,
+     "alarms": 252
+    },
+    "blind": 321
+   }
+  },
+  "milvus": {
+   "v1": {
+    "U128": {
+     "exposed %": 95.77922077922078,
+     "false alarms": 0,
+     "alarms": 295
+    },
+    "U256": {
+     "exposed %": 98.37662337662337,
+     "false alarms": 0,
+     "alarms": 303
+    },
+    "U512": {
+     "exposed %": 98.7012987012987,
+     "false alarms": 0,
+     "alarms": 304
+    },
+    "blind": 308
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 99.46808510638297,
+     "false alarms": 0,
+     "alarms": 374
+    },
+    "blind": 376
+   }
+  },
+  "pgvector": {
+   "v1": {
+    "U128": {
+     "exposed %": 63.888888888888886,
+     "false alarms": 0,
+     "alarms": 460
+    },
+    "U256": {
+     "exposed %": 78.88888888888889,
+     "false alarms": 0,
+     "alarms": 568
+    },
+    "U512": {
+     "exposed %": 88.75,
+     "false alarms": 0,
+     "alarms": 639
+    },
+    "blind": 720
+   },
+   "v5": {
+    "U512": {
+     "exposed %": 88.01169590643275,
+     "false alarms": 0,
+     "alarms": 602
+    },
+    "blind": 684
+   }
+  }
+ }
+}

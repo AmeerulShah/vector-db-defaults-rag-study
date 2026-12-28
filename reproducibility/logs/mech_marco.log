@@ -1,0 +1,9 @@
+marco_M16_efc64_b0 built 329 s
+marco swept
+MECH_DONE marco_M16_efc64_b0 {'marco_ef10': 351.3, 'marco_ef20': 487.0, 'marco_ef40': 724.0, 'marco_ef64': 989.9, 'marco_ef100': 1374.9, 'marco_ef128': 1663.3, 'marco_ef256': 2943.7, 'marco_ef512': 5357.2, 'marco_ef1024': 9886.8, 'marco_ef2048': 18264.9}
+marco_M16_efc64_b1 built 382 s
+marco swept
+MECH_DONE marco_M16_efc64_b1 {'marco_ef10': 351.9, 'marco_ef20': 487.9, 'marco_ef40': 723.2, 'marco_ef64': 991.2, 'marco_ef100': 1371.9, 'marco_ef128': 1663.3, 'marco_ef256': 2942.2, 'marco_ef512': 5359.7, 'marco_ef1024': 9887.5, 'marco_ef2048': 18267.0}
+marco_M16_efc64_b2 built 353 s
+marco swept
+MECH_DONE marco_M16_efc64_b2 {'marco_ef10': 351.4, 'marco_ef20': 488.8, 'marco_ef40': 725.0, 'marco_ef64': 990.9, 'marco_ef100': 1375.8, 'marco_ef128': 1667.8, 'marco_ef256': 2940.5, 'marco_ef512': 5360.4, 'marco_ef1024': 9887.0, 'marco_ef2048': 18263.5}

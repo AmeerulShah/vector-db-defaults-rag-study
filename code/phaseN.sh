@@ -1,5 +1,5 @@
 #!/bin/bash
-# Phase N (reviewer-proofing after the editor screen):
+# Phase N (further controls):
 #  1) NQ search-effort sweep ef 40/64/256 on each default build (so held-out calibration can be done on NQ itself), Chroma ef=512 with an 18 GB VM;
 #  2) RAG answers for the new NQ runs (4 generators, prompt-hash cache);
 #  3) rebuild variation vs VM core count: FiQA, 3 fresh default builds of Qdrant and Milvus with a 2-vCPU VM (compare with 6 vCPU and 1 core).

@@ -1,0 +1,48 @@
+{
+ "run": "bge-small_M16_efc64_b0",
+ "qset": "nq",
+ "ef": 40,
+ "n_zero": 133,
+ "stop_rank_quartiles": [
+  14,
+  23,
+  59,
+  183
+ ],
+ "failed: escape_rank p25/50/75/90": [
+  292,
+  490,
+  1059,
+  2713
+ ],
+ "control: escape_rank p25/50/75/90": [
+  15,
+  27,
+  86,
+  428
+ ],
+ "failed: passages_opened": [
+  53,
+  74,
+  118,
+  190
+ ],
+ "control: passages_opened": [
+  2,
+  2,
+  4,
+  7
+ ],
+ "share escape rank > ef (failed, control) %": [
+  100.0,
+  37.0
+ ],
+ "share escape rank > 10x ef (failed, control) %": [
+  60.9,
+  10.4
+ ],
+ "share no way out within 3000 (failed, control) %": [
+  9.0,
+  1.1
+ ]
+}

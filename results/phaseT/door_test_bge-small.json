@@ -1,0 +1,80 @@
+{
+ "nq": {
+  "n": 3452,
+  "recall_before": 0.8688,
+  "fail_before": 356,
+  "zero_before": 133,
+  "after_one_true_link": {
+   "recall": 0.9171,
+   "fail_left_among_failed": 142,
+   "fail_total": 142,
+   "zero_total": 0,
+   "mean_recall_of_failed_before_after": [
+    0.191,
+    0.66
+   ]
+  },
+  "after_one_random_link": {
+   "recall": 0.8688,
+   "fail_left_among_failed": 356,
+   "fail_total": 356,
+   "zero_total": 133,
+   "mean_recall_of_failed_before_after": [
+    0.191,
+    0.191
+   ]
+  }
+ },
+ "triviaqa": {
+  "n": 3000,
+  "recall_before": 0.7823,
+  "fail_before": 564,
+  "zero_before": 91,
+  "after_one_true_link": {
+   "recall": 0.833,
+   "fail_left_among_failed": 334,
+   "fail_total": 335,
+   "zero_total": 0,
+   "mean_recall_of_failed_before_after": [
+    0.278,
+    0.549
+   ]
+  },
+  "after_one_random_link": {
+   "recall": 0.7822,
+   "fail_left_among_failed": 564,
+   "fail_total": 564,
+   "zero_total": 91,
+   "mean_recall_of_failed_before_after": [
+    0.278,
+    0.278
+   ]
+  }
+ },
+ "popqa": {
+  "n": 3000,
+  "recall_before": 0.5598,
+  "fail_before": 1405,
+  "zero_before": 198,
+  "after_one_true_link": {
+   "recall": 0.6583,
+   "fail_left_among_failed": 933,
+   "fail_total": 942,
+   "zero_total": 16,
+   "mean_recall_of_failed_before_after": [
+    0.277,
+    0.487
+   ]
+  },
+  "after_one_random_link": {
+   "recall": 0.5598,
+   "fail_left_among_failed": 1404,
+   "fail_total": 1408,
+   "zero_total": 198,
+   "mean_recall_of_failed_before_after": [
+    0.277,
+    0.277
+   ]
+  }
+ }
+}

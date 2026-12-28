@@ -1,0 +1,55 @@
+{
+ "rand300k": {
+  "recall": 0.9053302433371959,
+  "zero%": 0.4055619930475087,
+  "fail%": 5.330243337195829,
+  "n_zero": 14
+ },
+ "pages300k": {
+  "recall": 0.8900926998841252,
+  "zero%": 0.5504055619930475,
+  "fail%": 6.431054461181923,
+  "n_zero": 19
+ },
+ "shuffled": {
+  "recall": 0.9003186558516802,
+  "zero%": 2.9837775202780996,
+  "fail%": 7.705677867902665,
+  "n_zero": 103
+ },
+ "stream": {
+  "added queries, % of the stream": 27.676513723025344,
+  "added queries, % of the repeated searches": 51.209524270738996,
+  "NQ failures: default %": 7.8801018020287925,
+  "NQ failures: 10% of the stream repeated %": 3.328441427338574,
+  "NQ failures: 10% of the NQ questions repeated %": 2.445230487769198,
+  "own share of the stream %": 20.25,
+  "repeated with own share %": 20.57603686635945,
+  "NQ failures: own share of the stream %": 2.192739419082007,
+  "own share, NQ only %": 15.5,
+  "NQ failures: own share, NQ only %": 1.9063475894007476,
+  "splits": 20,
+  "own share by split": [
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   25,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20
+  ]
+ }
+}

@@ -38,7 +38,7 @@ for (e, l), c, mk in zip([("pgvector", "pgvector"), ("milvus", "Milvus"), ("chro
 ax.axhline(0, color=INK2, lw=0.8); ax.axvline(0.988, color=INK2, lw=0.8, ls=":")
 ax.set_xlabel("Held-out Recall@10 against exact search (NQ, calibrated search effort)"); ax.set_ylabel("Answer accuracy vs exact\n(percentage points)")
 ax.legend(frameon=False, ncol=5, fontsize=6.5, loc="lower center", bbox_to_anchor=(0.5, 1.0), handlelength=1.5)
-fig.tight_layout(); fig.savefig("figs/answer_gap.pdf"); fig.savefig("/tmp/claude-0/answer_gap.png", dpi=150)
+fig.tight_layout(); fig.savefig("figs/answer_gap.pdf"); fig.savefig("/tmp/answer_gap.png", dpi=150)
 # calibration/cost table: default and the smallest ef meeting 0.95 / 0.988 held-out recall
 rows = []
 for e, l in ENG:
