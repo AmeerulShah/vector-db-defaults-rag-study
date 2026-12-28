@@ -75,8 +75,8 @@ Section 4.1  no passages against the returned ones: 4.3 points [-0.3, 8.7]
 Section 4.3  MS MARCO, white-box index, complete misses: samples of 300,000 0.4%, full collection 3.2%
 Section 4.3  MS MARCO, pgvector, complete misses: samples 0.2%, full collection 2.6% (3 builds)
 Section 4.3  white-box index, blind spots with effort 40 that are still lost: effort 128 45%, effort 512 17%
-Section 4.5  Weaviate, nq: guard 0.7%, uniform effort 203 0.9% (only one of them wrong: 10 and 18, p=0.18)
-Section 4.5  Weaviate, marco: guard 1.9%, uniform effort 203 2.7% (only one of them wrong: 10 and 33, p=0.00061)
-Section 4.5  Weaviate, triviaqa: guard 3.2%, uniform effort 203 2.9% (only one of them wrong: 33 and 26, p=0.43)
-Section 4.5  Weaviate, popqa: guard 13.3%, uniform effort 203 10.1% (only one of them wrong: 132 and 38, p=2.3e-13)
+Section 4.5  Weaviate, nq: guard 0.7%, uniform effort 203 0.9% (only one of them wrong: 10 and 18, p=0.18); rate against the guard 1.41
+Section 4.5  Weaviate, marco: guard 1.9%, uniform effort 203 2.7% (only one of them wrong: 10 and 33, p=0.00061); rate against the guard 1.12
+Section 4.5  Weaviate, triviaqa: guard 3.2%, uniform effort 203 2.9% (only one of them wrong: 33 and 26, p=0.43); rate against the guard 0.95
+Section 4.5  Weaviate, popqa: guard 13.3%, uniform effort 203 10.1% (only one of them wrong: 132 and 38, p=2.3e-13); rate against the guard 1.11
 CHECK2_DONE

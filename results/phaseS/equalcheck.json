@@ -150,7 +150,7 @@
     18,
     0.1849333420395851
    ],
-   "effort 203 / guard, rate": null
+   "effort 203 / guard, rate": 1.4126197637130176
   },
   "marco|marco|weaviate": {
    "guard %": 1.9333333333333333,
@@ -160,7 +160,7 @@
     33,
     0.0006061066312668117
    ],
-   "effort 203 / guard, rate": null
+   "effort 203 / guard, rate": 1.117147312976994
   },
   "bge-small|triviaqa|weaviate": {
    "guard %": 3.166666666666667,
@@ -170,7 +170,7 @@
     26,
     0.4349928051221534
    ],
-   "effort 203 / guard, rate": null
+   "effort 203 / guard, rate": 0.9473675996399914
   },
   "bge-small|popqa|weaviate": {
    "guard %": 13.266666666666666,
@@ -180,7 +180,7 @@
     38,
     2.3096593466257956e-13
    ],
-   "effort 203 / guard, rate": null
+   "effort 203 / guard, rate": 1.110609375891306
   }
  }
 }

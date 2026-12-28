@@ -758,3 +758,99 @@ PHASEV_RATES_DONE bge-small milvus Mon Dec 28 07:52:44 PST 2026
 vm default    Running    aarch64    6       14GiB     100GiB    docker     
 Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
 == Mon Dec 28 07:53:12 PST 2026 rates marco weaviate
+$VDB/code/../results/phaseV/u203_rates_marco__weaviate.json: load 1193s
+thresholds {'marco': 0.7379}
+warm-up marco 121 s
+marco D 0 1407
+marco G 0 876
+marco U203 0 1373
+marco U203 1 1199
+marco G 1 986
+marco D 1 1998
+marco D 2 1843
+marco G 2 1127
+marco U203 2 1097
+marco U203 3 1038
+marco G 3 1033
+marco D 3 1834
+marco D 4 1976
+marco G 4 1087
+marco U203 4 1250
+marco U203 5 1316
+marco G 5 1022
+marco D 5 1432
+marco D 6 1644
+marco G 6 999
+marco U203 6 1064
+  json.dump(o,open(fn,"w"),indent=1); print("RATES_DONE",emb,eng,{k:{m:round(v["per_second"]) for m,v in a.items()}|{"uniform / guard":round(a["uniform"]["median per_second"]/a["guard"]["median per_second"],3)} for k,a in o["sets"].items()},flush=True); os.path.exists("/tmp/timing_now") and os.remove("/tmp/timing_now"); os._exit(0)
+RATES_DONE marco weaviate {'marco': {'default': 1733, 'guard': 1019, 'uniform': 1191, 'uniform / guard': 1.117}}
+GUARD_RUN_DONE timing
+disk 51 GB
+PHASEV_RATES_DONE marco weaviate Mon Dec 28 08:23:53 PST 2026
+vm default    Running    aarch64    6       14GiB     100GiB    docker     
+Connection to 127.0.0.1 port 50051 [tcp/*] succeeded!
+== Mon Dec 28 08:24:16 PST 2026 rates bge-small weaviate
+$VDB/code/../results/phaseV/u203_rates_bge-small__weaviate.json: load 944s
+thresholds {'nq': 0.7467, 'triviaqa': 0.6459, 'popqa': 0.6287}
+warm-up nq 148 s
+nq D 0 792
+nq G 0 438
+nq U203 0 711
+nq U203 1 1083
+nq G 1 401
+nq D 1 322
+nq D 2 472
+nq G 2 689
+nq U203 2 751
+nq U203 3 918
+nq G 3 527
+nq D 3 1329
+nq D 4 1608
+nq G 4 974
+nq U203 4 973
+nq U203 5 1161
+nq G 5 1057
+nq D 5 1816
+warm-up triviaqa 97 s
+triviaqa D 0 659
+triviaqa G 0 889
+triviaqa U203 0 1052
+triviaqa U203 1 1155
+triviaqa G 1 1121
+triviaqa D 1 1677
+triviaqa D 2 1761
+triviaqa G 2 1081
+triviaqa U203 2 1024
+triviaqa U203 3 964
+triviaqa G 3 1034
+triviaqa D 3 1542
+triviaqa D 4 1781
+triviaqa G 4 1306
+triviaqa U203 4 1160
+triviaqa U203 5 1012
+triviaqa G 5 459
+triviaqa D 5 1074
+warm-up popqa 70 s
+popqa D 0 1728
+popqa G 0 971
+popqa U203 0 511
+popqa U203 1 892
+popqa G 1 1017
+popqa D 1 1291
+popqa D 2 1617
+popqa G 2 935
+popqa U203 2 938
+popqa U203 3 1089
+popqa G 3 917
+popqa D 3 1580
+popqa D 4 1726
+popqa G 4 699
+popqa U203 4 1019
+popqa U203 5 1028
+popqa G 5 910
+popqa D 5 1417
+  json.dump(o,open(fn,"w"),indent=1); print("RATES_DONE",emb,eng,{k:{m:round(v["per_second"]) for m,v in a.items()}|{"uniform / guard":round(a["uniform"]["median per_second"]/a["guard"]["median per_second"],3)} for k,a in o["sets"].items()},flush=True); os.path.exists("/tmp/timing_now") and os.remove("/tmp/timing_now"); os._exit(0)
+RATES_DONE bge-small weaviate {'nq': {'default': 1056, 'guard': 681, 'uniform': 933, 'uniform / guard': 1.413}, 'triviaqa': {'default': 1416, 'guard': 982, 'uniform': 1061, 'uniform / guard': 0.947}, 'popqa': {'default': 1560, 'guard': 908, 'uniform': 913, 'uniform / guard': 1.111}}
+GUARD_RUN_DONE timing
+disk 50 GB
+PHASEV_RATES_DONE bge-small weaviate Mon Dec 28 09:06:51 PST 2026
