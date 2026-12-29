@@ -1,0 +1,127 @@
+{
+ "qdrant": {
+  "nq": {
+   "blind %": 2.7520278099652375,
+   "blind, default order %": 1.94090382387022,
+   "recall": 0.9563151796060254,
+   "complete misses %": 0.20278099652375434,
+   "old blind spots that recur %": 43.20438940998117,
+   "95%": [
+    33.56920871051766,
+    52.73226348221558
+   ],
+   "same order %": 39.31371534903172,
+   "equally hard questions %": 7.228881064957221
+  },
+  "triviaqa": {
+   "blind %": 5.333333333333334,
+   "old blind spots that recur %": 49.35737976782753,
+   "same order %": 46.1028192371476
+  },
+  "popqa": {
+   "blind %": 16.466666666666665,
+   "old blind spots that recur %": 60.72521877158083,
+   "same order %": 60.159607911852305
+  }
+ },
+ "weaviate": {
+  "nq": {
+   "blind %": 1.94090382387022,
+   "blind, default order %": 1.9795287755890303,
+   "recall": 0.9747682502896872,
+   "complete misses %": 0.3186558516801854,
+   "old blind spots that recur %": 51.744730740444155,
+   "95%": [
+    40.92987540328854,
+    62.17951923524213
+   ],
+   "same order %": 69.33628527014933,
+   "equally hard questions %": 5.575721142163273
+  },
+  "triviaqa": {
+   "blind %": 4.366666666666666,
+   "old blind spots that recur %": 56.48057111101612,
+   "same order %": 75.86884965587997
+  },
+  "popqa": {
+   "blind %": 13.666666666666666,
+   "old blind spots that recur %": 58.901872363773535,
+   "same order %": 80.12456705874284
+  }
+ },
+ "chroma": {
+  "nq": {
+   "blind %": 3.9397450753186556,
+   "blind, default order %": 3.2348397064503676,
+   "recall": 0.9473348783314022,
+   "complete misses %": 0.9849362688296639,
+   "old blind spots that recur %": 55.61020932393288,
+   "95%": [
+    47.01092254127854,
+    63.728574166393656
+   ],
+   "same order %": 67.5069683554681,
+   "equally hard questions %": 8.630077270018244
+  },
+  "triviaqa": {
+   "blind %": 7.833333333333334,
+   "old blind spots that recur %": 60.67648365854643,
+   "same order %": 68.31495172302347
+  },
+  "popqa": {
+   "blind %": 23.033333333333335,
+   "old blind spots that recur %": 68.04213120002593,
+   "same order %": 75.30252924989766
+  }
+ },
+ "milvus": {
+  "nq": {
+   "blind %": 7.444959443800696,
+   "blind, default order %": 5.48474314407107,
+   "recall": 0.892989571263036,
+   "complete misses %": 0.11587485515643105,
+   "old blind spots that recur %": 39.70063757527916,
+   "95%": [
+    34.03774936590648,
+    45.1282103561083
+   ],
+   "same order %": 41.146703830363045,
+   "equally hard questions %": 15.306298867517318
+  },
+  "triviaqa": {
+   "blind %": 12.166666666666668,
+   "old blind spots that recur %": 42.225636523266026,
+   "same order %": 47.706321334503954
+  },
+  "popqa": {
+   "blind %": 28.9,
+   "old blind spots that recur %": 54.944368755676656,
+   "same order %": 53.05170433295934
+  }
+ },
+ "pgvector": {
+  "nq": {
+   "blind %": 8.05330243337196,
+   "blind, default order %": 8.555426805716493,
+   "recall": 0.9003476245654692,
+   "complete misses %": 2.9837775202780996,
+   "old blind spots that recur %": 47.63025795161737,
+   "95%": [
+    42.58223007882984,
+    52.55757269551468
+   ],
+   "same order %": 69.10940085331144,
+   "equally hard questions %": 11.23187421150368
+  },
+  "triviaqa": {
+   "blind %": 15.166666666666668,
+   "old blind spots that recur %": 62.60941410901315,
+   "same order %": 75.24191392675755
+  },
+  "popqa": {
+   "blind %": 36.06666666666667,
+   "old blind spots that recur %": 68.93782313120623,
+   "same order %": 81.03811411888834
+  }
+ }
+}

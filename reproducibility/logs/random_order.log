@@ -1,0 +1,50 @@
+qdrant shuffled load 4 s 20000
+qdrant nq pilot: best score equals exact in 0.995
+qdrant triviaqa pilot: best score equals exact in 1.0
+qdrant popqa pilot: best score equals exact in 0.99
+SHUFFLED_DONE qdrant
+qdrant shuffled load 541 s 2681468
+qdrant nq recall 0.9563 blind 2.75%
+qdrant triviaqa recall 0.9371 blind 5.33%
+qdrant popqa recall 0.8177 blind 16.47%
+SHUFFLED_DONE qdrant
+weaviate shuffled load 3 s 20000
+weaviate nq pilot: best score equals exact in 1.0
+weaviate triviaqa pilot: best score equals exact in 1.0
+weaviate popqa pilot: best score equals exact in 0.905
+SHUFFLED_DONE weaviate
+chroma shuffled load 3 s 20000
+chroma nq pilot: best score equals exact in 0.98
+chroma triviaqa pilot: best score equals exact in 0.995
+chroma popqa pilot: best score equals exact in 0.88
+SHUFFLED_DONE chroma
+chroma shuffled load 3 s 20000
+chroma nq pilot: best score equals exact in 0.98
+chroma triviaqa pilot: best score equals exact in 0.99
+chroma popqa pilot: best score equals exact in 0.89
+SHUFFLED_DONE chroma
+chroma shuffled load 2150 s 2681468
+chroma nq recall 0.9472 blind 3.94%
+chroma triviaqa recall 0.9026 blind 7.83%
+chroma popqa recall 0.7442 blind 23.03%
+SHUFFLED_DONE chroma
+milvus shuffled load 18 s 20000
+milvus nq pilot: best score equals exact in 0.91
+milvus triviaqa pilot: best score equals exact in 0.91
+milvus popqa pilot: best score equals exact in 0.66
+SHUFFLED_DONE milvus
+milvus shuffled load 1498 s 2681468
+milvus nq recall 0.8931 blind 7.44%
+milvus triviaqa recall 0.8402 blind 12.17%
+milvus popqa recall 0.668 blind 28.90%
+SHUFFLED_DONE milvus
+weaviate shuffled load 2 s 20000
+weaviate nq pilot: best score equals exact in 1.0
+weaviate triviaqa pilot: best score equals exact in 1.0
+weaviate popqa pilot: best score equals exact in 0.905
+SHUFFLED_DONE weaviate
+weaviate shuffled load 1628 s 2681468
+weaviate nq recall 0.9748 blind 1.94%
+weaviate triviaqa recall 0.9415 blind 4.37%
+weaviate popqa recall 0.8453 blind 13.67%
+SHUFFLED_DONE weaviate

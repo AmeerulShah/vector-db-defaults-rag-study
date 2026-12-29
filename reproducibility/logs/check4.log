@@ -1,0 +1,27 @@
+Section 4.2  qdrant, random order: blind 2.8% (default order 1.9%), old ones that recur 43%, same order 39%, equally distant passages 7%
+Section 4.2  qdrant, other sets: triviaqa 49%, popqa 61%
+Section 4.2  weaviate, random order: blind 1.9% (default order 2.0%), old ones that recur 51%, same order 69%, equally distant passages 6%
+Section 4.2  weaviate, other sets: triviaqa 56%, popqa 59%
+Section 4.2  chroma, random order: blind 3.9% (default order 3.2%), old ones that recur 56%, same order 68%, equally distant passages 9%
+Section 4.2  chroma, other sets: triviaqa 61%, popqa 68%
+Section 4.2  milvus, random order: blind 7.4% (default order 5.5%), old ones that recur 40%, same order 41%, equally distant passages 15%
+Section 4.2  milvus, other sets: triviaqa 42%, popqa 55%
+Section 4.2  pgvector, random order: blind 8.1% (default order 8.6%), old ones that recur 48%, same order 69%, equally distant passages 11%
+Section 4.2  pgvector, other sets: triviaqa 63%, popqa 69%
+Table 7      triviaqa, qdrant: 2058 questions, default 3.5%, guard 1.9%, uniform effort 2.2%, difference -0.4
+Table 7      triviaqa, weaviate: 2058 questions, default 3.2%, guard 1.4%, uniform effort 1.3%, difference +0.1
+Table 7      triviaqa, chroma: 2058 questions, default 4.9%, guard 2.6%, uniform effort 3.3%, difference -0.7
+Table 7      triviaqa, milvus: 2058 questions, default 8.4%, guard 4.7%, uniform effort 1.6%, difference +3.1
+Table 7      triviaqa, pgvector: 2058 questions, default 11.7%, guard 6.5%, uniform effort 5.1%, difference +1.4
+Table 7      popqa, qdrant: 999 questions, default 12.1%, guard 9.5%, uniform effort 8.2%, difference +1.3
+Table 7      popqa, weaviate: 999 questions, default 12.6%, guard 9.8%, uniform effort 6.2%, difference +3.5
+Table 7      popqa, chroma: 999 questions, default 17.2%, guard 13.6%, uniform effort 12.8%, difference +0.8
+Table 7      popqa, milvus: 999 questions, default 19.8%, guard 15.3%, uniform effort 5.0%, difference +10.3
+Table 7      popqa, pgvector: 999 questions, default 28.0%, guard 22.6%, uniform effort 16.0%, difference +6.6
+Table 7      significant after Holm in % of the halves: triviaqa qdrant 0, triviaqa chroma 7, triviaqa milvus 100, triviaqa pgvector 71, popqa qdrant 1, popqa chroma 0, popqa milvus 100, popqa pgvector 100
+Section 4.3  white-box, 10000 passages: m = 1, missed 2.7%
+Section 4.3  white-box, 30000 passages: m = 1, missed 5.6%
+Section 4.3  white-box, 100000 passages: m = 1, missed 9.1%
+Section 4.3  white-box, 300000 passages: m = 2, missed 5.8%
+Section 4.3  white-box, 1000000 passages: m = 4, missed 4.6%
+CHECK4_DONE

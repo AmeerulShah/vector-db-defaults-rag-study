@@ -1,0 +1,47 @@
+{
+ "0": {
+  "graph": [
+   2681468,
+   32
+  ],
+  "start": 2642856,
+  "steps": 11,
+  "passages reached %": 99.96460893808914,
+  "closest passage reached, blind spots %": 100.0,
+  "closest passage reached, other questions %": 100.0,
+  "blind spots, not reachable": [
+   0,
+   358
+  ]
+ },
+ "1": {
+  "graph": [
+   2681468,
+   32
+  ],
+  "start": 1265810,
+  "steps": 11,
+  "passages reached %": 99.96445976606843,
+  "closest passage reached, blind spots %": 100.0,
+  "closest passage reached, other questions %": 100.0,
+  "blind spots, not reachable": [
+   0,
+   369
+  ]
+ },
+ "2": {
+  "graph": [
+   2681468,
+   32
+  ],
+  "start": 2522488,
+  "steps": 12,
+  "passages reached %": 99.96035753549921,
+  "closest passage reached, blind spots %": 100.0,
+  "closest passage reached, other questions %": 100.0,
+  "blind spots, not reachable": [
+   0,
+   373
+  ]
+ }
+}

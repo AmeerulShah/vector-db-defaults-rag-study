@@ -1,0 +1,35 @@
+Section 4.3  NQ: thinned to 300,000: complete misses 0.38% to 0.59%, blind spots 3.8% to 4.6%; complete misses stop at rank 23 (median)
+Section 4.3  MS MARCO: thinned to 300,000: complete misses 0.61% to 0.68%, blind spots 4.9% to 5.3%; complete misses stop at rank 23 (median)
+Section 4.3  sample rand300k: blind 8.2%, two closest missed 4.3%, complete misses 0.41%
+Section 4.3  sample pages300k: blind 9.7%, two closest missed 4.0%, complete misses 0.55%
+Section 4.3  sample marco300k_s0: blind 7.9%, two closest missed 3.4%, complete misses 0.20%
+Section 4.3  sample marco300k_s1: blind 8.7%, two closest missed 3.6%, complete misses 0.20%
+Section 4.2  qdrant: 39% of the blind spots recur, 4.9% of equally hard questions fail (8.1 times)
+Section 4.2  weaviate: 69% of the blind spots recur, 3.1% of equally hard questions fail (22.5 times)
+Section 4.2  chroma: 68% of the blind spots recur, 4.6% of equally hard questions fail (14.8 times)
+Section 4.2  milvus: 41% of the blind spots recur, 10.5% of equally hard questions fail (3.9 times)
+Section 4.2  pgvector: 69% of the blind spots recur, 6.9% of equally hard questions fail (10.0 times)
+Section 4.2  qdrant, random order: 2.8% blind spots; 43% of the old ones recur (15.7 times the share of any question)
+Section 4.2  weaviate, random order: 1.9% blind spots; 52% of the old ones recur (26.7 times the share of any question)
+Section 4.2  chroma, random order: 3.9% blind spots; 56% of the old ones recur (14.1 times the share of any question)
+Section 4.2  milvus, random order: 7.4% blind spots; 40% of the old ones recur (5.3 times the share of any question)
+Section 4.2  pgvector, random order: 8.1% blind spots; 48% of the old ones recur (5.9 times the share of any question)
+Section 4.5  answerable, triviaqa, qdrant: guard 1.9%, uniform effort 2.2%; p 0.15 to 0.28; guard better
+Section 4.5  answerable, triviaqa, weaviate: guard 1.4%, uniform effort 1.3%; p 0.65 to 0.81; uniform effort better
+Section 4.5  answerable, triviaqa, chroma: guard 2.6%, uniform effort 3.3%; p 0.032 to 0.072; guard better
+Section 4.5  answerable, triviaqa, milvus: guard 4.7%, uniform effort 1.6%; p 2.3e-11 to 2.6e-09; uniform effort better
+Section 4.5  answerable, triviaqa, pgvector: guard 6.6%, uniform effort 5.1%; p 0.00092 to 0.016; uniform effort better
+Section 4.5  answerable, popqa, qdrant: guard 9.6%, uniform effort 8.2%; p 0.024 to 0.06; uniform effort better
+Section 4.5  answerable, popqa, weaviate: guard 9.9%, uniform effort 6.2%; p 2.2e-10 to 3.1e-08; uniform effort better
+Section 4.5  answerable, popqa, chroma: guard 13.9%, uniform effort 12.8%; p 0.12 to 0.43; uniform effort better
+Section 4.5  answerable, popqa, milvus: guard 15.6%, uniform effort 5.0%; p 4.2e-25 to 1.8e-22; uniform effort better
+Section 4.5  answerable, popqa, pgvector: guard 22.8%, uniform effort 16.0%; p 8.7e-12 to 8.4e-10; uniform effort better
+Table 3      1 - average recall (ten): error 0.50, product left out 0.61
+Table 3      1 - recall of the first five: error 0.45, product left out 0.56
+Table 3      recall below 0.2 (at most one of ten returned): error 0.47, product left out 0.59
+Table 3      returned at most 3 of ten: error 0.32, product left out 0.35
+Table 3      closest lost: error 0.27, product left out 0.31
+Table 3      similarity ratio of the first five: error 0.27, product left out 0.29
+Table 3      similarity ratio from the returned scores, 35 configurations: largest difference 0.000 points
+Figure 3     blind spots left by the guard, 20 cases, six shares: largest difference to the stored values 0.005 points
+CHECK3_DONE

@@ -1,10 +1,10 @@
-# Blind spots in vector databases: code and data
+# What average recall hides: code and data
 
-Code, search results for every question, generated answers and analysis for the paper *Blind Spots in Vector Databases: An Empirical Study of Hidden Retrieval Failures in RAG Systems* by Ameerul Ali Shah Pattan.
+Code, search results for every question, generated answers and analysis for the paper *What Average Recall Hides: Blind Spots of Vector Search in Retrieval-Augmented Generation* by Ameerul Ali Shah Pattan.
 
 Archived versions: https://doi.org/10.5281/zenodo.25463764 (always points to the newest version).
 
-**What the paper shows.** At default settings, five open-source vector databases reach an average recall of 0.91 to 0.97. But the harm is concentrated: 2% to 9% of the questions are blind spots. Their closest passage is stored, the search does not return it, many of the other close passages are missing too, and no error is raised. On the main question set these questions account for 68% to 90% of the answers that turn from right to wrong. Many blind spots return after a rebuild from the same data, and a test on a sample of the collection understates the deepest ones. They can be exposed without the correct result: if a second search with more effort finds a closer passage, the first one has failed. Two repairs are compared at the same cost: more effort for every search, and a second search only where the best match score is low. On web searches the second is better in five of ten cases and worse in one; on trivia and entity questions the first is better in eight of ten and never worse. The same test shows which one to use without correct results.
+**What the paper shows.** At default settings, five open-source vector databases reach an average recall of 0.91 to 0.97. Yet 2% to 9% of the questions are blind spots: their closest passage is stored, the search does not return it, and no error is raised. On the main question set these questions contain 68% to 90% of the answers that turn from right to wrong. After a rebuild from identical data, 39% to 69% of them fail again, and 40% to 56% if the passages are also loaded in another order; of other questions with equally distant passages, 3% to 15% fail. A test on a sample of the collection understates the deepest failures; the paper explains why. Most blind spots can be found without exact search: if a second search with more effort finds a closer passage, the first one has failed. Two repairs are compared at about the same rate of searches: more effort for every search, and a second search only where the best match score is low. In the four products whose rates could be matched closely, the second is significantly better in five of eight cases on web queries and worse in one; on trivia and entity questions the first is significantly better in six of eight and never worse.
 
 ## Use it on your own database
 
@@ -38,17 +38,20 @@ Not in the paper: the mix of both repairs (half of the extra cost for each) was 
 | `code/guard.py` | The guard (also as part of the mix), the test without correct results, the comparison of repairs by this test, and the test against exact search; `choose_share` sets the share of repeated searches from a sample |
 | `code/engines.py` | One adapter per product: load with default settings, search |
 | `code/run_guard.py`, `code/vclient.py`, `code/lat_repeat.py` | Default search, higher effort for all questions and the guard, through each product's public client; clean timing |
-| `code/equal_cost.py`, `code/equal_cost2.py`, `code/equal_rates.py`, `code/phase_v_equal2.py`, `code/repeat_equal_cost.py` | The guard against the uniform effort that costs the same: 16 clients, three rounds in rotated order (Table 4); the same with the second embedding model; the rates with the questions of every set; the cost of one repeated search under load; `BUILD="32,200"` builds the denser pgvector graph |
+| `code/equal_cost.py`, `code/equal_cost2.py`, `code/equal_rates.py`, `code/phase_v_equal2.py`, `code/repeat_equal_cost.py` | The guard against the uniform effort that costs the same: 16 clients, three rounds in rotated order (Table 5); the same with the second embedding model; the rates with the questions of every set; the cost of one repeated search under load; `BUILD="32,200"` builds the denser pgvector graph |
 | `code/run_pg_extra.py` | pgvector on samples of the collection, with a random loading order, and with queries from other fields; `code/run_pg_marco300k.py`: samples of the second collection |
 | `paper/paper_numbers3.py` | Every number of the paper from the stored results: blind spots, complete misses, answer loss by group, repeats after a rebuild, shared wrong passages, guard, equal cost, other question sets |
 | `code/phase_t_*.py` | White-box index (Faiss HNSW): builds, growth of the collections (`phase_t_growth2.py`, `phase_t_growth_marco.py`), size of the pockets (`phase_t_closest.py`, in samples `phase_t_pocket300k.py`), incoming links, loading order, cluster index (IVF), denser graph |
 | `code/phase_s_*.py` | What the answers depend on: number and rank of the missing passages, measures of search quality against answer loss (`phase_s_measures.py`, `phase_s_measures2.py`), the test without correct results (`phase_s_meta.py`), the best match score as a sign (`phase_s_auc.py`), the choice of a repair by the test (`phase_s_choose.py`), answers that turn wrong and right (`phase_s_gross.py`), other shares of repeats, answerable questions, predictions from a sample, comparison of the measures (`phase_s_round8.py`, `phase_s_round9.py`), repeats after a rebuild on every question set and the growth of the second collection (`phase_s_round10.py`), the comparison of the repairs corrected for the rates measured on every question set (`phase_s_equalcheck.py`) |
 | `code/phase_v_*.py` | Final numbers for the guard, the other question sets, the second embedding model and the second collection |
 | `code/rag_answer.py`, `code/rag_answer_v.py`, `code/closed_book.py` | Answers of the language models (llama.cpp, most likely next word, one prompt per distinct context); the same questions without passages |
-| `code/check_numbers.py`, `code/check_numbers2.py` | Recompute the numbers of the paper from the raw result files with plain loops, independently of the scripts in `paper/` |
+| `code/check_numbers.py`, `code/check_numbers2.py`, `code/check_numbers3.py`, `code/check_numbers4.py` | Recompute the numbers of the paper from the raw result files with plain loops, independently of the scripts in `paper/` |
+| `code/phase_s_round12.py`, `code/phase_s_round12b.py`, `code/phase_s_round12c.py`, `code/phase_s_round13.py`, `code/phase_s_reach.py` | Effect of the size of the collection on complete misses (Equation 1), similarity ratio as a predictor and errors with one product left out (Table 3), other shares of repeated searches (Figure 3, drawn by `paper/fig3.py`; Figures 1 and 2: `paper/figs12.py`), recurrence against questions with equally distant passages, passages that can be reached over the links |
+| `code/phase_s_round14.py`, `code/phase_s_round15.py`, `code/phase_t_growth_rule.py` | Random loading order in all products (Table 4, last row), the comparison of the repairs on the questions that the collection can answer (Table 7), samples as a warning of complete misses |
+| `code/load_only_shuffled.py` | Random loading order in Qdrant, Weaviate, Chroma and Milvus (pgvector: `code/run_pg_extra.py shuffled`) |
 | `code/kw_search.py`, `code/kw_all.py`, `code/phase_s_kw.py` | Keyword search (SQLite FTS5, BM25) over the same passages, and how many blind spots it makes up for |
 | `code/embed.py`, `code/embed_second.py`, `code/embed_marco.py`, `code/answerable.py` | Embeddings and question filters |
-| `paper/` | Scripts that produce every number, table and figure of the paper from `results/` |
+| `paper/` | Scripts that produce the numbers, tables and figures of the paper from `results/` |
 | `results/nq/` | Default builds, rebuilds and effort sweeps on 2.68 million passages, with answers |
 | `results/phaseS/`, `results/phaseT/`, `results/phaseV/` | Derived results, white-box results, guard runs and their answers |
 | `results/<set>/` | Runs on smaller BEIR collections |
@@ -77,7 +80,11 @@ bash code/phaseV.sh equal2 minilm "qdrant weaviate chroma pgvector milvus" v5 14
 python code/phase_v_equal2.py && python code/phase_v_final.py && python paper/paper_numbers3.py     # final numbers
 bash code/phaseV.sh rates bge-small "qdrant weaviate chroma pgvector milvus" 14                      # rates of both repairs with the questions of every set (also: marco)
 UEF=203 RP=u203_ bash code/phaseV.sh rates marco weaviate 14                                          # the same in Weaviate with the uniform effort 203 (also: bge-small)
-python code/check_numbers.py && python code/check_numbers2.py             # independent check
+bash code/phaseV.sh shuffled4                                         # random loading order in four products
+python code/run_pg_extra.py shuffled                                  # the same in pgvector (inside `phaseV.sh`, see there)
+python code/phase_t_growth_rule.py                                    # samples as a warning of complete misses
+for s in phase_s_round12 phase_s_round12b phase_s_round12c phase_s_round13 phase_s_round14 phase_s_round15 phase_s_reach; do python code/$s.py; done
+for i in "" 2 3 4; do python code/check_numbers$i.py; done     # independent check
 ```
 
 Products run one at a time in containers whose ports are bound to localhost. Every step resumes where it stopped.

@@ -29,6 +29,11 @@ if [ "$1" = equal2 ]; then EMB=$2; ENG=$3; TAG=$4; GB=$5; while [ "$(mem)" -lt 3
   for E in $ENG; do [ -s $D/results/phaseV/${EMB}__${E}__${TAG}.npz ] && { echo "have $E"; continue; }; case $E in pgvector) x=110;; milvus) x=75;; qdrant) x=160;; weaviate) x=300;; chroma) x=160;; esac
     clean; start $E; echo "== $(date) equal cost 2 $EMB $E $TAG"; EMB=$EMB caffeinate -i $PY equal_cost2.py $E $TAG $x 2>&1 | grep --line-buffered -v -i "warn\|fork parent"; rm -f /tmp/timing_now; echo "GUARD_RUN_DONE timing"; docker ps -a --format '{{.Names}} {{.Status}}'; clean; [ "$(mem)" -gt 25 ] && trim_; echo "disk $(df -g /System/Volumes/Data | awk 'NR==2{print $4}') GB"; done
   clean; colima stop >/dev/null 2>&1; echo "PHASEV_EQUAL2_DONE $EMB $ENG $TAG $(date)"; exit 0; fi
+if [ "$1" = shuffled4 ]; then      # random loading order in the other four products (load_only_shuffled.py); a pilot with 20,000 passages first
+  ENG=${2:-qdrant chroma milvus weaviate}; for E in $ENG; do [ -s $D/results/phaseV/x_${E}__shuffled.npz ] && { echo "have $E"; continue; }
+    [ $E = weaviate ] && vm 14 || vm 11      # Weaviate ran out of memory at 10 GB with random order
+    clean; start $E; $PY load_only_shuffled.py $E 20000 2>&1 | grep -v -i warn; rm -f $D/results/phaseV/x_${E}__shuffled_pilot.npz; clean; start $E; echo "== $(date) $E shuffled"; caffeinate -i $PY load_only_shuffled.py $E 2>&1 | grep --line-buffered -v -i "warn\|_target"; clean; [ "$(mem)" -gt 25 ] && trim_; echo "disk $(df -g /System/Volumes/Data | awk 'NR==2{print $4}') GB"; done
+  clean; colima stop >/dev/null 2>&1; echo "PHASEV_SHUFFLED4_DONE $(date)"; exit 0; fi
 if [ "$1" = marco300k ]; then vm 9; export SHM=6g MWM=4GB      # samples of the second collection in pgvector
   for s in 0 1; do [ -s $D/results/phaseV/x_pgvector__marco300k_s$s.npz ] && continue; clean; start pgvector; echo "== $(date) pgvector marco300k $s"; caffeinate -i $PY run_pg_marco300k.py $s 2>&1 | grep --line-buffered -v Warning; done
   clean; trim_; colima stop >/dev/null 2>&1; echo "PHASEV_MARCO300K_DONE $(date)"; exit 0; fi

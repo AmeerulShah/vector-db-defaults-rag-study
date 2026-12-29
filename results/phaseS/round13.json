@@ -1,0 +1,155 @@
+{
+ "A thinning": {
+  "nq v1": {
+   "blind %": 8.487833140208574,
+   "blind after thinning %": 4.558980301274623,
+   "complete after thinning %": 0.5891077636152955,
+   "complete misses: quartiles of the rank of the best returned passage": [
+    15.0,
+    27.0,
+    59.0
+   ]
+  },
+  "nq v5": {
+   "blind %": 8.082271147161066,
+   "blind after thinning %": 3.9343134414831984,
+   "complete after thinning %": 0.3922653534183082,
+   "complete misses: quartiles of the rank of the best returned passage": [
+    14.0,
+    20.0,
+    35.5
+   ]
+  },
+  "nq v6": {
+   "blind %": 7.850521436848204,
+   "blind after thinning %": 3.833038818076477,
+   "complete after thinning %": 0.37662224797219,
+   "complete misses: quartiles of the rank of the best returned passage": [
+    15.0,
+    24.5,
+    41.0
+   ]
+  },
+  "marco v1": {
+   "blind %": 12.0,
+   "blind after thinning %": 4.851466666666666,
+   "complete after thinning %": 0.6084499999999999,
+   "complete misses: quartiles of the rank of the best returned passage": [
+    15.0,
+    21.0,
+    79.75
+   ]
+  },
+  "marco v5": {
+   "blind %": 12.366666666666665,
+   "blind after thinning %": 5.27285,
+   "complete after thinning %": 0.6776833333333333,
+   "complete misses: quartiles of the rank of the best returned passage": [
+    15.0,
+    25.0,
+    63.0
+   ]
+  }
+ },
+ "B matched": {
+  "qdrant": {
+   "recur %": 39.31371534903172,
+   "questions of the same difficulty %": 5.121453470090067,
+   "any question %": 1.94090382387022
+  },
+  "weaviate": {
+   "recur %": 69.33628527014933,
+   "questions of the same difficulty %": 2.8206862879245,
+   "any question %": 1.9795287755890303
+  },
+  "chroma": {
+   "recur %": 67.5069683554681,
+   "questions of the same difficulty %": 4.843664196836848,
+   "any question %": 3.2348397064503676
+  },
+  "milvus": {
+   "recur %": 41.146703830363045,
+   "questions of the same difficulty %": 10.46180047926189,
+   "any question %": 5.48474314407107
+  },
+  "pgvector": {
+   "recur %": 69.10940085331144,
+   "questions of the same difficulty %": 6.769485356459912,
+   "any question %": 8.555426805716493
+  }
+ },
+ "C left out": {
+  "1 - average recall (ten)": {
+   "all": 0.501,
+   "product left out": 0.612,
+   "products only": 0.393
+  },
+  "1 - recall of the first five": {
+   "all": 0.45,
+   "product left out": 0.563,
+   "products only": 0.305
+  },
+  "recall below 0.2 (at most one of ten returned)": {
+   "all": 0.473,
+   "product left out": 0.586,
+   "products only": 0.457
+  },
+  "returned at most 3 of ten": {
+   "all": 0.318,
+   "product left out": 0.352,
+   "products only": 0.302
+  },
+  "closest lost": {
+   "all": 0.268,
+   "product left out": 0.31,
+   "products only": 0.158
+  },
+  "1 - similarity ratio @5": {
+   "all": 0.272,
+   "product left out": 0.294,
+   "products only": 0.197
+  }
+ },
+ "E weaviate 203": {
+  "bge-small|nq|weaviate": {
+   "guard %": 0.6662804171494786,
+   "effort 203 %": 0.8980301274623407,
+   "only guard, only effort 203, p": [
+    10,
+    18,
+    0.1849333420395851
+   ],
+   "effort 203 / guard, rate": 1.4126197637130176
+  },
+  "marco|marco|weaviate": {
+   "guard %": 1.9333333333333333,
+   "effort 203 %": 2.7,
+   "only guard, only effort 203, p": [
+    10,
+    33,
+    0.0006061066312668117
+   ],
+   "effort 203 / guard, rate": 1.117147312976994
+  },
+  "bge-small|triviaqa|weaviate": {
+   "guard %": 3.166666666666667,
+   "effort 203 %": 2.933333333333333,
+   "only guard, only effort 203, p": [
+    33,
+    26,
+    0.4349928051221534
+   ],
+   "effort 203 / guard, rate": 0.9473675996399914
+  },
+  "bge-small|popqa|weaviate": {
+   "guard %": 13.266666666666666,
+   "effort 203 %": 10.133333333333333,
+   "only guard, only effort 203, p": [
+    132,
+    38,
+    2.3096593466257956e-13
+   ],
+   "effort 203 / guard, rate": 1.110609375891306
+  }
+ }
+}
